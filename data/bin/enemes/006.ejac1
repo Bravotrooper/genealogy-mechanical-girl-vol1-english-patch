@@ -1,0 +1,26 @@
+command,flash
+message,少年,ぁっ……やめ……っ
+message,リオナ,あはっ……ｗ\w　ちょっとは粘ってたのに\nよだれ垂らされただけで\nもうガマンできないんだ？♡
+message,リオナ,ほら、おっぱいで揉みくちゃにされて\n気持ちイイんでしょ？
+command,expression2
+message,リオナ,……だったらもーっと垂らして\nヌルヌルにしてあげないとね♡
+message,リオナ,気持ちよすぎて\nなんにも考えらんなくなるくらい\n白いの出してスッキリしちゃお？♡
+command,flash
+message,少年,あぁっ、ダメぇ……っ！
+command,expression2
+message,リオナ,――れろぉっ♡
+finish,damege
+finish,strike
+message,リオナ,……あはっ、やっぱ出た♡\w\n敗け犬射精お疲れさまー♡
+message,リオナ,……っていうか勢いヤバいんだけどｗ\w\nあんたどんだけガマンしてたわけ？ｗ
+message,リオナ,必死にちんぽ押し込んじゃって……\w\nそんなにしたって\nどーせムダになるだけなんだからｗ
+message,リオナ,ほら、しっかり出しときなさいよ♡\w\n次はいつこんなふうに\n搾ってもらえんのかもわかんないんだし♡
+command,normal,expression1
+finish,end
+message,リオナ,……はい、おしまい♡\w\nヌルヌルおっぱいに敗けんの\nサイコーだったでしょ？♡
+command,expression3
+message,リオナ,もしあんたがあたし側に就くなら\nいつでも好きなときに抜いて\n気持ちよくしてあげる
+command,expression1
+message,リオナ,だから今後は自分がどーすべきか、\nちゃんと次会うときまでに\n考えときなさいよね？
+command,expression3
+message,リオナ,……あんたにとって\nどの選択がイチバンなのかってこと♡
