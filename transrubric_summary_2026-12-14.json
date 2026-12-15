@@ -1,0 +1,43 @@
+{
+ "n_blocks": 5,
+ "lines_judged": 81,
+ "mean": 92,
+ "median": 96,
+ "min": 84,
+ "max": 98,
+ "stdev": 5.8,
+ "buckets": {
+  "90-100": 3,
+  "75-89": 2,
+  "60-74": 0,
+  "40-59": 0,
+  "0-39": 0
+ },
+ "issues": 6,
+ "severity": {
+  "trivial": 3,
+  "minor": 3
+ },
+ "categories": {
+  "target_language_quality": {
+   "trivial": 2,
+   "minor": 1
+  },
+  "instruction_following": {
+   "trivial": 1
+  },
+  "completeness": {
+   "minor": 2
+  }
+ },
+ "low_blocks": [
+  {
+   "id": "genealogy_b3",
+   "score": 84
+  },
+  {
+   "id": "genealogy_b5",
+   "score": 86
+  }
+ ]
+}

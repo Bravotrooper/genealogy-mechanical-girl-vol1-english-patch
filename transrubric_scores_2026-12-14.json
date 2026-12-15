@@ -1,0 +1,180 @@
+{
+ "corpus": "genealogy_patch",
+ "corpus_path": "C:\\Users\\Primary\\Projects\\The Genealogy Woven by a Mechanical Girl Vol. 1 - Riona's Sperm Extraction Laboratory-patch",
+ "coverage": "5,329 translated units (live game == patch repo, 380/380 files byte-identical)",
+ "meta": {
+  "method": "TransRubric (Tencent-Hunyuan/Hy-MT3), pointwise LLM-as-a-judge",
+  "judge_prompt": "TRANSLATION_JUDGE_PROMPT from TransRubric/transrubric_prompts.py",
+  "rubric_construction": "RUBRIC_DRAFT stage per block; DELTA/MERGE omitted (single candidate per line)",
+  "judge_model": "opencode/deepseek-v4.1-flash-free",
+  "sampling": "5 blocks x <=18 consecutive units from 5 different batches (map script + key config), seed 20261214",
+  "block_semantics": "one block = consecutive story lines or one UI screen, judged once as one candidate translation",
+  "date": "2026-12-14"
+ },
+ "scores": [
+  {
+   "id": "genealogy_b1",
+   "context": "data/bin/map/003.map#E0/P0/C10/B0 (opening scene)",
+   "n_lines": 16,
+   "rubric": [
+    "指令遵循：只输出英文译文；保留 \\n 换行与 \\w 等待标记，行数与断行结构对应。",
+    "语义准确：少年被当作「样本」带来、作为素体的机能无碍、98.4% 适合率等事实须准确。",
+    "人称与称呼：リオナ→Riona、アリア→Aria、少年→Boy；各说话人归属不得混淆。",
+    "语域：Aria 的命令口吻、Riona 的轻佻语气、少年的恐惧须区分。"
+   ],
+   "issues": [
+    {
+     "category": "target_language_quality",
+     "severity": "trivial",
+     "impact_scope": "word",
+     "content_importance": "style",
+     "description": "同一段内引号风格不统一：「“コレ”」译为 'this'（单引号），而「“首輪”」在同一区块译为 \"collar\"（双引号），属排版一致性问题。"
+    }
+   ],
+   "summary": "剧情信息、百分比、等待标记与断行结构全部保留，说话人归属正确，语气分层清楚；仅引号风格不统一，无实质错误。",
+   "confidence": 0.85,
+   "score": 96
+  },
+  {
+   "id": "genealogy_b2",
+   "context": "data/bin/map/003.map#E0/P0/C49/B0 (collar scene)",
+   "n_lines": 15,
+   "rubric": [
+    "指令遵循：只输出英文译文；保留 \\n 换行与 \\w 标记。",
+    "语义准确：项圈可由管理者意志施加电击、不得反抗或逃跑，警告内容不得弱化。",
+    "指代一致：少年用「モノ」被物化的语气（コレ/首輪）须保留。",
+    "目标语质量：威胁句须自然有力，不断裂成病句。"
+   ],
+   "issues": [
+    {
+     "category": "instruction_following",
+     "severity": "trivial",
+     "impact_scope": "word",
+     "content_importance": "style",
+     "description": "「“首輪”よ」译为 \"collar\"（双引号）、「コレ」译为 this（无引号），引号与全角波浪号「はーい→Okaay～」的排版处理前后不一致。"
+    }
+   ],
+   "summary": "电击项圈的威胁与物化语气准确，断行与标记保留；仅引号/波浪号排版不一致，无意义错误。",
+   "confidence": 0.85,
+   "score": 96
+  },
+  {
+   "id": "genealogy_b3",
+   "context": "data/bin/map/003.map#E6/P0/C0/B2 (transfer scene)",
+   "n_lines": 16,
+   "rubric": [
+    "指令遵循：只输出英文译文；保留 \\n 与 \\w 标记。",
+    "语义完整：场景标签「乳誘惑戦闘」须保留「戦闘」的战斗含义，不得只剩诱惑。",
+    "语义准确：下一个目的地『ベイト』、转移后继续数据采集任务，信息须完整。",
+    "语域：Aria 的冷淡命令、Riona 的调笑、少年的心虚须区分，避免书面腔。"
+   ],
+   "issues": [
+    {
+     "category": "completeness",
+     "severity": "minor",
+     "impact_scope": "word",
+     "content_importance": "supporting",
+     "description": "场景标签「乳誘惑戦闘」译为「Breast Seduction」，漏掉「戦闘／Battle」，标签含义由战斗场景变成单纯诱惑。"
+    },
+    {
+     "category": "target_language_quality",
+     "severity": "minor",
+     "impact_scope": "sentence",
+     "content_importance": "supporting",
+     "description": "#9「んなわけないでしょ？…ちゃんとデータにも出てるんだから」译为「That cannot be it. It is clearly showing in the data.」，语气过于书面（cannot be / It is），与 Aria 干脆的口吻不符，且第二句缺少主语所指。"
+    }
+   ],
+   "summary": "主线信息（目的地、任务、转送）完整，标签与语气存在两处局部问题：战斗标签漏译「戦闘」，Aria 台词出现明显书面腔。",
+   "confidence": 0.8,
+   "score": 84
+  },
+  {
+   "id": "genealogy_b4",
+   "context": "src/class Window_KeyConfig.rb#L32#Q1 (key config labels)",
+   "n_lines": 17,
+   "rubric": [
+    "指令遵循：只输出英文译文；\\C[n] 颜色控制码与括号须原样保留。",
+    "术语与简洁：按键配置标签须短、可放入按钮（決定/キャンセル/セーブ/シャットダウン）。",
+    "语义准确：オート=Auto、スキップ=Skip、会話ログ=Dialogue Log，不得错译。",
+    "一致性：同一功能在带颜色码版与纯文本版中的译法必须相同。"
+   ],
+   "issues": [],
+   "summary": "17行标签短小准确，\\C[3] 控制码全部保留，带色版与纯文本版译法完全一致，UI 长度适合按钮，未见错误。",
+   "confidence": 0.85,
+   "score": 98
+  },
+  {
+   "id": "genealogy_b5",
+   "context": "src/class Window_KeyConfig.rb#L90#Q1 (key rebind help text)",
+   "n_lines": 17,
+   "rubric": [
+    "指令遵循：只输出英文译文；\\C[n] 控制码保留。",
+    "语义完整：改键流程（按决定键→闪烁时按想指定的键）不得压缩掉「指定したいキー」这一关键步骤。",
+    "UI 语域：帮助文本用简洁的祈使句，避免生硬的直译。",
+    "一致性：重复出现的同一句帮助文本须完全一致，副键说明保留。"
+   ],
+   "issues": [
+    {
+     "category": "completeness",
+     "severity": "minor",
+     "impact_scope": "clause",
+     "content_importance": "supporting",
+     "description": "「点滅時に指定したいキーを入力で変更できます」译为「press a key when it flashes」，省略了「指定したい（the key you want to assign）」，改键步骤的关键限定丢失。"
+    },
+    {
+     "category": "target_language_quality",
+     "severity": "trivial",
+     "impact_scope": "phrase",
+     "content_importance": "style",
+     "description": "「Press confirm」与「Returns to option selection.」偏生硬，UI 帮助文本通常用「Press the Confirm key」「Return to the options menu」。"
+    }
+   ],
+   "summary": "帮助文本整体可读、控制码保留、重复句一致；改键说明压缩掉「想指定的键」这一限定，另有轻微生硬措辞。",
+   "confidence": 0.8,
+   "score": 86
+  }
+ ],
+ "summary": {
+  "n_blocks": 5,
+  "lines_judged": 81,
+  "mean": 92,
+  "median": 96,
+  "min": 84,
+  "max": 98,
+  "stdev": 5.8,
+  "buckets": {
+   "90-100": 3,
+   "75-89": 2,
+   "60-74": 0,
+   "40-59": 0,
+   "0-39": 0
+  },
+  "issues": 6,
+  "severity": {
+   "trivial": 3,
+   "minor": 3
+  },
+  "categories": {
+   "target_language_quality": {
+    "trivial": 2,
+    "minor": 1
+   },
+   "instruction_following": {
+    "trivial": 1
+   },
+   "completeness": {
+    "minor": 2
+   }
+  },
+  "low_blocks": [
+   {
+    "id": "genealogy_b3",
+    "score": 84
+   },
+   {
+    "id": "genealogy_b5",
+    "score": 86
+   }
+  ]
+ }
+}
