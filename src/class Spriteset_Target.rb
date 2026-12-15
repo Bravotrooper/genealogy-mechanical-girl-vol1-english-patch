@@ -31,7 +31,7 @@ class Spriteset_Target < Spriteset_BattleSystem
   end
   # 戦闘システムのキャプション
   def system_cap
-    return "決定キーで止めろ！"
+    return "Stop on Confirm!"
   end
   # 照準のセットアップ
   def target_setup

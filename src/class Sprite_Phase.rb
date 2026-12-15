@@ -68,7 +68,7 @@ class Sprite_Phase < Sprite_Base
     else
       chap = Data_Enemy.chapter(BattleManager.enemy_id)
       self.image.draw_text(spacing_x, spacing_y, ('PHASE-' + chap[0].to_s))
-      self.image.draw_text(spacing_x, spacing_y + 15, ('ターン-' + BattleManager.turn.to_s))
+      self.image.draw_text(spacing_x, spacing_y + 15, ('Turn-' + BattleManager.turn.to_s))
     end
   end
   # メッセージのクリア

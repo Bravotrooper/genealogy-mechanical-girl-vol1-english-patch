@@ -1,35 +1,35 @@
-command,flash,attack
-message,少年,あぁっ……だめ……っ
-command,expression3
-message,リオナ,くすっ、やっぱ出ちゃうんだ？\w\nもう頭でダメだとわかってても\n逆らえなくなってんでしょ、このマゾ♡
-command,expression1
-message,リオナ,……頭の中は、あたしと\nえっちなことでもういっぱい♡
-message,リオナ,見下されながら\n搾り取られるのが大好きな、\nどーしよーもない変態だもんね♡
-command,expression3
-message,リオナ,……ほら、喘いでないでさっさと出せ♡\w\nどーせあたしに逆らうなんて\n最初から無理な話なんだから……
-command,expression2
-message,リオナ,その情けないちんぽ見せつけながら\nミジメに腰振って\nゴミ汁ぶちまけなさいよ、ざーこ♡
-command,flash
-message,少年,やめっ……出ちゃうぅ……っ！
-finish,damege
-finish,strike
-command,flash,expression1
-message,リオナ,あはっ、ホントに出した♡\w\nマジでくそザコなんだけどｗ\w\nもう完全にあたしの言いなりじゃんｗ
-command,expression2
-message,リオナ,ほらほら、もっとあたしに\n精液飛ばしなさいよ？
-message,リオナ,必死で腰突き出して\nもっとあたしの前に献上すんの♡
-command,expression3
-message,リオナ,あんたの価値なんて\nどれだけ言いつけ守って\n尻尾振れるか以外にないんだから……♡
-command,expression2
-message,リオナ,いまここであたしに屈した証として、\n一滴残さず出しきって\n忠誠誓いなさいよ、このマゾ奴隷♡
-message,少年,……っ、っっ！
-command,normal
-finish,end
-command,expression3
-message,リオナ,くすっ……ぜんぶ出た？\w\nホント、その情けないちんぽの\nどこにそんだけ溜まってんだか♡
-command,expression1
-message,リオナ,……まぁ、あたしの命令どおりに\n射精できたことだけは褒めてあげる♡
-command,expression1
-message,リオナ,だから約束どおり、\w\n今日からあんたは"マゾ犬"から\nミジメな"マゾ奴隷"に格下げね？♡
-command,expression1
-message,リオナ,まずは手始めに床の掃除でもしときなさいよ？\w\n……もちろん、あんたの舌で\nキレイに舐めてね♡
+command	flash	attack
+message	Boy	Aah... no...
+command	expression3
+message	Riona	Heh, so it's gonna come out anyway?\w\nEven when your head knows it's wrong,\nyou can't disobey me anymore, maso♡
+command	expression1
+message	Riona	...Your head's already full of\nnaughty thoughts about me♡
+message	Riona	You love being looked down on\nwhile you're milked dry,\ndon't you, you hopeless pervert♡
+command	expression3
+message	Riona	...Come on, quit moaning and just cum\nalready♡\w After all, defying me was\nnever even possible to begin with...
+command	expression2
+message	Riona	Show off that pathetic cock, thrust\nyour hips pathetically, and splatter\nyour garbage juice, you loser♡
+command	flash
+message	Boy	Stop... it's coming out...!
+finish	damege
+finish	strike
+command	flash	expression1
+message	Riona	Ahaha, you really came♡\w Seriously,\nwhat a fucking loser lol\w You're\ncompletely doing whatever I say now lol
+command	expression2
+message	Riona	Come on, come on, spray more of your\nsemen all over me, got it?
+message	Riona	Thrust your hips out desperately\nand offer up more to me♡
+command	expression3
+message	Riona	Your only worth is\nhow well you can follow orders\nand wag your tail...♡
+command	expression2
+message	Riona	Right here and now, as proof of\nsubmission, squeeze out every last drop\nand swear your loyalty, maso slave♡
+message	Boy	Nn...! Nngh!
+command	normal
+finish	end
+command	expression3
+message	Riona	Heh... Did you get it all out?\w\nSeriously, where on that pathetic cock\nof yours were you keeping all that♡
+command	expression1
+message	Riona	Well... I'll at least praise you for\nmanaging to cum just like I ordered♡
+command	expression1
+message	Riona	So, just like I promised,\w starting\ntoday, you're demoted from "maso dog"\nto a pathetic "maso slave", got it?♡
+command	expression1
+message	Riona	For starters, why don't you clean the\nfloor?\w ...Of course, you'll use your\ntongue and lick it nice and clean♡

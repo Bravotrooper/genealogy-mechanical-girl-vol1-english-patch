@@ -78,7 +78,7 @@ module BattleManager
       when 1,2 ; @battler[:player].damage_hp(20, :normal)
       when 3 ; @battler[:player].damage_hp(40, :normal)
       end
-      @message_window.add_message("敗け癖がついて\n身体が敏感になってしまった⋯⋯")
+      @message_window.add_message("The losing habit has set in,\nand his body has become sensitive...")
     end
     @phase = :init
   end
@@ -200,9 +200,9 @@ module BattleManager
     @phase_stack = @phase
     @message_window.deactive
     @choices_window.clear_command_list
-    @choices_window.add_command("いいえ")
-    @choices_window.add_command("はい")
-    @message_window.add_message("あきらめますか？")
+    @choices_window.add_command("No")
+    @choices_window.add_command("Yes")
+    @message_window.add_message("Give up?")
     @choices_window.visible = true
     @choices_window.active
     @phase = :giveup
@@ -664,7 +664,7 @@ module BattleManager
       if @battle_sys == :qte
         # 選択肢表示時のメッセージを再設定する用で変数に格納
         @qte_message = []
-        @enemy_actions[@action_cnt][:attack][4].split(".").each{|action|
+        @enemy_actions[@action_cnt][:attack][4].split("\x1e").each{|action|
           if action.include?("\\n")
             @qte_message << action.gsub("\\n", "\n")
           else
@@ -910,8 +910,8 @@ module BattleManager
         @log_window.display_recollect
         @choices_window.z = 1100 # 無理やりsystemscreenより上に表示（ここだけでいいので）
         @choices_window.clear_command_list
-        @choices_window.add_command("見る")
-        @choices_window.add_command("見ない")
+        @choices_window.add_command("View")
+        @choices_window.add_command("Don't View")
         @choices_window.visible = true
         @message_window.deactive
         @log_window.deactive

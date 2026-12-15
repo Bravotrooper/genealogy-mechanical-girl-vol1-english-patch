@@ -1,31 +1,31 @@
-command,flash
-message,少年,そんなっ……やめ……っ！
-command,expression2
-message,リオナ,くすっ……もうイきたくなっちゃったわけ？\w\nどんだけ精液溜めこんでんのよ\nこの変態ちんぽ♡
-command,expression1
-message,リオナ,よそでは勃起すらできない\n役立たずのクセに、あたしに突かれて\nこんな簡単によがっちゃうんだ？
-command,expression2
-message,リオナ,……そんなにイきたきゃイかせてあげる♡
-message,リオナ,あんたがミジメに溜めた精液、\nあたしがぜーんぶ\nムダ撃ちさせてあげるから♡
-command,expression3
-message,リオナ,『今後あたしに従います』って、\n命令どおりに\n精液出して誓いなさいよね♡
-message,リオナ,ほら、イけっ♡\nびゅるびゅるーっ♡
-command,flash
-message,少年,あぁっ……らめぇっ……♡
-finish,damege
-finish,strike
-message,リオナ,あはっ、ホントに出した♡\w\nもう完全に堕ちてんじゃん\nこのマゾ奴隷♡
-command,expression2
-message,リオナ,あたしの命令に逆らえないんだ？\w\nだからってこの早さは\n忠実すぎて笑っちゃうんだけどｗ
-command,expression1
-message,リオナ,……ほら、奴隷？\w\nこのあたしが命令してるんだから\nもっと精液出しなさいよ♡
-command,expression2
-message,リオナ,あんたの価値なんて\nそれくらいしか無いも同然でしょ？\nくすくす……っ♡
-command,normal
-finish,end
-command,expression1
-message,リオナ,……はい、終わり♡\w\nほんっと早漏って楽でいいわねー
-command,expression2
-message,リオナ,これからも射精したくなったら\nいつでもこうして\nケツ穴犯して搾り出してあげる♡
-command,expression3
-message,リオナ,まぁその対価は\nきっちり身体で支払ってもらうけどね？\w\nあたしのミジメな奴隷くん♡
+command	flash
+message	Boy	No...! Stop...!
+command	expression2
+message	Riona	Heh... So you wanna cum already?\w Just\nhow much semen have you been holding\nin, you perverted dick♡
+command	expression1
+message	Riona	You can't even get it up anywhere\nelse, you useless thing. Yet when I\npound you, you moan this easily?
+command	expression2
+message	Riona	...If you wanna cum that badly, I'll\nlet you♡
+message	Riona	That semen you pathetically bottled up,\nI'm gonna let you\nwaste every last drop of it♡
+command	expression3
+message	Riona	Say it: 'From now on, I'll obey you.'\nSwear it by shooting out your semen,\njust like I ordered♡
+message	Riona	Come on, cum♡\nSpurt, spurt～♡
+command	flash
+message	Boy	Aah... n-no...♡
+finish	damege
+finish	strike
+message	Riona	Ahaha, you really came♡\w\nYou've completely fallen now,\nhaven't you, maso slave♡
+command	expression2
+message	Riona	Can't disobey my orders, huh?\w\nStill, this fast?\nSo obedient I can't help but laugh.
+command	expression1
+message	Riona	...Hey, slave?\w\nI'm the one giving orders here, so\nshoot out more semen♡
+command	expression2
+message	Riona	Your worth is pretty much\nnothing beyond that, right?\nKusukusu...♡
+command	normal
+finish	end
+command	expression1
+message	Riona	...Okay, done♡\w\nSeriously, being a quick shot\nmust be so easy, huh～
+command	expression2
+message	Riona	From now on, whenever you wanna cum,\nI'll fuck your asshole like this\nand milk it out for you anytime♡
+command	expression3
+message	Riona	Well, you'll pay the price for that\nin full with your body, got it?\w\nMy pathetic slave-kun♡

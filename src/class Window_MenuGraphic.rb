@@ -21,30 +21,30 @@ class Window_MenuGraphic < Window_Selectable
     rect_y -= 2
     case index
     when 0    # メガネ
-      text = index == @index ? "\\C[3]メガネ\\C[0]　-　" : "メガネ　-　"
+      text = index == @index ? "\\C[3]Glasses\\C[0]　-　" : "Glasses　-　"
       text = case $system.enemy_glasses
-      when 0 ; text + "アリ　　\\C[9]ナシ"
-      when 1 ; text + "\\C[9]アリ　　\\C[0]ナシ"
+      when 0 ; text + "On　　\\C[9]Off"
+      when 1 ; text + "\\C[9]On　　\\C[0]Off"
       end
     when 1    # ニーソ
-      text = index == @index ? "\\C[3]ニーソ\\C[0]　-　" : "ニーソ　-　"
+      text = index == @index ? "\\C[3]Thigh-highs\\C[0]　-　" : "Thigh-highs　-　"
       text = case $system.enemy_socks
-      when 0 ; text + "アリ　　\\C[9]ナシ"
-      when 1 ; text + "\\C[9]アリ　　\\C[0]ナシ"
+      when 0 ; text + "On　　\\C[9]Off"
+      when 1 ; text + "\\C[9]On　　\\C[0]Off"
       end
     when 2    # 服着脱
-      text = index == @index ? "\\C[3]服着脱\\C[0]　-　" : "服着脱　-　"
+      text = index == @index ? "\\C[3]Clothing\\C[0]　-　" : "Clothing　-　"
       text = case $system.enemy_wear
-      when 0 ; text + "着衣　　\\C[9]脱衣　　自動"
-      when 1 ; text + "\\C[9]着衣　　\\C[0]脱衣　　\\C[9]自動"
-      when 2 ; text + "\\C[9]着衣　　脱衣　　\\C[0]自動"
+      when 0 ; text + "Dressed　　\\C[9]Undressed　　Auto"
+      when 1 ; text + "\\C[9]Dressed　　\\C[0]Undressed　　\\C[9]Auto"
+      when 2 ; text + "\\C[9]Dressed　　Undressed　　\\C[0]Auto"
       end
     when 3    # パンツ
-      text = index == @index ? "\\C[3]パンツ\\C[0]　-　" : "パンツ　-　"
+      text = index == @index ? "\\C[3]Panties\\C[0]　-　" : "Panties　-　"
       text = case $system.enemy_pants
-      when 0 ; text + "着衣　　\\C[9]脱衣　　自動"
-      when 1 ; text + "\\C[9]着衣　　\\C[0]脱衣　　\\C[9]自動"
-      when 2 ; text + "\\C[9]着衣　　脱衣　　\\C[0]自動"
+      when 0 ; text + "Dressed　　\\C[9]Undressed　　Auto"
+      when 1 ; text + "\\C[9]Dressed　　\\C[0]Undressed　　\\C[9]Auto"
+      when 2 ; text + "\\C[9]Dressed　　Undressed　　\\C[0]Auto"
       end
     end
     draw_text(rect_x, rect_y, text, nil, :mplus)
@@ -138,10 +138,10 @@ class Window_MenuGraphic < Window_Selectable
   # ヘルプウィンドウの更新
   def update_help
     case index
-    when 0; @help_window.set_text("メガネの表示/非表示を設定します。\n決定キーか矢印キーで変更できます。")
-    when 1; @help_window.set_text("ニーソの表示/非表示を設定します。\n決定キーか矢印キーで変更できます。")
-    when 2; @help_window.set_text("服の着衣/脱衣状態を固定します。\n自動に設定すると戦闘中に着脱状態が変化します。\n決定キーか矢印キーで変更できます。")
-    when 3; @help_window.set_text("パンツの着衣/脱衣状態を固定します。\n自動に設定すると戦闘中に着脱状態が変化します。\n決定キーか矢印キーで変更できます。")
+    when 0; @help_window.set_text("Sets whether glasses are shown or hidden.\nPress Confirm or an arrow key to change.")
+    when 1; @help_window.set_text("Sets whether thigh-highs are shown or hidden.\nPress Confirm or an arrow key to change.")
+    when 2; @help_window.set_text("Locks clothing in a dressed or undressed state.\nIf set to Auto, the state changes during battle.\nPress Confirm or an arrow key to change.")
+    when 3; @help_window.set_text("Locks panties in a dressed or undressed state.\nIf set to Auto, the state changes during battle.\nPress Confirm or an arrow key to change.")
     end
   end
 end

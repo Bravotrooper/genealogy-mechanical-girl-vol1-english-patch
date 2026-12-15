@@ -18,8 +18,8 @@ unless $game_window_fullscreen
 end
 Window.frameskip = Const::AppFrameSkip
 if $debug_mode
-  Window.caption = Const::AppCaption + "　Ver." + Const::AppVerision + " closed-α　F11:全画面表示　F12:リセット　開発者モード"
+  Window.caption = Const::AppCaption + "　Ver." + Const::AppVerision + " closed-α　F11:Fullscreen　F12:Reset　Developer Mode"
 else
-  Window.caption = Const::AppCaption + "　Ver." + Const::AppVerision + "　F11:全画面表示　F12:リセット"
+  Window.caption = Const::AppCaption + "　Ver." + Const::AppVerision + "　F11:Fullscreen　F12:Reset"
 end
 Window.load_icon($game_directory + '/data/img/icon/favicon.ico')

@@ -1,31 +1,31 @@
-command,flash
-message,少年,あぁっ……やめっ……
-command,expression2
-message,リオナ,くすっ……\wこんな早いとか\nやっぱそうとう溜まってたんじゃん♡
-command,expression3
-message,リオナ,最初から素直にそう言えば\nあたしが優しく\n抜いてあげたのに……♡
-command,expression1
-message,リオナ,まぁでも……\wいいよ？\w\nここまでちゃーんと\nガマンしてきたことは褒めてあげる♡
-command,expression2
-message,リオナ,だからあんたが必死で溜めこんだ精液、\w\nあたしの手で\nぜーんぶムダ撃ちさせてあげるね♡
-command,flash
-message,少年,やめ、てぇぇ……っ
-command,expression4
-finish,damege
-finish,strike
-message,リオナ,……あはっ、きたぁ♡\w\n濃くてくっさいの大量発射♡
-command,expression2
-message,リオナ,あんたホントに\nずーっと溜めてたんだ？\w\n言いつけ守れてえらいねー♡
-command,expression3
-message,リオナ,……ほら、もっとニオイ嗅いで？\w\nあたしのパンツで\n頭とろっとろになりながら――
-command,expression4
-message,リオナ,イヤなことぜーんぶ忘れて、\n白いのびゅーびゅー吐き出しちゃお♡\w\nびゅーびゅー♡
-command,normal
-finish,end
-command,expression3
-message,リオナ,……くすっ♡\n精液ムダ撃ち気持ちよかった？\n変態くん♡
-command,expression2
-message,リオナ,こんなにいっぱい……♡\w\nもう射精しすぎて\nちんぽグッタリしちゃってんじゃん♡
-command,expression3
-message,リオナ,……また出したくなったら\n今度はちゃーんと\nあたしにおねだりしなさいよね？
-message,リオナ,あんたが素直になれるなら、\nそのときはあたしが\n最高に気持ちよく搾り取ってあげるから♡
+command	flash
+message	Boy	Aah... stop...
+command	expression2
+message	Riona	Heh...\w You came this soon?\nGuess you really had a ton saved up♡
+command	expression3
+message	Riona	If you'd just been honest from the\nstart, I would've milked it out\ngently...♡
+command	expression1
+message	Riona	Well, but...\w it's fine?\w You held out\nproperly till now―I'll praise you♡
+command	expression2
+message	Riona	So the semen you desperately saved up,\w\nI'll make you waste it all with my\nhand, okay?♡
+command	flash
+message	Boy	Stooop...!
+command	expression4
+finish	damege
+finish	strike
+message	Riona	...Ahaha, there it is♡\w\nA massive shot of thick, stinky stuff♡
+command	expression2
+message	Riona	You really\nheld it in the whole time?\w\nGood boy for doing what Mama said♡
+command	expression3
+message	Riona	...Here, sniff it more?\w\nWhile your head melts to mush\nfrom my panties―
+command	expression4
+message	Riona	Forget all the bad stuff,\nlet all that white stuff spurt out♡\w\nSpurt, spurt♡
+command	normal
+finish	end
+command	expression3
+message	Riona	...Heh♡\nDid wasting all that semen feel good?\nPervert-kun♡
+command	expression2
+message	Riona	All this much...♡\w\nYou've already cum so much\nthat your dick's gone limp♡
+command	expression3
+message	Riona	...If you want to cum again,\nyou'd better do it properly\nand beg me for it, got it?
+message	Riona	If you can be honest with me,\nthen I'll milk it out of you\nso good it'll feel amazing♡

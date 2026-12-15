@@ -1,67 +1,67 @@
-command,expression3
-message,リオナ,……じゃあお望みどおり\nここにあんたの挟んであげるね？♡
-command,expression1
-message,リオナ,ホントはこーされたかったんでしょ？\w\n……ずーっと♡
-command,flash
-sound,fera1
-message,nil,――っぷ♡
-message,少年,……っ
-command,tutorial,expression3
-message,リオナ,……抵抗しないんだ？\w\nそれとも\nしたくてもできないとか？♡
-command,expression1
-message,リオナ,まぁ相当溜まってるはずだもんね♡\w\nガマンできなくて\nひとりでしちゃうくらいだしｗ
+command	expression3
+message	Riona	......Okay, then. As you wish,\nI'll sandwich yours right here, okay?♡
+command	expression1
+message	Riona	You actually wanted this done to you,\ndidn't you?\w ......This whole time♡
+command	flash
+sound	fera1
+message	nil	――Pff♡
+message	Boy	......Nngh
+command	tutorial	expression3
+message	Riona	......Not resisting?\w Or are you just not\nable to, even though you want to?♡
+command	expression1
+message	Riona	Well, you've gotta have a ton saved up♡\w\nCan't hold it in, so you end up\njerking off by yourself, huh? lol
 turn
-command,expression3
-message,リオナ,じゃあまずは\nちんぽ潰してイジメてあげるね？
-sound,l_fap2
-command,attack
-attack,hold,16,0.07
-command,normal,expression4
-message,リオナ,へぇ……これガマンできるんだ？\w\nまぁこんなのでイくとは\n思ってないけど
-command,expression1
-message,リオナ,……だったら、これはどーかな？
-command,flash,expression2
-sound,fera2
-message,nil,――れろぉ……っ♡
-message,少年,ひぅっ……！
-message,リオナ,……あはっ♡\n谷間んとこ\nヌルヌルになっちゃったねーｗ
-command,expression1
-message,リオナ,これでさっきと同じことされたら\nいったいどーなっちゃうのかな？\nくすくす……っ♡
+command	expression3
+message	Riona	Okay, first,\nI'll crush your cock and torment it\nfor you, okay?
+sound	l_fap2
+command	attack
+attack	hold	16	0.07
+command	normal	expression4
+message	Riona	Ohh... you can hold out through this?\w\nWell, I didn't think you'd cum\nfrom something like this anyway.
+command	expression1
+message	Riona	...So then, how about this?
+command	flash	expression2
+sound	fera2
+message	nil	――Lick...♡
+message	Boy	Hii...!
+message	Riona	......Ahaha♡\nMy cleavage's gotten\nall slippery now, huh? lol
+command	expression1
+message	Riona	If I did the same thing as before,\nwhat on earth would happen to you?\nKusukusu...♡
 turn
-message,リオナ,……次はもっと激しくしてあげる♡
-command,expression2
-sound,l_faprush2
-command,attack
-attack,hold,17,0.1
-command,normal,expression4
-message,リオナ,チッ……これもダメ？\w\nホントなんなのよコイツ……\w\n溜まってんならちゃんと出しなさいよ
-command,expression1
-message,リオナ,……ま、\wその強がりが\nいつまで持つのかしんないけど♡
-message,リオナ,イイ子にしてれば\n痛めつけたりはしないから♡
+message	Riona	...Next, I'll be even rougher with you♡
+command	expression2
+sound	l_faprush2
+command	attack
+attack	hold	17	0.1
+command	normal	expression4
+message	Riona	Tch... this doesn't work either?\w\nSeriously, what's with him...\w If you're\nthat pent up, just let it out.
+command	expression1
+message	Riona	...Well,\w I wonder how long\nthat bravado will last♡
+message	Riona	If you're a good boy,\nI won't torment you♡
 turn
-command,expression3
-message,リオナ,……次はおっぱいで挟んで\nシゴいてあげるね？
-message,リオナ,耐えられるもんなら\n耐えてみなさいよ？♡\nくすくす……っ♡
-sound,l_sex4_2L
-command,position2,attack
-attack,hold,20,0.13
-command,expression4
-message,リオナ,ふーん、結構粘るじゃん？\w\n……ほんっと生意気
-command,expression3
-message,リオナ,……でもこれはさすがに\nガマンできないんじゃない？♡
-command,flash,expression2
-sound,fera2
-message,nil,――ぬちょぉ……っ♡
-message,少年,……ひぅぅっ！
-message,リオナ,あはっ、いま腰浮いた♡\w\nビクビクしちゃって情っさけな♡
-command,expression1
-message,リオナ,もう出したくってしょうがないんだ？\w\n……いいかげん意地張ってないで\nあきらめなさいよ♡
-command,expression3
-message,リオナ,……気持ちよーくイかせてあげるから♡
+command	expression3
+message	Riona	...Next, I'll squeeze it between my\nboobs and stroke you off, okay?
+message	Riona	If you think you can take it,\nlet's see you try♡\nKusukusu...♡
+sound	l_sex4_2L
+command	position2	attack
+attack	hold	20	0.13
+command	expression4
+message	Riona	Hmm, you're pretty stubborn, huh?\w\n...You're really cheeky.
+command	expression3
+message	Riona	...But even you can't\nhold back with this one, can you?♡
+command	flash	expression2
+sound	fera2
+message	nil	――Squelch...♡
+message	Boy	...Hiii...!
+message	Riona	Ahaha, your hips just lifted♡\w\nLook at you twitching―so spineless♡
+command	expression1
+message	Riona	You're dying to let it out, aren't you?\w\n...Come on, stop being so stubborn\nand just give up♡
+command	expression3
+message	Riona	...I'll make you cum nice and good♡
 turn
-message,リオナ,おっぱいに敗けんの気持ちイイわよ？
-sound,l_sex4_2L
-attack,hold,21,0.17
-command,normal,expression4
-message,リオナ,はぁ……っ、はぁ……っ、\w\nどーなってんのよいったい……
-message,リオナ,ここまでやって、なんで……っ
+message	Riona	Losing to my boobs feels good, y'know?
+sound	l_sex4_2L
+attack	hold	21	0.17
+command	normal	expression4
+message	Riona	Haa... haa... \w\nWhat on earth is going on here...?
+message	Riona	After all this, why...?!

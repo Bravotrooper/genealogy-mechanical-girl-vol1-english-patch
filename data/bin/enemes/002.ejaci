@@ -1,24 +1,24 @@
-command,expression2,flash
-message,少年,んっ……んぅ……っ
-message,リオナ,えー、なになに？\w\nなんかすっごい鼻息荒いんだけど♡
-command,expression1
-message,リオナ,お尻の下に敷かれて、\nまさかもうイっちゃうとか\nそんなわけないよねー？♡
-command,expression2
-message,リオナ,ほーら、ぐーりぐーり♡
-command,flash
-message,少年,んぅぅ……っ！
-finish,damege
-finish,strike
-command,expression3,fps_stand
-message,リオナ,……あはっ、もう出た♡
-message,リオナ,まだチンポ触られてもないのに\n顔に座られただけで\nこんな出しちゃうんだ……♡
-command,expression2
-message,リオナ,……ホントどーしよーもない\n変態じゃん♡
-message,リオナ,イスのくせに早漏とか\nもうまともな使い道ないんじゃないの？\nくすくす……っ♡
-command,normal
-finish,end
-command,expression1
-message,リオナ,……気持ちよかった？\n早漏くん♡
-message,リオナ,こんなんでイイならあたしも楽だし、\n今度から２人のときは\nイスとして使ってあげるね♡
-command,expression2
-message,リオナ,変態のあんたには\nうれしくてたまんない話でしょ？\nくすくす……っ♡
+command	expression2	flash
+message	Boy	Nn... nnh...
+message	Riona	Ehh, what's up?\w\nYou're breathing really hard♡
+command	expression1
+message	Riona	Pinned under my ass―\nyou're not really about to cum\nalready, right?♡
+command	expression2
+message	Riona	Here, grind, grind♡
+command	flash
+message	Boy	Nnghh...!
+finish	damege
+finish	strike
+command	expression3	fps_stand
+message	Riona	...Ahaha, you already came♡
+message	Riona	I haven't even touched your cock, and\njust from having your face sat on,\nyou're shooting like this...♡
+command	expression2
+message	Riona	...You really are a hopeless\npervert♡
+message	Riona	A chair, and a quick-shot on top of\nthat? You've got no decent use left, do\nyou? Heh heh...♡
+command	normal
+finish	end
+command	expression1
+message	Riona	Did it feel good?\nQuick-shot-kun♡
+message	Riona	If you're fine with that, it's easier on\nme too, so from now on, when it's just\nthe two of us, I'll use you as a chair♡
+command	expression2
+message	Riona	A pervert like you must be so happy\nyou can't stand it, right? Heh heh...♡

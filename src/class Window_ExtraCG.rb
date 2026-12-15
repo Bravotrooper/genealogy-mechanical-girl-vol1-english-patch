@@ -47,7 +47,7 @@ class Window_ExtraCG < Window_Command
   end
   # ヘルプウィンドウの更新
   def update_help
-    @help_window.set_text("　　 　表情" + (index+1).to_s + "\nパターン--")
+    @help_window.set_text("Expr " + (index+1).to_s + "\nPattern--")
   end
   # スプライトの取得
   def spriteset=(spriteset)

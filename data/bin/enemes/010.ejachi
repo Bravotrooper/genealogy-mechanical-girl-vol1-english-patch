@@ -1,39 +1,39 @@
-command,flash
-message,少年,そん、なっ……やめ……っ！
-command,expression2
-message,リオナ,くすっ……もう射精したくてたまんないんだ？\w\nホント理性のカケラもないわね？\nこのダメちんぽ♡
-command,expression1
-message,リオナ,ほかの女の前では勃たせることも\nできないクセに、あたしの前では\nこんな簡単にビキっちゃうんだ？
-command,expression2
-message,リオナ,……そんなにイきたきゃ\n勝手にイけば？♡
-message,リオナ,あんたが溜めたミジメな精液、\nあたしの命令で\nぜーんぶムダ撃ちさせてあげるから♡
-command,expression3
-message,リオナ,『リオナ様ありがとうございますぅ』って\n感謝の土下座でもしながら\n精液ぶちまけなさいよ、この早漏♡
-command,expression2
-message,リオナ,ほら、イけっ♡\nびゅるるーっ♡
-command,flash
-message,少年,あぁぁっ……らめぇぇっ♡
-finish,damege
-finish,strike
-command,expression3
-message,リオナ,あはっ、ホントに出した♡\w\nもう手の施しようもないくらい\n完全に堕ちてんじゃん、あんた♡
-command,expression2
-message,リオナ,あたしの命令に逆らえないんだ？\w\nだからってこの早さは\n情けなすぎて笑っちゃうんだけどｗ
-command,expression1
-message,リオナ,……ほら、奴隷？\w\nこのあたしが命じてあげるから\nもっと可愛い声で喘ぎなさいよ♡
-command,expression2
-message,リオナ,あたしを楽しませるのだって\n奴隷の立派な役目でしょ？\nくすくす……っ♡
-message,少年,……っ、……っ
-command,normal
-finish,end
-message,nil,――ずりゅっ♡
-message,少年,ぅぅ……っ
-command,expression1
-message,リオナ,……はい、終わり♡\w\n奴隷に堕とされてどんな気分？
-command,expression2
-message,リオナ,これからも気が向けば\nこうして犯してあそんであげる♡
-message,リオナ,マゾのあんたには\nうれしくってたまんないでしょ？\nくすくす……っ♡
-command,expression1
-message,リオナ,……まぁ、そのぶん対価は\nきっちり身体で払ってもらうから
-command,expression2
-message,リオナ,まずは床の掃除でもしてもらおうかしら？\w\nあたしの言いなり奴隷くん♡
+command	flash
+message	Boy	N-no... stop...!
+command	expression2
+message	Riona	Heh... Already that desperate to cum?\w\nYou really don't have a shred of\nreason, huh? You useless dick♡
+command	expression1
+message	Riona	You can't even get hard for other\nwomen, yet in front of me you get this\nhard this easily?
+command	expression2
+message	Riona	...If you wanna cum that badly,\nwhy don't you just cum on your own?♡
+message	Riona	The pathetic semen you've saved up―\nI'll make you waste\nall of it on my orders♡
+command	expression3
+message	Riona	Say "Thank you, Lady Riona～" while\nyou grovel your thanks on the floor and\nsplatter your semen, quick shot♡
+command	expression2
+message	Riona	Come on, cum♡\nSplurt～♡
+command	flash
+message	Boy	Aaaah... n-nooo...♡
+finish	damege
+finish	strike
+command	expression3
+message	Riona	Ahaha, you really did it♡\w\nYou're so far gone there's\nno saving you now, huh♡
+command	expression2
+message	Riona	You can't even disobey my orders?\w\nAnd yet you came that fast?\nSo pathetic I can't help but laugh, lol
+command	expression1
+message	Riona	...Come on, slave?\w\nI'll give the order myself, so\nmoan in a cuter voice♡
+command	expression2
+message	Riona	Entertaining me is\na fine duty for a slave too, right?\nHeh heh...♡
+message	Boy	...nn... ...nn...
+command	normal
+finish	end
+message	nil	―Schlup♡
+message	Boy	Uuu...ngh...
+command	expression1
+message	Riona	There, all done♡\w\nHow does it feel, fallen to slavery?
+command	expression2
+message	Riona	From now on, whenever I feel like it,\nI'll rape and toy with you like this♡
+message	Riona	For a masochist like you, you must be\nso happy you can't stand it, right? Heh\nheh...♡
+command	expression1
+message	Riona	...Well, you'll be paying the price for\nthat with your body, in full.
+command	expression2
+message	Riona	First, maybe I'll have you clean the\nfloor or something?\w My do-as-I-say\nSlave-kun♡

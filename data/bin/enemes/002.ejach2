@@ -1,28 +1,28 @@
-command,expression3,flash
-message,少年,んぅっ、うぅぅ……っ！
-command,expression2
-message,リオナ,……ほらほら、そういうのイイから\nさっさと敗けちゃいなさいって♡
-message,リオナ,自分からおねだりしちゃう変態が\nいまさら抵抗してるフリとか\nバレバレなんだし……
-command,expression1
-message,リオナ,長く味わいたいのもわかるけど、\n飼い主的には聞き分け良い方が\n可愛げあるわよ？
-command,expression3
-message,リオナ,……ほらイけっ、射精しろっ♡
-command,expression2
-message,リオナ,女の子のお尻に潰されたまま\nザーメンまき散らして\nみじめな敗け犬宣言しちゃえ♡
-command,flash
-message,少年,んぅぅぅぅぅぅ……っ！
-finish,damege
-finish,strike
-command,fps_stand
-message,リオナ,……くすっ、よくできました♡
-command,expression1
-message,リオナ,敗け犬せーえきびゅるるるるーっ♡\w\n今日もムダ撃ちお疲れ様でーす♡
-command,expression2
-message,リオナ,……もしかして\nあたしに命令されるの待ってた感じ？\w\nキモいんだけど♡
-message,リオナ,出せるなら素直に出しなさいよ、\nこのマゾ犬っ♡
-command,normal
-finish,end
-command,expression1
-message,リオナ,……まぁ言いつけどーりに\n射精できたのは事実だし、\n今日のところは褒めてあげる♡
-command,expression2
-message,リオナ,次も素直に射精すんのよ？\w\n“あたし専用”のマゾ犬くん♡
+command	expression3	flash
+message	Boy	Nngh, uuugh...!
+command	expression2
+message	Riona	...Come on, come on. That's enough of\nthat. Just hurry up and lose already♡
+message	Riona	A pervert who begs for it all on his\nown still pretends he's resisting at\nthis point? It's so obvious...
+command	expression1
+message	Riona	I know you wanna savor it for longer,\nbut from your owner's perspective,\nan obedient boy is cuter, y'know?
+command	expression3
+message	Riona	...Come on, cum! Shoot your load♡
+command	expression2
+message	Riona	Still squashed under a girl's ass,\nscatter your semen everywhere, and\nmake a pathetic loser-dog declaration♡
+command	flash
+message	Boy	Nnnnnnngh...!
+finish	damege
+finish	strike
+command	fps_stand
+message	Riona	...Heh, well done♡
+command	expression1
+message	Riona	Loser-dog seed, spurting ouuut♡\w Nice\nwork wasting your shots again today♡
+command	expression2
+message	Riona	...Could it be you were\nwaiting for me to order you around?\w\nThat's so gross♡
+message	Riona	If you can let it out, then just let it\nout, you maso dog♡
+command	normal
+finish	end
+command	expression1
+message	Riona	...Well, it's true you managed to cum\njust like I told you to,\nso I'll praise you just for today♡
+command	expression2
+message	Riona	You'll cum obediently next time too,\ngot it?\w My own personal maso-dog boy♡

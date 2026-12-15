@@ -5,6 +5,6 @@
 class Spriteset_QTE < Spriteset_BattleSystem
   # 戦闘システムのキャプション
   def system_cap
-    return "選択+決定"
+    return "Select + Confirm"
   end
 end

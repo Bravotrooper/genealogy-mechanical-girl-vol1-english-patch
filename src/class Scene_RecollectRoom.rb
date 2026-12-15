@@ -30,9 +30,9 @@ class Scene_RecollectRoom < Scene_Base
   # モード選択ウィンドウを作成
   def create_mode_window
     @windows[:mode] = Window_RecMode.new(20,375*Const::Scale,237)
-    @windows[:mode].add_command("CG閲覧モード", :cg, method(:mode_ok))
-    @windows[:mode].add_command("敗北回想モード", :recollect, method(:mode_ok))
-    @windows[:mode].add_command("戦闘モード", :battle, method(:mode_ok))
+    @windows[:mode].add_command("CG Viewing Mode", :cg, method(:mode_ok))
+    @windows[:mode].add_command("Defeat Replay", :recollect, method(:mode_ok))
+    @windows[:mode].add_command("Battle Mode", :battle, method(:mode_ok))
     @windows[:mode].set_handler(:cancel, method(:mode_cancel))
     @windows[:mode].visible = false
     @windows[:mode].deactive
@@ -41,11 +41,11 @@ class Scene_RecollectRoom < Scene_Base
   # 状態選択ウィンドウを作成
   def create_state_window
     @windows[:state] = Window_RecState.new(20,355*Const::Scale,237, 150)
-    @windows[:state].add_command("開始", :start, method(:state_ok))
-    @windows[:state].add_command("メガネ", :glasses, method(:state_select))
-    @windows[:state].add_command("ニーソ", :socks, method(:state_select))
-    @windows[:state].add_command("服着脱", :wear, method(:state_select))
-    @windows[:state].add_command("パンツ", :pants, method(:state_select))
+    @windows[:state].add_command(" Start", :start, method(:state_ok))
+    @windows[:state].add_command("Glasses", :glasses, method(:state_select))
+    @windows[:state].add_command("Thigh-highs", :socks, method(:state_select))
+    @windows[:state].add_command("Clothing", :wear, method(:state_select))
+    @windows[:state].add_command("Panties", :pants, method(:state_select))
     @windows[:state].set_handler(:cancel, method(:state_cancel))
     @windows[:state].visible = false
     @windows[:state].deactive
@@ -53,7 +53,7 @@ class Scene_RecollectRoom < Scene_Base
   # 敗けグセウィンドウを作成
   def create_habit_window
     @windows[:habit] = Window_RecHabit.new(390*Const::Scale,200*Const::Scale,180)
-    @windows[:habit].add_command("戦闘開始", :battle, method(:goto_battle))
+    @windows[:habit].add_command("Battle Start", :battle, method(:goto_battle))
     @windows[:habit].set_handler(:cancel, method(:habit_cancel))
     @windows[:habit].z = 200
     @windows[:habit].visible = false
@@ -97,7 +97,7 @@ class Scene_RecollectRoom < Scene_Base
     Audio.play_cancel
     @windows[:mode].visible = false
     @windows[:mode].deactive
-    @windows[:mode].add_command("戦闘モード", :battle, method(:mode_ok))
+    @windows[:mode].add_command("Battle Mode", :battle, method(:mode_ok))
     @windows[:help].visible = true
     @windows[:chapter].active
   end

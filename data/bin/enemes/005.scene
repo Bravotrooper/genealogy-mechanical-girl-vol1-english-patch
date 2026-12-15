@@ -1,54 +1,54 @@
-command,expression1
-message,リオナ,顔に座られて興奮してんだ？♡\w\nそれとも鎖に繋がれて\n悦んでるとか？ｗ
-command,expression2
-message,リオナ,……ま、どっちでもイイけどね♡\w\nどーせイかせて終わりなんだしｗ
-command,tutorial,expression1
-message,リオナ,じゃあまずは\n足で踏んでイジメてあげるね？
+command	expression1
+message	Riona	You're getting turned on from having\nyour face sat on?♡\w Or do you actually\nenjoy being chained up? lol
+command	expression2
+message	Riona	...Well, either way's fine with me♡\w\nYou're just gonna cum and\nthat'll be the end of it anyway, lol
+command	tutorial	expression1
+message	Riona	Okay, first I'll step on you\nand be mean to you, 'kay?
 turn
-command,expression3
-message,リオナ,あんたの情けなくって敏感なここ、\nグリグリ踏みつけて\n搾り取ってあげる♡
-sound,l_fap1
-command,attack
-attack,hold,17,0.08
-command,normal,expression4
-message,リオナ,ふーん……\w逃げるんだ？\w\n意外とガンバるじゃん
-command,expression3
-message,リオナ,……ま、\wガンバったところで\n苦しむ時間が\n長くなるだけなんだけどｗ
+command	expression3
+message	Riona	I'll grind my foot into this pathetic,\nsensitive spot of yours\nand milk it dry♡
+sound	l_fap1
+command	attack
+attack	hold	17	0.08
+command	normal	expression4
+message	Riona	Huhh...\w You're running?\w\nYou're putting up more of a fight\nthan I expected.
+command	expression3
+message	Riona	...Well,\w putting up a fight\njust makes your suffering\nlast longer, lol
 turn
-command,expression1
-message,リオナ,今度はもうちょっと\n強めに踏んでイジメてあげるね♡
-command,expression3
-message,リオナ,このダメちんぽで\nどこまで耐えられんのか試してあげる♡
-sound,l_fap1
-command,attack,fps_high
-attack,hold,18,0.1
-command,normal,fps_stand,expression4
-message,リオナ,へぇー……\nこれもガマンできるんだ？\w\n……ほんっと生意気
-message,リオナ,まぁあんたが\n素直に従わないことは\n最初から織り込み済みだけど……
-command,expression3
-message,リオナ,……だったらそろそろ\n本気でイかせちゃおっかな？♡
-command,white
-sound,gyu1_M
-message,nil,――ぎゅっ♡
-command,expression3,position2,fade_in
-message,少年,むぐぅ……っ！
-message,リオナ,……どぉ、苦しい？\w\nあたしの体重\nぜーんぶ顔で受け止めなきゃだもんね♡
+command	expression1
+message	Riona	This time I'll step on you\na little harder and be mean♡
+command	expression3
+message	Riona	I'll see how much\nthis useless dick of yours\ncan take♡
+sound	l_fap1
+command	attack	fps_high
+attack	hold	18	0.1
+command	normal	fps_stand	expression4
+message	Riona	Hehh...\nYou can hold out through this too?\w\n...You're real cheeky.
+message	Riona	Well, I already figured\nfrom the start that you\nwouldn't just obey...
+command	expression3
+message	Riona	...Then maybe it's about time\nI made you cum for real?♡
+command	white
+sound	gyu1_M
+message	nil	――Squish♡
+command	expression3	position2	fade_in
+message	Boy	Mmguh...!
+message	Riona	...So? Does it hurt?\w\nYou've gotta take\nall my weight on your face♡
 turn
-command,expression1
-message,リオナ,次はこのままシゴいてあげる♡\w\nもう精液出すまで\n放してあげないから♡
-sound,l_fap2
-command,attack
-attack,hold,19,0.15
-command,expression4
-message,リオナ,これでもダメとか\nホントどーなってんのよ？\nこいつ……
-message,リオナ,……こーなったら\nなにがなんでも射精させてやる
-command,expression3
-message,リオナ,ぶっ壊れても知んないわよ？\w\nあたしにここまでさせた\nあんたが悪いんだから……♡
+command	expression1
+message	Riona	Next I'll keep jerking you off like\nthis♡\w I won't let you go until you shoot\nyour semen♡
+sound	l_fap2
+command	attack
+attack	hold	19	0.15
+command	expression4
+message	Riona	Even this won't do it?\nWhat the hell is going on\nwith this guy...
+message	Riona	...At this point,\nI'll make you cum no matter what.
+command	expression3
+message	Riona	Don't blame me if it breaks, okay?\w\nYou're the one who made me\ngo this far...♡
 turn
-message,リオナ,……これに耐えたら\nほめてあげる♡
-sound,l_fap2
-command,attack,fps_high
-attack,hold,20,0.18
-command,normal,fps_stand,expression4
-message,リオナ,……ウソでしょ？\w\nこのあたしが\nここまでしてんのに……
-message,リオナ,まさか、ホントに壊れて……っ
+message	Riona	...If you can hold out through this,\nI'll praise you♡
+sound	l_fap2
+command	attack	fps_high
+attack	hold	20	0.18
+command	normal	fps_stand	expression4
+message	Riona	...You're kidding?\w\nEven though I, of all people,\nwent this far...
+message	Riona	No way... he actually broke...!

@@ -1,36 +1,36 @@
-command,flash
-message,少年,あぁっ……そんなぁ……っ！
-command,expression2
-message,リオナ,あはっ♪　なになに、出ちゃうの？\w\nここまでガマンしてきたのに\nこんなので白いの出しちゃうんだ♡
-command,expression3
-message,リオナ,まぁべつにいいんじゃない？\w\n薬のせいだって\n言い訳しようと思えばできるんだしｗ
-command,expression1
-message,リオナ,どんなにナマイキ言ったって、\n結局は気持ちイイことに逆らえない\nマゾだもんね♡
-command,expression2
-message,リオナ,……ほら、いいよ？\n出してっ♡
-command,expression1
-message,リオナ,素直になれないあんたの性格、\nちゃーんとあたしが搾って\n根っこから矯正してあげるから……♡
-command,expression3
-message,リオナ,あたしのベロで舐めまわされながら\nビクビク感じて\n白いのいっぱいまき散らしちゃお？♡
-command,flash
-message,少年,やめっ、イヤぁぁ……っ！
-finish,damege
-finish,strike
-command,expression2
-message,リオナ,あはっ、せーしきたぁっ♡\w\n……っていうか量ヤバｗ\w\nどんだけ溜め込んでんのよ、あんた♡
-command,expression3
-message,リオナ,あたしに搾られんの\nそんなにイヤだったんだ？\w\nびゅーってさせられて悔しいねーｗ
-command,expression2
-message,リオナ,ねぇ、いまどんな気分？\w\n必死にガマンしてたのに\n薬で無理やりイかされてどんな気持ち？ｗ
-command,expression3
-message,リオナ,……なーんて、気持ちよすぎて\n聞こえてないか♡\w\nぴゅっぴゅすんのに必死だもんねｗ
-command,normal,expression3
-finish,end
-message,リオナ,はーい、敗け犬宣言お疲れさまー♡\w\nイヤイヤ搾り取られんのは\n気持ち良かった？
-command,expression2
-message,リオナ,……でもまだ終わりじゃないから♡
-command,expression3
-message,リオナ,当然でしょ？\nイヤだなんて言えるのは\nあんたがまだ堕ちてない証拠♡
-message,リオナ,せっかくこんなシチュエーションまで\n用意したんだし、今日は\nとことん搾ってイかせてあげなきゃ♡
-command,expression2
-message,リオナ,あんたが自分から\nおねだりしちゃうくらいまで、\n徹底的に……ね♡
+command	flash
+message	Boy	Aah... No way...!
+command	expression2
+message	Riona	Ahaha♪ What, you're gonna come?\w\nAfter holding out so long, you're gonna\nshoot white over this?♡
+command	expression3
+message	Riona	Well, isn't it fine?\w\nIf you wanted to make excuses,\nyou could always blame the drug, lol
+command	expression1
+message	Riona	No matter how cocky you talk,\nyou just can't defy what feels good.\nYou're a maso, after all♡
+command	expression2
+message	Riona	...See, it's okay?\nLet it out♡
+command	expression1
+message	Riona	That can't-be-honest personality of\nyours― I'll milk it right out of you,\nand fix it from the roots...♡
+command	expression3
+message	Riona	While I lick you all over with my\ntongue, twitch and feel it, and scatter\nlots of white all over, okay?♡
+command	flash
+message	Boy	Stop...! Nooo...!
+finish	damege
+finish	strike
+command	expression2
+message	Riona	Ahaha, here comes the semen♡\w\n...Okay, that's way too much, lol\w How\nlong were you holding that in, huh?♡
+command	expression3
+message	Riona	Did you really hate being milked by me\nthat much?\w Forced to spurt like that―so\nfrustrating, huh lol
+command	expression2
+message	Riona	Hey, how do you feel right now?\w You\nfought so hard to hold it in, then the\ndrug forced it out. How's it feel? lol
+command	expression3
+message	Riona	...Or maybe it feels so good you can't\neven hear me♡\w You're frantic just\ntrying to spurt, huh? lol
+command	normal	expression3
+finish	end
+message	Riona	Alright, good job on your loser-dog\ndeclaration♡\w So―being milked while you\nwhined, did it feel good?
+command	expression2
+message	Riona	...But we're not done yet♡
+command	expression3
+message	Riona	Of course?\nThe fact you can still say you hate it\nis proof you haven't fallen yet♡
+message	Riona	I went to all this trouble to set\nthis situation up, so today\nI've gotta milk you till you cum plenty♡
+command	expression2
+message	Riona	Till you're begging me for it\nall on your own―\nthoroughly... alright?♡

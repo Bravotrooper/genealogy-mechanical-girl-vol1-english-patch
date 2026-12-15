@@ -37,15 +37,15 @@ class Window_SwitchSeparate < Window_Selectable
   def draw_item(index, rect_x, rect_y)
     if @switch_list[index + @top].nil?
       if $game_switches[index + @top]
-        draw_text(rect_x, rect_y, "\\C[3]" + sprintf("%05d", index + @top) + "：deactivate")
+        draw_text(rect_x, rect_y, "\\C[3]" + sprintf("%05d", index + @top) + ":deactivate")
       else
-        draw_text(rect_x, rect_y, "\\C[2]" + sprintf("%05d", index + @top) + "：deactivate")
+        draw_text(rect_x, rect_y, "\\C[2]" + sprintf("%05d", index + @top) + ":deactivate")
       end
     else
       if $game_switches[index + @top]
-        draw_text(rect_x, rect_y, "\\C[3]" + sprintf("%05d", index + @top) + "：" + @switch_list[index + @top])
+        draw_text(rect_x, rect_y, "\\C[3]" + sprintf("%05d", index + @top) + ":" + @switch_list[index + @top])
       else
-        draw_text(rect_x, rect_y, "\\C[2]" + sprintf("%05d", index + @top) + "：" + @switch_list[index + @top])
+        draw_text(rect_x, rect_y, "\\C[2]" + sprintf("%05d", index + @top) + ":" + @switch_list[index + @top])
       end
     end
   end

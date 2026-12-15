@@ -34,7 +34,7 @@ class Spriteset_Subtitle
   def phase_set
     if $player.chapter == 0
       @chapter_num = [0, 0]
-      @chapter_name = "プロローグ"
+      @chapter_name = "Prologue"
     else
       @chapter_num = Data_Enemy.chapter($player.chapter - 1)
       @chapter_name = Data_Enemy.title($player.chapter - 1)

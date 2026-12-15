@@ -1,29 +1,29 @@
-command,flash
-message,少年,ぁっ……、やぁっ……っ
-command,expression2
-message,リオナ,くすっ……\wなに？\nよだれ垂らされただけで\nもう出ちゃうわけ？♡
-message,リオナ,おっぱいで揉みくちゃにされて\n気持ちイイんだ？\w\nあたしの唾液で興奮してんでしょ？♡
-command,expression3
-message,リオナ,……だったらもーっと垂らして\nえっちなお汁で\nヌルヌルにしてあげないとね♡
-message,リオナ,もうなんにも考えらんなくなるくらい\n白いの出して、敗け犬射精で\n頭の中までスッキリさせちゃお？♡
-command,flash
-message,少年,あぁっ、ダメぇ……っ！
-command,flash,expression2
-message,リオナ,――れろぉっ♡
-finish,damege
-finish,strike
-message,リオナ,……あはっ、出た出た♡\w\n敗け犬確定おめでとー♡
-command,expression1
-message,リオナ,っていうか量ヤバいんだけどｗ\w\nいったいどんだけガマンしてたわけ？\n……このマゾちんぽ♡
-message,リオナ,必死になって腰突き出しちゃって……ｗ\w\nそんなに押しつけても\nおっぱい妊娠しないからｗ
-command,expression3
-message,リオナ,……ほら、ちゃんと残さず出しときなさいよ？\w\nどーせまた『つらいよー』って\n隠れてシコることになるんだから♡
-message,リオナ,あんただって\nおあずけくらうのは好きじゃないでしょ？\w\n……そういう癖なら否定はしないけどｗ
-command,normal,expression1
-finish,end
-message,リオナ,……はい、おしまい♡\w\nヌルヌルおっぱいに敗かされんのは\n気持ちよかった？
-command,expression3
-message,リオナ,あんたが今後あたしに従うなら、\nこれからはいつでも\n好きなときに抜いてスッキリさせたげる♡
-command,expression1
-message,リオナ,わかったら次は自分がどーすべきか\nちゃんと考えて行動すんのよ？
-message,リオナ,……あんただって\nあたしと気持ちイイことしたいでしょ？\n……くすくす♡
+command	flash
+message	Boy	Ah...! N-no...!
+command	expression2
+message	Riona	Heh...\w What?\nJust 'cause I drooled on you,\nyou're already gonna cum?♡
+message	Riona	Getting all rubbed up by my boobs\nfeels good, huh?\w\nMy spit's turning you on, isn't it?♡
+command	expression3
+message	Riona	...Then I'd better drool even more\nand get you all slippery\nwith my naughty juices♡
+message	Riona	Let's make you shoot so much white\nstuff you can't think, and clear your\nhead with a loser-dog climax♡
+command	flash
+message	Boy	Aah, no...!
+command	flash	expression2
+message	Riona	――Lick♡
+finish	damege
+finish	strike
+message	Riona	...Ahaha, it's coming out, it's coming\nout♡\w Congrats, you're officially a loser\ndog♡
+command	expression1
+message	Riona	...Okay, that's way too much, haha.\w\nHow long were you holding that in?\n...This maso dick♡
+message	Riona	So desperate, thrusting your hips\nout... haha\w Even pressing that hard\nwon't get my boobs pregnant, haha.
+command	expression3
+message	Riona	...Come on, drain every last drop,\nokay?\w You'll just end up hiding and\njerking off again: 'It's so hard～'♡
+message	Riona	You don't like getting left hanging\neither, huh?\w ...If that's your kink, I\nwon't deny it, haha.
+command	normal	expression1
+finish	end
+message	Riona	There, all done♡\w\nDid losing to my slippery boobs\nfeel good?
+command	expression3
+message	Riona	If you're gonna obey me from now on,\nI'll let you cum whenever you want\nand clear your head out♡
+command	expression1
+message	Riona	If you get it, then next time, think\nabout what you should do and act on\nit, got it?
+message	Riona	...You wanna feel good with me too,\ndon't you?\n...Hehe♡

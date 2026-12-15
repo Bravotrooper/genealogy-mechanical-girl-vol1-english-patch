@@ -37,9 +37,9 @@ class Window_RecHabit < Window_Command
     @level_sprite = Sprite.new(413*Const::Scale,248*Const::Scale,Image_Message.new(260, 120))
     @level_sprite.z = 3
     @level_sprite.image.default_size = 18
-    @level_sprite.image.draw_text(0, 0, "左右キーで敗け癖設定", nil, :mplus)
+    @level_sprite.image.draw_text(0, 0, "Set Losing Habit: Left/Right", nil, :mplus)
     @level_sprite.image.draw_text(8, 42, "◀　　　　　　　▶", nil, :mplus)
-    @level_sprite.image.draw_text(8, 84, "セリフパターン：１", nil, :mplus)
+    @level_sprite.image.draw_text(8, 84, "Line Pattern: 1", nil, :mplus)
   end
   # セリフ分岐敗けグセ数の取得
   def brunch_level(val)
@@ -60,12 +60,12 @@ class Window_RecHabit < Window_Command
       $player.add_state(0)
     }
     @level_sprite.image.clear
-    @level_sprite.image.draw_text(0, 0, "左右キーで敗け癖設定", nil, :mplus)
+    @level_sprite.image.draw_text(0, 0, "Set Losing Habit: Left/Right", nil, :mplus)
     @level_sprite.image.draw_text(8, 42, "◀　　　　　　　▶", nil, :mplus)
     if @habit_level < @brunch_level
-      @level_sprite.image.draw_text(8, 84, "セリフパターン：１", nil, :mplus)
+      @level_sprite.image.draw_text(8, 84, "Line Pattern: 1", nil, :mplus)
     else
-      @level_sprite.image.draw_text(8, 84, "セリフパターン：２", nil, :mplus)
+      @level_sprite.image.draw_text(8, 84, "Line Pattern: 2", nil, :mplus)
     end
   end
   # 行の高さ

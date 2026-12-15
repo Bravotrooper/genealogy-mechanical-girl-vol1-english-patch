@@ -1,32 +1,32 @@
-command,flash
-message,少年,そん、なぁ……っ
-command,expression2
-message,リオナ,あはっ、もう限界なんだ♡\w\nいくら薬盛られてるからって\n早すぎじゃない？
-command,expression1
-message,リオナ,まぁでも、清純つらぬいてたあんたも\nこれでおしまい♡
-message,リオナ,もう２度と逆らおうなんて思えないくらい、\nそのナマイキな反抗心\nぜーんぶ搾り出してあげるから……
-command,expression3
-message,リオナ,カリ首なぞられただけで\n情けなーくイっちゃえ、マゾっ♡
-command,flash
-message,少年,あぁっ、ダメぇぇ……っ！
-finish,damege
-finish,strike
-command,expression2
-message,リオナ,あはっ、やーっと出たぁ♡\w\n敗け犬精液びゅるるるるーっ♡
-command,expression3
-message,リオナ,なーんだ、\wこんな簡単なことなら\n最初からこーしとけばよかったじゃん♡
-command,expression2
-message,リオナ,……ねぇ悔しい？\w\nせっかくここまで耐えてきたのに\nこんな卑怯な手段でイかされて悔しい？
-command,expression3
-message,リオナ,悔しかったら喘いでないで\n何とか言ってみなさいよ？\nくすくす……っ♡
-command,normal,expression3
-finish,end
-message,リオナ,……はいっ、敗け犬射精お疲れさま♡\w\n薬でイかされんのは気持ちよかった？
-command,expression2
-message,リオナ,……っていうか早すぎなんだけどｗ\w\n特異体質だからって効きすぎでしょ、\nこのマゾちんぽ♡
-command,expression3
-message,リオナ,……でもまだ終わりじゃないから♪\w\n当然でしょ？\nたった１回で壊せるなんて思ってないし
-command,expression2
-message,リオナ,その薬の効き目が切れるまで、\n何度でもイかせて搾ってあげる♡
-command,expression3
-message,リオナ,あんたが壊れるまで、何度でもね……♡
+command	flash
+message	Boy	Th-That's...
+command	expression2
+message	Riona	Ahaha, you'we awweady at youw wimit♡\w\nEven with all the dwugs pumped into\nyou, isn't that a wittle too fast?
+command	expression1
+message	Riona	Well, even you, who stayed puwe and\ninnocent, this is the end♡
+message	Riona	I'll milk evewy wast dwop out of you,\nuntil that cheeky stweak is gone and\nyou can't defy me again...
+command	expression3
+message	Riona	Just fwom youw gwans being teased,\ncum so patheticawwy, maso♡
+command	flash
+message	Boy	Aah... nooo...!
+finish	damege
+finish	strike
+command	expression2
+message	Riona	Ahaha, it finally came out♡\w\nLoser-dog semen, spurting ouuut♡
+command	expression3
+message	Riona	Oh, come on,\w if it was this easy, I\nshould've just done this from the start♡
+command	expression2
+message	Riona	...Hey, are you frustrated?\w You held\nout all this time, only to be made to\ncum by a dirty trick. Frustrated?
+command	expression3
+message	Riona	If you're frustrated, stop panting\nand try saying something?\nHeh heh...♡
+command	normal	expression3
+finish	end
+message	Riona	......Yes! Loser-dog climax, well done♡\w\nDid it feew good, being made to cum by\nthe dwug?
+command	expression2
+message	Riona	...Okay, too fast, lol\w Just 'cause\nyou've got a special body doesn't mean\nit should wowk this good, maso dick♡
+command	expression3
+message	Riona	......But we'we not done yet♪\w Of\ncouwse not, wight? I nevew thought I\ncould bweak you in one wound.
+command	expression2
+message	Riona	Until the dwug weaws off, I'll make\nyou cum and miwk you ovew and ovew♡
+command	expression3
+message	Riona	Until you bweak, ovew and ovew...♡

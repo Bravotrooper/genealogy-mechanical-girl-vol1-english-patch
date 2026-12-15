@@ -36,8 +36,8 @@ class Window_RecDescription < Window_Help
     else
       @sprite[:chapter].image.draw_text(0, 0, "phase?-?")
       3.times{|i|
-        x = @width - Fonts.get_width(line_height, :mplus, "？？？？？") - 3
-        draw_text(x, line_height + i*line_height, "？？？？？",nil,:mplus)
+        x = @width - Fonts.get_width(line_height, :mplus, "?????") - 3
+        draw_text(x, line_height + i*line_height, "?????",nil,:mplus)
       }
     end
   end

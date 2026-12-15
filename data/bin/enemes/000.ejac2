@@ -1,24 +1,24 @@
-command,expression3,flash
-message,少年,あぁっ、もうっ……出ちゃう……っ！
-message,リオナ,いいからさっさと出しなさいよ\nこの敗け犬っ
-message,リオナ,どーせガマンしたって意味ないんだから、\n余計な手間かけさせないでくんない？
-message,リオナ,ここでは射精すんのがあんたの仕事\w\nそれ以外にあんたが\n役に立つことなんかないんだから
-command,flash
-message,少年,あぁっ、やめてぇぇっ……！
-finish,damege
-finish,strike
-command,expression1
-message,リオナ,はぁ……やーっと出した
-message,リオナ,ケツ穴イジメられてようやく射精って、\nあんたもしかして\nこっちの調教でもされてんの？
-message,リオナ,これ疲れるんだから\n次はもうちょい素直に出しなさいよね？
-message,リオナ,べつにあたしだって\n痛めつけたくて\nやってるわけじゃないんだから
-message,少年,っ……、っ……！
-command,normal,expression2
-finish,end
-message,リオナ,……はい、おしまい
-command,normal,expression1
-message,リオナ,これでわかったでしょ？\w\n抵抗するだけムダだってこと
-command,normal,expression2
-message,リオナ,今後痛い思いしたくなければ\n素直にあたしの言うことには従うことね
-command,normal,expression1
-message,リオナ,……痛めつけられたいなら別だけど
+command	expression3	flash
+message	Boy	Aah, no... it's coming out...!
+message	Riona	Enough, just hurry up and let it out\nalready, loser dog!
+message	Riona	Holding back won't do you any good\nanyway, so quit making me go through\nthe extra trouble, will you?
+message	Riona	Your job here is to shoot your load\w\nThere's nothing else\nyou're good for.
+command	flash
+message	Boy	Aah, stop iiiit...!
+finish	damege
+finish	strike
+command	expression1
+message	Riona	Haa... you finally let it out.
+message	Riona	Having your asshole worked over is the\nonly way you finally cum? Don't tell me\nyou've been trained down there too?
+message	Riona	This wears me out, so next time, just\nbe a bit more honest and let it out,\nyeah?
+message	Riona	It's not like I'm\ndoing this because I want\nto torture you or anything.
+message	Boy	Ngh... ngh...!
+command	normal	expression2
+finish	end
+message	Riona	......There, all done.
+command	normal	expression1
+message	Riona	Now you get it, right?\w\nResisting is just a waste.
+command	normal	expression2
+message	Riona	If you don't want it to hurt from now\non, just do as I say, like a good\ngirl... I mean, good boy.
+command	normal	expression1
+message	Riona	......Unless you'd rather be roughed\nup, that is.

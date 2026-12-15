@@ -1,33 +1,33 @@
-command,flash
-message,少年,んぐっ……んぅぅ……っ！
-command,expression1
-message,リオナ,くすっ……\nもうビクビクしてんじゃん♡
-command,expression3
-message,リオナ,まさか精液出ちゃうわけ？\w\nあんだけ逆らったクセに\n足で踏まれて速攻お漏らししちゃうんだ♡
-command,expression1
-message,リオナ,……もう堕ちてんでしょ？\nこの変態♡
-command,expression3
-message,リオナ,いいよ？\w\nだったらこのまま\n情っさけなくイかせてあげる♡
-message,リオナ,そのかわり、今後は\nあたしが命じたら\nちゃんとちんぽ振って媚びること♡
-command,expression1
-message,リオナ,……わかったらさったとイけば？\w\nほら、びゅるるるるーっ♡
-command,flash
-message,少年,んぅぅぅぅ……っ！
-finish,damege
-finish,strike
-command,flash,expression2
-message,リオナ,……あはっ、出たでた♡\w\n命令した瞬間に射精とか\nどーしようもないマゾちんぽじゃん♡
-command,expression1
-message,リオナ,もう普通のエッチじゃ\n満足できない身体になってんじゃないの？\w\n次はどんな命令してほしいわけ？♡
-command,expression3
-message,リオナ,フーフー言ってないで\nなんとか言いなさいよ？\w\nほらほら……っ♡
-command,normal
-finish,end
-command,expression1
-message,リオナ,……はい、おしまい♡\w\nお尻に潰されて\n搾られるのは気持ちよかった？
-command,expression3
-message,リオナ,あんたが素直になれるなら\nまたこーやって\nちんぽ踏んづけて搾ってあげる♡
-command,expression1
-message,リオナ,だから次からも\nちゃーんと媚びておねだりすんのよ？
-command,expression3
-message,リオナ,あんたはもう\nあたしの飼い犬なんだから……♡
+command	flash
+message	Boy	Nguh... nngh...!
+command	expression1
+message	Riona	Heh...\nYou're already twitching, aren't you?♡
+command	expression3
+message	Riona	No way you're actually gonna shoot\nsemen?\w After all that defiance, you\nmake a mess the second I step on you♡
+command	expression1
+message	Riona	......You've already fallen, haven't\nyou? You pervert♡
+command	expression3
+message	Riona	Sure?\w\nThen I'll just let you cum\nlike the spineless thing you are♡
+message	Riona	In exchange, from now on, when I give\nyou an order, you'll properly wag your\ncock and grovel♡
+command	expression1
+message	Riona	If you understand, why not hurry up\nand cum?\w There, spurrrrrrt♡
+command	flash
+message	Boy	Nnnghhh...!
+finish	damege
+finish	strike
+command	flash	expression2
+message	Riona	Ahaha, there it goes, there it goes♡\w\nCumming the instant I give an order―\nyou're one hopeless maso cock♡
+command	expression1
+message	Riona	You've gotten to where normal sex\nisn't enough anymore, haven't you?\w\nSo what order do you want next?♡
+command	expression3
+message	Riona	Don't just huff and puff―\nsay something, will you?\w\nCome on, come on...♡
+command	normal
+finish	end
+command	expression1
+message	Riona	......There, all done♡\w\nDid being crushed under my ass\nand milked feel good?
+command	expression3
+message	Riona	If you can be honest for once,\nI'll stomp your cock and milk it\nlike this again♡
+command	expression1
+message	Riona	So from now on,\nyou'll grovel and beg properly, got it?
+command	expression3
+message	Riona	You're already\nmy pet dog, after all...♡

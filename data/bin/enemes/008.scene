@@ -1,112 +1,112 @@
-command,white,expression2,fade_in,shake
-sound,electrical1
-message,nil,―――キィィィィ……ン！
-sound,bind1
-command,shake,uprize_haze
-message,少年,……っ！
-command,expression3
-message,リオナ,あはっ、ちゃんと装置も効果あるみたいじゃん♡\w\nまんこ触れただけでもこの反応……ｗ
-command,expression2
-message,リオナ,……ま、せいぜいガマンしてみなさいよ？
-command,expression1
-message,リオナ,ゆっくりと確実に……\nあたしの膣内で\n嫐り殺しにしてあげるから♡
+command	white	expression2	fade_in	shake
+sound	electrical1
+message	nil	―――Kiiiiin...!
+sound	bind1
+command	shake	uprize_haze
+message	Boy	...!
+command	expression3
+message	Riona	Ahaha, looks like the device works\ntoo♡\w Just touching my pussy gets this\nreaction... lol
+command	expression2
+message	Riona	...Well, try to hold out as long as you\ncan, okay?
+command	expression1
+message	Riona	Slowly but surely...\nI'm gonna torment you to death\ninside my pussy♡
 turn
-command,expression2
-message,リオナ,……それじゃ挿入れてくわね♡
-sound,fera1
-command,attack
-attack,mash,14,0.11
-command,normal,expression1
-message,リオナ,ふーん……ガマンできるんだ？\w\nま、これくらいは耐えてくれなきゃ\n張り合いないしねー
-command,expression2
-message,リオナ,でも次も同じように耐えられるかしら……？
+command	expression2
+message	Riona	...Then I'll put it in now, okay?♡
+sound	fera1
+command	attack
+attack	mash	14	0.11
+command	normal	expression1
+message	Riona	Fuhn... So you can hold out?\w Well,\nyou've gotta take at least this much,\nor there's no challenge.
+command	expression2
+message	Riona	But I wonder if you can hold out just\nas well next time...?
 turn
-command,expression1
-message,リオナ,奥までたっぷり味わわせてあげる……♡
-sound,l_sex3
-command,attack
-attack,hold,16,0.12
-command,normal,expression4
-message,リオナ,へぇ……これも耐えるんだ？\w\nわかっちゃいたけど\nやっぱ内心イラっとくるわね
-command,expression2
-message,リオナ,……ま、イイ気でいられるのも\n時間の問題
-command,expression3
-message,リオナ,今日のあたしはマジなんだから……♡
-sound,Burdened1
-command,white,break_wear,position2,expression2,fade_in,shake
-message,nil,――がばっ
-message,少年,ひっ……！
+command	expression1
+message	Riona	I'll let you savor every bit of it, all\nthe way deep inside...♡
+sound	l_sex3
+command	attack
+attack	hold	16	0.12
+command	normal	expression4
+message	Riona	Heh... So you can endure this too?\w\nI knew it already, but\nit still really gets on my nerves.
+command	expression2
+message	Riona	...Well, it's only a matter of time\nbefore you stop feeling so good.
+command	expression3
+message	Riona	I'm serious today...♡
+sound	Burdened1
+command	white	break_wear	position2	expression2	fade_in	shake
+message	nil	――He bolted upright.
+message	Boy	Eek...!
 turn
-command,expression1
-message,リオナ,くすっ……情けないカッコ♡
-command,expression2
-message,リオナ,こんな体勢じゃ逃げられないわねー？
-command,expression3
-message,リオナ,もしこのまま犯されでもしたら\n\C[2]なんにもできずに搾り取られちゃう\C[0]\nんだろうけど……
-command,expression2
-message,リオナ,……それじゃつまんないから、\nせめてあんたの\n命乞いを聞いてあげる♡
-command,expression1
-message,リオナ,沈黙は受け入れたとみなすわよ？
-command,expression1
-attack,qte,100,0.09,リオナ,……あたしのまんこで\n天国味わってみたいとは思わない？.　,R_さからえない,きめられない,A_まけたくない,　,　,　
-command,expression4,normal
-message,リオナ,チッ……これもダメ？\w\n実は装置が効いてない\nなんてことないわよね？
+command	expression1
+message	Riona	Heh... What a pathetic sight♡
+command	expression2
+message	Riona	You can't get away in this position,\ncan you?
+command	expression3
+message	Riona	If you got raped like this, \C[2]you'd be\nmilked dry, unable to do a thing\C[0] I\nguess...
+command	expression2
+message	Riona	...That'd be boring, so\nat least I'll listen to\nyour begging for your life♡
+command	expression1
+message	Riona	I'll take silence as acceptance, got it?
+command	expression1
+attack	qte	100	0.09	Riona	...Don't you wanna\ntaste heaven in my pussy?　	R_Can't resist	Can't decide	A_Don't wanna lose	　	　	　
+command	expression4	normal
+message	Riona	Tch... Not this one either?\w\nThere's no way the device isn't\nworking, right?
 turn
-command,expression1
-message,リオナ,……まぁいいわ、\w\nだったらもうすこしだけ遊んであげる
-command,expression2
-message,リオナ,ペース上げてくから覚悟しなさい？
-command,position1,fps_high,attack
-sound,l_sex4_1L
-attack,hold,14,0.11
-command,fps_stand,expression4
-message,リオナ,ほんっと……いーかげんにしなさいよ
-message,リオナ,こっちが加減してるからって\n調子に乗って……
-message,リオナ,いいわ……\wそんなに壊されたいなら\nもっと出力上げてあげる
-command,expression2
-message,リオナ,いまさら後悔したって遅いんだから♡
-sound,powerup2
-command,white,fade_in
-message,少年,……っ
+command	expression1
+message	Riona	...Fine, whatever.\w\nThen I'll play with you a little longer.
+command	expression2
+message	Riona	I'm gonna pick up the pace, so brace\nyourself, okay?
+command	position1	fps_high	attack
+sound	l_sex4_1L
+attack	hold	14	0.11
+command	fps_stand	expression4
+message	Riona	Honestly... cut it out already.
+message	Riona	Just 'cause I'm going easy on you,\ndon't go getting carried away...
+message	Riona	Fine...\w If you're that eager to get\nbroken, I'll turn the output up even\nmore.
+command	expression2
+message	Riona	It's way too late for regrets now♡
+sound	powerup2
+command	white	fade_in
+message	Boy	...Ngh
 turn
-message,リオナ,くすっ……さっきより\nもっとすごいでしょ？
-command,expression1
-message,リオナ,あたしだって同じ失敗を\n繰り返したいわけじゃない
-message,リオナ,あんたが廃人化しないよう\nギリギリのとこで\n止めてたつもりだけど……
-command,expression3
-message,リオナ,……もうそんなこと\nどーでもいい♡
-command,expression2
-message,リオナ,あんたを組み伏せられるなら\nそれで……ね？♡
-sound,l_sex4_2L
-command,fps_high
-attack,mash,18,0.15
-command,fps_stand,normal,expression4
-message,リオナ,……もういい、わかった
-message,リオナ,こんなこと続けても仕方ないから、\n次でもうおわりにしましょ？
+message	Riona	Heh... More intense than\nbefore, huh?
+command	expression1
+message	Riona	It's not like I wanna make\nthe same mistake twice.
+message	Riona	I was keeping it just short\nof turning you into a\nvegetable, y'know...
+command	expression3
+message	Riona	...I don't care about\nthat anymore♡
+command	expression2
+message	Riona	If I can pin you down, then that's...\nenough, right?♡
+sound	l_sex4_2L
+command	fps_high
+attack	mash	18	0.15
+command	fps_stand	normal	expression4
+message	Riona	...Fine. I get it.
+message	Riona	There's no point dragging this out, so\nlet's make the next round the last,\nokay?
 turn
-sound,Burdened1
-command,position2,expression4,white,fade_in,shake
-message,少年,……っ！
-command,expression3
-message,リオナ,……ね、\wホントはあんたも\nわかってるでしょ？
-command,expression2
-message,リオナ,あたしに犯してもらえるのも\nこれが最期……
-command,expression1
-message,リオナ,もしこのまま\nあたしの責めを振り切ったとして、\nそこにあるのは退屈な日々……
-command,expression3
-message,リオナ,どれだけあたしに恋焦がれても、\nあたしに触れられるのは\nこれが最期なのよ？
-sound,kiss1
-command,white,fade_in
-message,nil,――くちゅ……っ♡
-message,少年,ひっ……！
-command,expression2
-message,リオナ,ほら、あたしのまんこ\nこんなにぐしょぐしょになって\nあんたのちんぽ欲しがってる……♡
-command,expression3
-message,リオナ,ここに毎日ちんぽを挿入れて、\n乾くヒマもなく犯され続ける\n未来だってあんたは選べるの……♡
-command,expression1
-message,リオナ,よく考えて答えを出しなさい
-command,expression2
-attack,qte,100,0.12,リオナ,…………あんたが求めてるものはなに？.　,A_故郷の姉達,R_支配と隷属,至福の快楽,　,　,　
-command,,normal,expression4
-message,リオナ,うそっ……ウソよ……っ
-message,リオナ,こんなこと、あっていいはずが……っ
+sound	Burdened1
+command	position2	expression4	white	fade_in	shake
+message	Boy	...Ngh!
+command	expression3
+message	Riona	...See?\w You actually know it too,\ndon't you?
+command	expression2
+message	Riona	This is the last time\nyou'll get to be fucked by me...
+command	expression1
+message	Riona	If you manage to shake off\nmy torment and get away,\nall that's left is boring days...
+command	expression3
+message	Riona	No matter how badly you pine for me,\nthe last time you get to touch me\nis right now, got it?
+sound	kiss1
+command	white	fade_in
+message	nil	――Shlick...♡
+message	Boy	Eek...!
+command	expression2
+message	Riona	Look, my pussy\nis all soaking wet,\nbegging for your cock...♡
+command	expression3
+message	Riona	You could shove your cock in here\ndaily, fucked nonstop with no drying\nout―you can choose that future...♡
+command	expression1
+message	Riona	Think it over carefully, then give me\nyour answer.
+command	expression2
+attack	qte	100	0.12	Riona	............So, what is it you want?　	A_Big Sisters Back Home	R_Dominance & Submission	Blissful Pleasure	　	　	　
+command		normal	expression4
+message	Riona	No way... It can't be...!
+message	Riona	Something like this... can't be\nhappening...!

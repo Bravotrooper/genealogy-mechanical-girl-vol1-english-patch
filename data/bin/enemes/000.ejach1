@@ -1,29 +1,29 @@
-command,expression1,flash
-message,少年,あぁっ、やめてぇ……っ！
-command,expression2
-message,リオナ,……はぁ？\w\nだれにクチきいてんのよ、\nこのマゾちんぽ
-message,リオナ,そんなこと言われて\nやめるわけないでしょ？
-command,expression1
-message,リオナ,あんたは射精するのが仕事なんだから、\n余計なこと考えずに\n精液搾り取られてればいいの
-message,リオナ,対等なつもりで話しかけないでくれる？\nこの家畜
-finish,damege
-message,少年,あぁぁぁぁっ……
-command,expression2
-finish,strike
-message,リオナ,はーい、敗け犬せーえき\n搾精完了ー
-message,リオナ,ちゃーんとお射精できてえらいでちゅねー
-message,リオナ,牛さんみたいに精液搾り取られるのは\n気持ちよかったかなー？
-command,expression1
-message,リオナ,なんて……キモいのよ、このマゾ豚っ
-message,リオナ,まずその女の子みたいな喘ぎ声を\nやめなさいよね？
-message,リオナ,べつに男がやっても可愛くないから
-message,少年,……っ、……っ！
-command,normal
-finish,end
-command,expression2
-sound,stop
-message,リオナ,……はい、おしまい
-command,expression1
-message,リオナ,これでわかったでしょ？\w\nあんたは精液搾られるだけの\n家畜だってこと
-command,expression2
-message,リオナ,わかったら次からは抵抗しないで\nちゃんと指示には従うこと\w\n……いいわね？
+command	expression1	flash
+message	Boy	Aah, stop iiit...!
+command	expression2
+message	Riona	...Hah?\w\nWho do you think you're\ntalking back to, maso dick?
+message	Riona	You think I'd stop just\nbecause you said that?
+command	expression1
+message	Riona	Your job is to cum, so stop thinking\nabout unnecessary stuff and just let\nyour semen get milked out.
+message	Riona	Don't talk to me like we're equals,\nlivestock.
+finish	damege
+message	Boy	Aaaaaaah......
+command	expression2
+finish	strike
+message	Riona	Aaand, loser-dog seed ―\nmilking complete～
+message	Riona	You did a big-boy squirt all proper,\nsuch a good boy for Mama～
+message	Riona	Was it nice, getting your semen milked\nout like a cow～?
+command	expression1
+message	Riona	What the... that's gross, you maso pig!
+message	Riona	First off, stop making those girly\nmoans, okay?
+message	Riona	It's not cute when a guy does it\nanyway.
+message	Boy	Nngh... Nngh!
+command	normal
+finish	end
+command	expression2
+sound	stop
+message	Riona	...There, all done.
+command	expression1
+message	Riona	Now you get it, right?\w\nYou're just livestock meant\nto have your semen milked.
+command	expression2
+message	Riona	If you get it, then don't resist next\ntime, and follow my instructions\nproperly\w ...Got it?

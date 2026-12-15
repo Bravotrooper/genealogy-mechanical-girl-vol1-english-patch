@@ -1,61 +1,61 @@
-command,flash,shake
-sound,damege1
-message,nil,――ドガッ
-message,少年,うぐ……っ
-command,expression1
-message,リオナ,はぁーめんどくさ……\w\nこんなの機械で済ませらんないわけ？
-command,expression3
-message,リオナ,データ採取だかなんだか知んないけど\n自分でやんなさいよね、\nクソ貧乳
-message,少年,うぅっ……
-command,tutorial,expression2
-message,リオナ,ま……お仕置きされるのがイヤなら\nヘタな抵抗はしないことね
-command,tutorial,expression1
-message,リオナ,……あんたに抵抗できればの話だけど
+command	flash	shake
+sound	damege1
+message	nil	―Wham
+message	Boy	Ugh...!
+command	expression1
+message	Riona	Haaah... what a pain...\w\nCan't a machine just do this?
+command	expression3
+message	Riona	Dunno if this is data collection or\nwhat, so do it yourself, shitty\nflat-chest.
+message	Boy	Uugh...
+command	tutorial	expression2
+message	Riona	Well... if you don't want to be\npunished, then don't put up a\nhalf-assed fight.
+command	tutorial	expression1
+message	Riona	...Though that's only if you can fight\nback.
 turn
-command,tutorial,expression2
-message,リオナ,じゃ、搾ってくわよー
-sound,l_fap2
-command,attack
-attack,mash,12,0.07
-command,expression3
-message,リオナ,チッ……なかなか出ないわね\w\n
-command,expression2
-message,リオナ,めんどくさいし\nもうちょい強めにシゴいちゃお
-message,少年,……っ
-command,normal
+command	tutorial	expression2
+message	Riona	Alright, time to milk you～
+sound	l_fap2
+command	attack
+attack	mash	12	0.07
+command	expression3
+message	Riona	Tch... it's really not coming out\w\n
+command	expression2
+message	Riona	What a pain...\nI'll just stroke it harder.
+message	Boy	......ngh
+command	normal
 turn
-message,リオナ,ほらっ、はぁはぁ言ってないで\n次いくわよ？
-sound,l_fap2
-command,fps_high,attack
-attack,mash,13,0.08
-command,normal,fps_stand,expression3
-message,少年,うぅっ……
-message,リオナ,はぁ……っ\nなんで射精しないのこいつ！？
-message,リオナ,あぁ、もうっ！\nめんどくさい……っ！
-sound,fera1
-command,position2,flash
-message,nil,――ズプ……ッ
-message,少年,……っあぁっ！
-message,リオナ,こうすりゃ無理やりにでも\n射精させられるでしょ？
-message,リオナ,痛い思いしなくてすむだけ\nありがたいと思いなさいよね？
-message,少年,ぅぅ……っ
+message	Riona	Come on, quit panting like that.\nWe're moving on to the next one, okay?
+sound	l_fap2
+command	fps_high	attack
+attack	mash	13	0.08
+command	normal	fps_stand	expression3
+message	Boy	Uugh...
+message	Riona	Haaah...ngh\nWhy won't this guy cum!?
+message	Riona	Aah, come on!\nWhat a pain...!
+sound	fera1
+command	position2	flash
+message	nil	――Shlup...!
+message	Boy	...Aah!
+message	Riona	This way I can make you cum\nwhether you like it or not, right?
+message	Riona	You should be grateful you don't\nhave to feel any pain, got it?
+message	Boy	Uu...!
 turn
-message,リオナ,……あんたは言いつけどおり\n射精してればいいんだから
-command,expression1
-sound,l_faprush1
-command,attack
-attack,mash,14,0.1
-command,,normal,expression3
-message,少年,……っ、くぅ……っ
-message,リオナ,はぁ……っ、なんでまだ出ないわけ！？\w\n壊れてんじゃないのコレ！？
+message	Riona	...You just do as you're told\nand cum. That's all.
+command	expression1
+sound	l_faprush1
+command	attack
+attack	mash	14	0.1
+command		normal	expression3
+message	Boy	...Ngh, kuh...
+message	Riona	Haaah...ngh, why won't it come out\nyet!?\w Is this thing broken or what!?
 turn
-message,リオナ,こうなったらなにがなんでも\n射精させてやる……っ
-message,リオナ,このあたしが精液採取程度\nこなせないなんて\n認められるわけないでしょ……っ！？
-message,リオナ,絶対搾り取ってやるから\n覚悟しなさい……っ！
-sound,l_faprush1
-command,fps_high,attack
-attack,mash,18,0.12
-command,fps_stand,normal
-message,リオナ,はぁ……っ、はぁ……っ
-message,リオナ,なんで射精しないのよこいつ……
-message,リオナ,まさか、あたしがそんな――
+message	Riona	Fine, then I'll make you cum\nno matter what it takes...!
+message	Riona	Me, unable to handle something as\nsimple as semen collection? You think I\ncould accept that...!?
+message	Riona	I'm definitely gonna milk it out of you,\nso brace yourself...!
+sound	l_faprush1
+command	fps_high	attack
+attack	mash	18	0.12
+command	fps_stand	normal
+message	Riona	Haa... ngh, haa... ngh
+message	Riona	Why won't this guy cum...?
+message	Riona	Don't tell me I'm that―

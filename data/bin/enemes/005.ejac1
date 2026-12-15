@@ -1,28 +1,28 @@
-command,flash
-message,少年,んぅっ……んうぅ……っ！
-command,expression3
-message,リオナ,くすっ……もう限界？\w\nちょっと強く踏んだだけでコレとか\nほんとザコくて笑えるんだけど♡
-command,expression2
-message,リオナ,……ほらほら、\wこーやって\n裏側ぐりぐりされんのが好きなんでしょ？
-command,expression3
-message,リオナ,違うならなんとか言ってみなさいよ？\nうりうり……♡
-command,flash
-message,少年,んぅぅぅぅ……っ！
-finish,damege
-finish,strike
-command,expression2
-message,リオナ,……あはっ、出たでた♡\w\nマゾせーしお漏らしお疲れさまー♡
-command,expression3
-message,リオナ,べつに射精で返事しろとは\n言ってないんだけど？ｗ\w\nびゅるびゅる漏らしてバッカみたい♡
-command,expression2
-message,リオナ,……っていうか\nちょっと出しすぎじゃない？\w\nいったいどんだけ溜めてたのよあんた♡
-command,expression3
-message,リオナ,あたしの足にイジメられんの\nそんなに楽しみだったんだ？\w\n……この変態っ♡
-command,normal,expression1
-finish,end
-command,expression1
-message,リオナ,……はい、おわり♡\w\nお尻に敷かれて踏んづけられんのは\n気持ちよかった？
-command,expression3
-message,リオナ,あんたがムダに反抗しなきゃ\nこれからもずーっと\nこうしてイジメて搾ってあげる♡
-command,expression1
-message,リオナ,わかったら次も\nちゃーんと精液溜めて待ってんのよ？\w\nあたし専用のマゾ犬らしくね♡
+command	flash
+message	Boy	Ngh...nnghhh...!
+command	expression3
+message	Riona	Heh...at your limit already?\w Just step\na little harder and you do this? You're\nso pathetic it's hilarious♡
+command	expression2
+message	Riona	...Here, here.\w Like this― you like it\nwhen I grind the underside, don't you?
+command	expression3
+message	Riona	If I'm wrong, then try saying\nsomething? Grind, grind...♡
+command	flash
+message	Boy	Nnnghhhh...!
+finish	damege
+finish	strike
+command	expression2
+message	Riona	...Ahaha, it came, it came♡\w\nMaso seed making a mess―good job♡
+command	expression3
+message	Riona	I never told you to answer with\nejaculation, did I? lol\w Spurting it out\nlike that―what an idiot♡
+command	expression2
+message	Riona	...Okay, actually, isn't that way too\nmuch?\w How long were you holding that\nin, huh?♡
+command	expression3
+message	Riona	You were that excited to be\nbullied by my foot?\w\n...You pervert♡
+command	normal	expression1
+finish	end
+command	expression1
+message	Riona	...There, all done♡\w\nDid it feel good, getting sat on\nby my butt and stepped on?
+command	expression3
+message	Riona	As long as you don't put up pointless\nresistance, I'll keep bullying you\nand milking you like this forever♡
+command	expression1
+message	Riona	If you get it, then next time too, make\nsure to save up your semen and wait?\w\nLike my personal maso dog♡

@@ -1,33 +1,33 @@
-command,flash,attack
-sound,l_fap2
-message,少年,んっ……ふぅっ……っ
-command,expression2
-message,リオナ,くすっ……♡\nちょっとは耐えてると思ったのに\nもうガマンできずにシコっちゃったんだ？
-command,expression1
-message,リオナ,……あたしのまんこ\nそんなに美味しかった？\w\nそれともニオイにやられちゃったとか……♡
-command,expression2
-message,リオナ,……ま、どっちにしたって\n最初からわかりきってたことだけど♡
-command,expression3
-message,リオナ,もうあんたは自分の意志じゃ\nあたしの命令に逆らえない……♡
-message,リオナ,これからあんたは\nミジメにおまんこ舐めさせられながら\nひとりでシコって射精すんの♡
-command,expression2
-message,リオナ,それがあたしへの絶対服従の証だって、\n頭ではわかってるのに\n止められないままね……♡
-message,少年,んんっ……んぅぅぅ……っ！
-finish,damege
-finish,strike
-command,expression1
-message,リオナ,……あはっ、出たでた♡\w\nもう完全に堕ちちゃってんじゃん\nこのマゾちんぽ♡
-command,expression3
-message,リオナ,おまんこ舐めさせられながら\nびゅるびゅるすんのは気持ちイイ？\w\nホント……変態すぎて笑えるんだけど♡
-command,expression2
-message,リオナ,……ほら、そんなに好きなら\nもっとぐりぐり押しつけたげる♡\w\n喘いでないでしっかりシコシコしなさいよ♡
-command,expression2
-message,リオナ,あたしの誘惑に屈した証なんだから、\n最後まで一滴残さず\nぜーんぶ搾り出しなさいよね♡
-message,少年,んっ……ぅぅ……っ
-command,normal,expression3
-finish,end
-message,リオナ,……くすっ、ちゃんと最後まで出しきった？\w\n敗北宣言お疲れさま♡
-command,expression1
-message,リオナ,まぁ約束は約束だから、\nあたしのために働けば\nちゃんと解放はしてあげるわよ？
-command,expression2
-message,リオナ,そんな状態で帰っても\nあたし無しでまともな生活が\n送れるとは思えないけど……♡
+command	flash	attack
+sound	l_fap2
+message	Boy	Nn... haah... nn...
+command	expression2
+message	Riona	Heh...♡ I thought you'd hold out a\nlittle, but you couldn't help yourself\nand jerked off?
+command	expression1
+message	Riona	...Was my pussy\nthat delicious?\w\nOr did the smell get to you...♡
+command	expression2
+message	Riona	...Well, either way,\nit was obvious from the start♡
+command	expression3
+message	Riona	You can't disobey my orders anymore\nwith your own will...♡
+message	Riona	From now on, while you're forced to\nlick my pussy in pathetic humiliation,\nyou'll jerk off and cum all by yourself♡
+command	expression2
+message	Riona	Even though you know in your head\nthat it's proof of absolute obedience to\nme, you still can't stop yourself...♡
+message	Boy	Nnn... nnnggg...!
+finish	damege
+finish	strike
+command	expression1
+message	Riona	...Ahaha, there it is, there it is♡\w\nYou've completely fallen already,\nyou masochist cock♡
+command	expression3
+message	Riona	Does it feel good, spurting while you're\nforced to lick my pussy?\w Really...\nyou're so perverted it's hilarious♡
+command	expression2
+message	Riona	...Look, if you like it that much,\nI'll grind it against you even harder♡\w\nDon't just moan, jerk it properly♡
+command	expression2
+message	Riona	Since it's proof you gave in to my\ntemptation, you'd better milk out every\nlast drop, all of it, right to the end♡
+message	Boy	Ngh... uuuh...
+command	normal	expression3
+finish	end
+message	Riona	...Heh. Did you get it all out to the\nend?\w Good work on your declaration of\ndefeat♡
+command	expression1
+message	Riona	Well, a promise is a promise.\nIf you work for me,\nI'll properly set you free, okay?
+command	expression2
+message	Riona	Even if you went home in that state,\nI don't think you could manage\na decent life without me...♡

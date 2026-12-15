@@ -6,7 +6,7 @@
 #-----------------------------------------------------
 
 class Game_Player < Actor
-  PLAYER_NAME = '少年'
+  PLAYER_NAME = 'Boy'
   LIMIT_MEP = 255
   # 定数
   INIT_POS = {map: 1, x: 50, y: 50}    # プレイヤーの初期位置

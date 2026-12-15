@@ -105,7 +105,7 @@ class Window_EnemyList < Window_Selectable
         draw_text(rect_x, rect_y, @enemylist[index][:name])
       end
     else
-      draw_text(rect_x, rect_y, "？？？？？")
+      draw_text(rect_x, rect_y, "?????")
     end
   end
 # 決定処理
@@ -126,13 +126,13 @@ class Window_EnemyList < Window_Selectable
     case @scene
     when :battle
       if @enemylist.empty? || @enemylist[index].nil? || !enabled?(@enemylist[index][:id])
-        @help_window.set_item("戦闘シミュレーションが行えます")
+        @help_window.set_item("You can run a battle simulation.")
       else
         begin
-          help = sprintf("HLAタイプ：%s\n%s", hla_convert(Data_Enemy.hla(@enemylist[index][:id])), Data_Enemy.capture(@enemylist[index][:id]))
+          help = sprintf("HLA Type: %s\n%s", hla_convert(Data_Enemy.hla(@enemylist[index][:id])), Data_Enemy.capture(@enemylist[index][:id]))
         rescue
           select(0)
-          help = sprintf("HLAタイプ：%s\n%s", hla_convert(Data_Enemy.hla(@enemylist[index][:id])), Data_Enemy.capture(@enemylist[index][:id]))
+          help = sprintf("HLA Type: %s\n%s", hla_convert(Data_Enemy.hla(@enemylist[index][:id])), Data_Enemy.capture(@enemylist[index][:id]))
         end
         @help_window.set_item(help.nil? ? ' ' : help)
       end
@@ -143,19 +143,19 @@ class Window_EnemyList < Window_Selectable
       rescue
         @sprite.image = nil
       end
-      help = $system.narrow[:favorite] ? "\\C[5]お気に入りのみ\\C[1]\n" : "\n"
+      help = $system.narrow[:favorite] ? "\\C[5]Favorites only\\C[1]\n" : "\n"
       @help_window.set_text(
         help = help + \
-        "プレイ：" + Vocab::EnemyProperty[:play][$system.narrow[:play]] +  \
-        "　見た目：" + Vocab::EnemyProperty[:age][$system.narrow[:age]] +  \
-        "　髪型：" + Vocab::EnemyProperty[:hair][$system.narrow[:hair]] +  \
-        "　胸のサイズ：" + Vocab::EnemyProperty[:bust][$system.narrow[:bust]] +  \
-        "　服装：" + Vocab::EnemyProperty[:clothes][$system.narrow[:clothes]] +  \
-        "\n靴下：" + Vocab::EnemyProperty[:socks][$system.narrow[:socks]] +  \
-        "　装飾品：" + Vocab::EnemyProperty[:accessory][$system.narrow[:accessory]] +  \
-        "　種族：" + Vocab::EnemyProperty[:race][$system.narrow[:race]] +  \
-        "　HLA：" + Vocab::EnemyProperty[:hla][$system.narrow[:hla]] +  \
-        "　戦闘形式：" + Vocab::EnemyProperty[:mode][$system.narrow[:mode]]
+        "Play:" + Vocab::EnemyProperty[:play][$system.narrow[:play]] +  \
+        "　Appearance:" + Vocab::EnemyProperty[:age][$system.narrow[:age]] +  \
+        "　Hairstyle:" + Vocab::EnemyProperty[:hair][$system.narrow[:hair]] +  \
+        "　Breast size:" + Vocab::EnemyProperty[:bust][$system.narrow[:bust]] +  \
+        "　Outfit:" + Vocab::EnemyProperty[:clothes][$system.narrow[:clothes]] +  \
+        "\nSocks:" + Vocab::EnemyProperty[:socks][$system.narrow[:socks]] +  \
+        "　Accessories:" + Vocab::EnemyProperty[:accessory][$system.narrow[:accessory]] +  \
+        "　Race:" + Vocab::EnemyProperty[:race][$system.narrow[:race]] +  \
+        "　HLA:" + Vocab::EnemyProperty[:hla][$system.narrow[:hla]] +  \
+        "　Battle Style:" + Vocab::EnemyProperty[:mode][$system.narrow[:mode]]
       )
     end
   end

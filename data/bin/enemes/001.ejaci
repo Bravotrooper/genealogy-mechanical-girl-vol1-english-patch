@@ -1,27 +1,27 @@
-command,flash
-message,少年,うっ……うぅ……っ
-command,expression1
-message,リオナ,くすっ……なになに？\w\n前かがみでチンポ押さえたりして……♡
-message,リオナ,まさかもうお漏らしなんて言わないわよね？\w\nまだ触れられてすらないのに……♡
-command,expression2
-message,リオナ,……ほら、もっと見て興奮して？
-message,リオナ,あたしの乳首に吸いついて\nちゅーちゅーするところ、\n頭ん中で想像してみて……？♡
-command,flash
-message,少年,あぁっ……ダメぇ……っ
-finish,damege
-finish,strike
-command,expression1
-message,リオナ,くすっ……あんたマジ？\w\n触られてもないのに\n射精したんだけどｗ
-message,リオナ,あたしの身体で\nそんなにこーふんしちゃったんだ♡\w\n……気持ちわる♡
-command,expression3
-message,リオナ,ま、あたしは楽だからイイけどね♡
-message,リオナ,どーせ出すなら\nカラっぽんなるまで出しきんなさいよ？\nくすくすっ……♡
-command,normal
-finish,end
-command,expression1
-message,リオナ,……はい、おしまい♡\n\wこんなに出して\nホント情けないマゾちんぽ♡
-command,expression3
-message,リオナ,触れられもせず\n射精させられるのは気持ちよかった？\n童貞くん……♡
-command,expression1
-message,リオナ,ま、あたしの言いつけどおり\n射精できたのは事実だし、\nせっかくだからもうちょい遊んであげる♡
-message,リオナ,優しいリオナちゃんに感謝しなさいよね？\nふふふ……っ♡
+command	flash
+message	Boy	Ugh... uu...
+command	expression1
+message	Riona	Heh... what's this, hmm?\w\nHunched over, clutching your cock...♡
+message	Riona	Don't tell me you're already making a\nmess?\w I haven't even touched you\nyet...♡
+command	expression2
+message	Riona	...Come on, look more and get turned\non.
+message	Riona	Picture it in your head: you,\nlatching onto my nipple and\ngoing suck-suck...?♡
+command	flash
+message	Boy	Aah... no...
+finish	damege
+finish	strike
+command	expression1
+message	Riona	Heh... you serious?\w\nI didn't even touch you,\nand you came? Hehe
+message	Riona	You got that worked up\nover my body♡\w\n...Gross♡
+command	expression3
+message	Riona	Well, it's easier on me,\nso I don't mind♡
+message	Riona	If you're gonna cum anyway, then cum\ntill you're totally empty, got it? Heh\nheh...♡
+command	normal
+finish	end
+command	expression1
+message	Riona	There, all done♡\n\wYou came that much...\nWhat a pathetic maso dick♡
+command	expression3
+message	Riona	Did it feel good, getting made to cum\nwithout being touched once?\nVirgin-kun...♡
+command	expression1
+message	Riona	Well, you did cum just like I told you,\nso that's a fact. And since we're\nhere, I'll play with you a little more♡
+message	Riona	Be grateful to kind Riona-chan, okay?\nFufufu...♡

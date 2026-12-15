@@ -34,7 +34,7 @@ class Window_MusicList < Window_Selectable
   # 項目の描画
   def draw_item(index, rect_x, rect_y)
     if index == 0
-      draw_text(rect_x, rect_y, "デフォルトに戻す")
+      draw_text(rect_x, rect_y, "Restore Defaults")
     else
       # 再生中の曲名を緑点灯
       if $system.on_juke[:play] == index
@@ -44,11 +44,11 @@ class Window_MusicList < Window_Selectable
       end
       # 戦闘設定状況を表示
       if $system.on_juke[:battle] == index
-        draw_text(rect_x + 430, rect_y, "\\C[3]戦闘シミュ")
+        draw_text(rect_x + 430, rect_y, "\\C[3]Battle Simulation")
       end
       # 敗北設定状況を表示
       if $system.on_juke[:rec] == index
-        draw_text(rect_x + 540, rect_y, "\\C[3]回想")
+        draw_text(rect_x + 540, rect_y, "\\C[3]Recollection")
       end
     end
   end

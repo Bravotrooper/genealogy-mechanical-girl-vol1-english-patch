@@ -1,29 +1,29 @@
-command,flash
-message,少年,うっ……うぅっ……
-command,expression1
-message,リオナ,えー、なになにー？\w\nはぁはぁ言っててウケるんだけど♡
-command,expression2
-message,リオナ,まさかぁ……\wもう出ちゃいそうなんて\n言わないよね？
-command,expression3
-message,リオナ,あたしまだ\n触ってすらないんだけど……ｗ
-message,リオナ,もしホントにそーなら\nどうしよーもない変態じゃん♡
-command,expression2
-message,リオナ,ねぇなんとか言いなさいよｗ\w\n……このマゾっ♡
-command,flash
-message,少年,あぁっ……そんな……ぁっ
-finish,damege
-finish,strike
-message,リオナ,……あはっ、マジで出した♡\w\n罵られてトドメ刺されちゃったわけ？
-command,expression3
-message,リオナ,おっぱい見せつけられただけでコレとか\nどんだけ早漏なのよｗ♡\w\nこのバカちんぽ♡
-command,expression1
-message,リオナ,……っていうか出しすぎなんだけど♡\w\nこんなに汚してどーしてくれんの？\nくすくす……っ♡
-command,normal
-finish,end
-command,expression2
-message,リオナ,……はい、マゾ射精お疲れさまー♡\w\nちんぽに触れられもせず射精させられて\nどんな気分……？
-command,expression3
-message,リオナ,バカにされながらおっぱいに敗けるのが\nさいこーに気持ちイイんでしょ？\nくすくす……♡
-command,expression1
-message,リオナ,ま、かわいそーだから\nもうちょっとだけ遊んであげる♡
-message,リオナ,早漏に付き合ってあげる\n優しいリオナちゃんに感謝しなさいよね？\nくそザコちんぽくん♡
+command	flash
+message	Boy	Ugh... uuh...
+command	expression1
+message	Riona	Ehh? What's up, what's up?\w\nAll that panting's hilarious♡
+command	expression2
+message	Riona	No way...\w\nYou're not gonna say\nyou're about to cum, are you?
+command	expression3
+message	Riona	I haven't even\ntouched you yet... hehe
+message	Riona	If that's really true,\nyou're a completely hopeless pervert♡
+command	expression2
+message	Riona	Hey, say something already, hehe\w\n...You masochist♡
+command	flash
+message	Boy	Aah... no way... ah...
+finish	damege
+finish	strike
+message	Riona	...Ahaha, you really came♡\w\nSo the insults finished you off?
+command	expression3
+message	Riona	Just showing you my boobs and you're\nlike this? How much of a quick shot\nare you? hehe♡\w You dumb dick♡
+command	expression1
+message	Riona	...Okay, that's way too much♡\w\nWhat are you gonna do about this mess?\nHehe...♡
+command	normal
+finish	end
+command	expression2
+message	Riona	...Yes, good job on that maso\nclimax～♡\w How's it feel to cum with\nyour dick never even touched...?
+command	expression3
+message	Riona	Getting mocked and losing to my boobs\nfeels the absolute best, doesn't it?\nHehe...♡
+command	expression1
+message	Riona	Well, since I feel sorry for you,\nI'll play with you just a little more♡
+message	Riona	I'll play along with your quick-shot, so\nbe grateful to kind Riona-chan, got it?\nShitty weakling dick-kun♡

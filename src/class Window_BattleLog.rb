@@ -174,11 +174,11 @@ class Window_BattleLog < Window_Origin
     if subject.instance_of?(Game_Player)
       case value <=> 0
       when 1 # ダメージ
-        add_text(sprintf(Vocab::ActorLoss, subject.name, '射精ゲージ', value))
+        add_text(sprintf(Vocab::ActorLoss, subject.name, 'Ejaculation Gauge', value))
       when 0 # ノーダメージ
         add_text(sprintf(Vocab::ActorNoDamage, subject.name))
       when -1 # 回復
-        add_text(sprintf(Vocab::ActorRecovery, subject.name, '射精ゲージ', -value))
+        add_text(sprintf(Vocab::ActorRecovery, subject.name, 'Ejaculation Gauge', -value))
       end
     elsif subject.instance_of?(Enemy)
       return
@@ -261,7 +261,7 @@ class Window_BattleLog < Window_Origin
   end
   # 敗北回想選択の表示
   def display_recollect
-    add_text("敗北シーンを見ますか？")
+    add_text("View the Defeat Scene?")
   end
   # レベルアップメッセージの表示
   def display_levelup(level)

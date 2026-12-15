@@ -1,32 +1,32 @@
-command,flash
-message,少年,やっ……ダメ、もう……っ！
-command,expression2
-message,リオナ,んー……ふふっ♡\nもうダメ？\n精子れちゃう？♡
-command,expression1
-message,リオナ,いいよ……んちゅっ♡\nあんたが敗けひゃうのも仕方ないこと♡
-command,expression2
-message,リオナ,こんな卑怯な方法使われて\nイかされたからって、\nだれもあんたを責めたりひないから♡
-command,expression1
-message,リオナ,だからぜーんぶ、イヤなことも忘れて\nあたしの口にぶひまけちゃお？♡
-command,expression2
-message,リオナ,もう気持ひイイことしか\n考えられなくなっちゃうくらい\nこのお口でマゾ奴隷に堕とひてあげるから♡
-command,flash
-message,少年,やだっ、やらぁぁ……っ！
-finish,damege
-finish,strike
-message,リオナ,んっ、くっ……♡\nせーしきたぁ……っ♡
-message,リオナ,喉の奥、ビュルビュルって\nからみついて……っ♡
-command,expression3
-message,リオナ,んっ……じゅるるっ♡\w\nほら、もっと吸い出してあげる♡\w\n一滴だって残したら許さないんらからっ♡
-command,expression1
-message,リオナ,きんたまン中空っぽになるまで出し切って\n頭ン中あたしでいっぱいにしよ♡\w\n……じゅるるるっ♡
-message,少年,やめっ……壊れちゃっ……っ
-command,normal,expression1
-finish,end
-command,position1,expression2
-message,リオナ,んーっ……ぷはっ♡\w\nごちそうさま♡\w\nお口に中出し気持ちよかった？
-command,expression3
-message,リオナ,なーんて……\w気持ちよすぎて\nもう放心状態って感じじゃん♡\w\nくすっ……情っさけな♡
-message,リオナ,これからもあんたが望めば\n毎日だって咥えて\n根こそぎ精液吸い出してあげる♡
-command,expression1
-message,リオナ,そんな生活、案外悪くないでしょ？\w\n……あたし専用のマゾ犬くん♡
+command	flash
+message	Boy	Ah... no, I can't... not anymore...!
+command	expression2
+message	Riona	Mmh... Fufu♡\nAt your limit already?\nIs your sperm leaking out?♡
+command	expression1
+message	Riona	It's okay... Mm-chu♡\nIt's only natural you'd wose♡
+command	expression2
+message	Riona	Just 'cause a dirty trick was used on\nyou and you were made to cum―\nnobody's gonna bwame you♡
+command	expression1
+message	Riona	So forget aww the bad stuff,\nand unwoad it in my mouth, okay?♡
+command	expression2
+message	Riona	Until feewing good is the only thing you\ncan think about― I'll make you a maso\nslave with this mouth♡
+command	flash
+message	Boy	No! I won't, I won't...!
+finish	damege
+finish	strike
+message	Riona	Nn, ngh...♡\nHere comes the sperm...♡
+message	Riona	It's spurting down my throat,\ncoiling around...♡
+command	expression3
+message	Riona	Nn... shlurp♡\w Here, I'll suck out even\nmore for you♡\w If you leave even one\ndrop, I won't fowgive you♡
+command	expression1
+message	Riona	Squeeze it all out till your balls are\nempty, and fill your head up with me♡\w\n...shlurrrp♡
+message	Boy	Stop... I'm gonna break...!
+command	normal	expression1
+finish	end
+command	position1	expression2
+message	Riona	Mmmh... pwah♡\w\nThanks for the meal♡\w\nDid cumming in my mouth feel good?
+command	expression3
+message	Riona	Just kidding...\w It felt so good\nyou're totally dazed now, huh♡\w\nHeh... spineless♡
+message	Riona	And from now on, whenever you want,\nI'll take it in my mouth every day\nand suck out every last drop of semen♡
+command	expression1
+message	Riona	A life like that isn't so bad, huh?\w\n...My own personal maso-dog boy♡

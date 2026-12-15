@@ -1,36 +1,36 @@
-command,flash
-sound,sex3
-message,少年,あっ……やぁ……っ♡
-command,expression3
-message,リオナ,あーあ、あんなナマイキ言ったクセに\nもうお漏らし？
-command,expression2
-message,リオナ,せっかくおもしろいデータが\n取れると思って期待したのに……
-command,expression1
-message,リオナ,こんなザコにどうして\nいままで苦戦してたんだか……ｗ
-command,expression2
-message,リオナ,……ほら、ちゃんと\n息吸って耐えなさいよ？
-message,リオナ,あんただって\n廃人にまではなりたくないでしょ？\w\nほらほら……っ♡
-command,flash
-message,少年,あぁっ……あぁぁ……っ♡
-finish,damege
-finish,strike
-command,expression3
-message,リオナ,……あはっ、ホントに出した♡\w\nどんだけ弱っちいわけ？\nこのくそザコちんぽ♡
-command,expression2
-message,リオナ,まんこで搾り取られんの\nそんな気持ちよかったんだ？\w\nやっぱここには逆らえないのねーｗ
-command,expression3
-message,リオナ,ってか、マジでザコすぎて拍子抜けｗ\w\nこんなことなら\n最初からこーしとけば良かったじゃん♡
-command,expression2
-message,リオナ,ほら、サボってないで\nちゃんと最後まで精液絞りなさいよ？
-message,リオナ,このあたしに中出しできる\n最初で最期のチャンスなんだから……♡
-message,少年,ぁ……っ、ぅ……っぅぅっ！
-command,normal,expression1
-finish,end
-sound,fera2
-message,リオナ,……はい、おしまい♡
-command,expression2
-message,リオナ,ほんっと早かったわねーｗ\w\nもしかして膣内じゃないと\nイけないように調教されてたとか？
-command,expression1
-message,リオナ,……ま、なんにせよ\nこれで二度と\n舐めたクチもきけなくなったでしょ？
-command,expression2
-message,リオナ,これからあんたがナマイキ言うたび、\nこーやって搾って\nわからせてやればいいんだから♡
+command	flash
+sound	sex3
+message	Boy	Ah... no...♡
+command	expression3
+message	Riona	Aww, all that cocky talk,\nand now you're making a mess already?
+command	expression2
+message	Riona	And I was so hoping I'd get\nsome interesting data out of this...
+command	expression1
+message	Riona	How'd I ever struggle\nwith a weakling like this... heh.
+command	expression2
+message	Riona	...Come on, breathe properly\nand tough it out, okay?
+message	Riona	You don't wanna end up\na total wreck either, right?\w\nCome on, come on...♡
+command	flash
+message	Boy	Aah... aahhh...♡
+finish	damege
+finish	strike
+command	expression3
+message	Riona	...Ahaha, you really came♡\w\nHow weak can you get?\nYou shitty little weakling dick♡
+command	expression2
+message	Riona	Getting milked dry by my pussy felt\nthat good?\w Guess you can't defy this\nafter all, huh～heh
+command	expression3
+message	Riona	I mean, you're so weak it's a letdown.\nHeh\w If it was gonna be like this, I\nshould've just done this from the start♡
+command	expression2
+message	Riona	Come on, no slacking off. Milk out\nevery last drop of semen, okay?
+message	Riona	This is your first and last chance\nto cum inside me...♡
+message	Boy	Ah... ngh... nghhh...!
+command	normal	expression1
+finish	end
+sound	fera2
+message	Riona	...There, all done♡
+command	expression2
+message	Riona	Wow, that was really fast, huh～heh\w\nCould it be you were trained\nonly to cum inside a pussy?
+command	expression1
+message	Riona	...Well, whatever.\nAfter this, you'll never\ntalk shit again, right?
+command	expression2
+message	Riona	From now on, whenever you get cocky,\nI'll just milk you like this\nand put you in your place♡

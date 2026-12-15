@@ -1,26 +1,26 @@
-command,flash
-message,少年,ぁっ……やめ……っ
-message,リオナ,あはっ……ｗ\w　ちょっとは粘ってたのに\nよだれ垂らされただけで\nもうガマンできないんだ？♡
-message,リオナ,ほら、おっぱいで揉みくちゃにされて\n気持ちイイんでしょ？
-command,expression2
-message,リオナ,……だったらもーっと垂らして\nヌルヌルにしてあげないとね♡
-message,リオナ,気持ちよすぎて\nなんにも考えらんなくなるくらい\n白いの出してスッキリしちゃお？♡
-command,flash
-message,少年,あぁっ、ダメぇ……っ！
-command,expression2
-message,リオナ,――れろぉっ♡
-finish,damege
-finish,strike
-message,リオナ,……あはっ、やっぱ出た♡\w\n敗け犬射精お疲れさまー♡
-message,リオナ,……っていうか勢いヤバいんだけどｗ\w\nあんたどんだけガマンしてたわけ？ｗ
-message,リオナ,必死にちんぽ押し込んじゃって……\w\nそんなにしたって\nどーせムダになるだけなんだからｗ
-message,リオナ,ほら、しっかり出しときなさいよ♡\w\n次はいつこんなふうに\n搾ってもらえんのかもわかんないんだし♡
-command,normal,expression1
-finish,end
-message,リオナ,……はい、おしまい♡\w\nヌルヌルおっぱいに敗けんの\nサイコーだったでしょ？♡
-command,expression3
-message,リオナ,もしあんたがあたし側に就くなら\nいつでも好きなときに抜いて\n気持ちよくしてあげる
-command,expression1
-message,リオナ,だから今後は自分がどーすべきか、\nちゃんと次会うときまでに\n考えときなさいよね？
-command,expression3
-message,リオナ,……あんたにとって\nどの選択がイチバンなのかってこと♡
+command	flash
+message	Boy	Ah... stop...
+message	Riona	Ahaha... lol\w Even though you held out a\nbit, just from having drool dripped on\nyou, you can't hold back anymore?♡
+message	Riona	Come on, being kneaded all over with\nmy boobs feels good, doesn't it?
+command	expression2
+message	Riona	...Then I've gotta drool even more\nand make it all slippery for you♡
+message	Riona	Let's shoot out something white and\nfeel all nice and refreshed―so good you\ncan't think straight, okay?♡
+command	flash
+message	Boy	Aah, nooo...!
+command	expression2
+message	Riona	―Slluurp♡
+finish	damege
+finish	strike
+message	Riona	...Ahaha, it came out after all♡\w\nNice job on the loser-dog climax♡
+message	Riona	...Okay, that's way too much, lol\w Just\nhow long were you holding that in? lol
+message	Riona	Shoving your cock in so desperately...\w\nEven if you do all that,\nit's just gonna be wasted anyway, lol
+message	Riona	Come on, make sure you let it all out♡\w\nWho knows if you'll ever get milked\nlike this again♡
+command	normal	expression1
+finish	end
+message	Riona	There, all done♡\w\nLosing to my slippery boobs\nfelt awesome, right?♡
+command	expression3
+message	Riona	If you join my side,\nI'll drain you whenever you like\nand make you feel good.
+command	expression1
+message	Riona	So you'd better think hard about what\nyou should do from now on,\nbefore we meet again, got it?
+command	expression3
+message	Riona	...about which choice is the best\nfor you♡

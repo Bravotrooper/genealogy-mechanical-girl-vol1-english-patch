@@ -1,31 +1,31 @@
-command,flash
-message,少年,あぁっ……そんなっ……っ
-command,expression2
-message,リオナ,くすっ……やっぱ\nそうとう溜まってたんじゃん♡
-command,expression3
-message,リオナ,そんなに出したかったなら\n最初からそう言えばよかったのに……♡
-command,expression1
-message,リオナ,まぁでも……いいよ？\w\nここまでガマンしたことは\n褒めてあげる♡
-command,expression2
-message,リオナ,あんたが必死で溜めこんだせーえき、\w\nあたしの手の中で\nぜーんぶ吐き出しちゃえ♡
-command,flash
-message,少年,ダメぇぇ……っ
-command,expression4
-finish,damege
-finish,strike
-message,リオナ,あはっ、出たぁ……♡\w\n濃くてくっさいの\nいっぱい出てる……♡
-command,expression2
-message,リオナ,あんたホントに\nずーっとガマンしてたんだ？\w\n言いつけ守れてえらいえらい♡
-command,expression3
-message,リオナ,……ほら、もっと息吸って？\w\nおまんこのニオイで\n幸せいっぱい噛みしめながら――
-command,expression4
-message,リオナ,キンタマ空っぽになるまで\n大事なせーえき\nぜーんぶ吐き出しちゃえ、このマゾ♡
-command,normal
-finish,end
-command,expression3
-message,リオナ,……はぁい、気持ちよかった？\n変態くん♡
-command,expression2
-message,リオナ,こんなに出して……♡\w\nちょっと擦っただけなのに\n興奮しすぎなんじゃない？
-command,expression3
-message,リオナ,まぁ……\wまた出したくなったら\n今度はちゃーんと\nお願いしにきなさいよね？
-message,リオナ,あんたがその気なら\n次も最高に\n気持ちよーく堕としてあげるから♡
+command	flash
+message	Boy	Aah... that... that's...
+command	expression2
+message	Riona	Heh... so you really did\nhave a whole lot saved up♡
+command	expression3
+message	Riona	If you wanted to let it out that badly,\nyou should've said so from the\nstart...♡
+command	expression1
+message	Riona	Well, but... sure, okay?\w\nI'll praise you for\nholding out this long♡
+command	expression2
+message	Riona	The seed you held in so desperately,\w\nlet it all out\nright in my hand♡
+command	flash
+message	Boy	Nooo...!
+command	expression4
+finish	damege
+finish	strike
+message	Riona	Ahaha, it came out...♡\w\nSo thick and stinky,\nthere's so much coming out...♡
+command	expression2
+message	Riona	You really did\nhold out this whole time?\w\nGood boy for obeying―good boy♡
+command	expression3
+message	Riona	...Come on, breathe in deeper?\w\nSavor the smell of my pussy,\nfull of happiness―
+command	expression4
+message	Riona	Until your balls are empty,\nlet out all your precious seed―\nevery last drop, you maso♡
+command	normal
+finish	end
+command	expression3
+message	Riona	......Haaai, did it feel good?\nPervert-kun♡
+command	expression2
+message	Riona	You came this much...♡\w\nI barely even rubbed it,\nso aren't you way too excited?
+command	expression3
+message	Riona	Well...\w when you want to come again,\nyou'd better come ask me\nproperly, okay?
+message	Riona	If you're up for it,\nnext time I'll make you fall\nin the most feel-good way♡

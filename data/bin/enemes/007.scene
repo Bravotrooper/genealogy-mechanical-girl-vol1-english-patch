@@ -1,51 +1,51 @@
-command,expression3
-message,リオナ,ほら、そこにひざまずきなさいよ？\w\nちゃんと尻尾振って媚びれるか\n試してあげるから♡
-message,少年,うぅっ……
-command,flash,expression1
-sound,Burdened1
-message,nil,…………
-message,リオナ,……ぷっ♡\w\nそうそう、できるようになったじゃんｗ\w\nちゃーんと従えてえらいねー♡
-command,expression3
-message,リオナ,そんなにシコりたいなら勝手にすれば？\w\nもう痛いくらい勃起して\nガマンできないんでしょ？ｗ
-command,expression1
-message,リオナ,そのかわり……\wここで出したら\n今後あんたのことはもう\n完全に人間扱いしないから♡
-message,リオナ,それでもちゃーんと出せるわよね？\w\nこのあたしの命令なんだから♡\nくすくす……っ♡
+command	expression3
+message	Riona	Come on, get on your knees right\nthere, okay?\w Let's see if you can wag\nyour tail and grovel properly♡
+message	Boy	Uugh...
+command	flash	expression1
+sound	Burdened1
+message	nil	...
+message	Riona	...Pfft♡\w There we go, you can do it\nnow, huh? Heh\w Such a good boy,\nobeying me properly♡
+command	expression3
+message	Riona	If you wanna jerk off so bad, go\nahead?\w Your hard-on hurts―you can't\nhold back, can you? Heh
+command	expression1
+message	Riona	But in return...\w if you cum here,\nI'll never treat you like a human\never again♡
+message	Riona	Even so, you can still come properly,\nright?\w Because this is my order♡\nHehe...♡
 turn
-command,expression3
-message,リオナ,……じゃあまずは\n見ててあげるからひとりでしなさいよ♡
-command,expression1
-attack,qte,16,0.06,リオナ,見られながら出したいんでしょ？\nびゅーって♡.イイ感じ、そのまま続けて♡\n……くすくすっ♡,A_やめたい,R_やりたい,だしたい,（しごく）,A_（やめる）,R_（つづける）
-command,normal,expression3
-message,リオナ,へぇー……ムダに意地張っちゃってｗ\w\nいまさら意味あんの、それ？
+command	expression3
+message	Riona	...Then first, I'll watch you,\nso do it by yourself♡
+command	expression1
+attack	qte	16	0.06	Riona	You want to come while I watch, right?\nSpurt it out♡Looking good, keep going just like\nthat♡ ...Hehe♡	A_I want to stop	R_I want to do it	I want to cum	(Stroke it)	A_(Stop)	R_(Keep going)
+command	normal	expression3
+message	Riona	Hehh... getting all stubborn for\nnothing, huh? Heh.\w Does that even\nmatter now?
 turn
-command,expression1
-message,リオナ,……じゃあ次はもうちょっと\n違う方向から誘惑してあげる♡
-attack,qte,18,0.08,リオナ,ほーら、トロトロになった\nリオナちゃんのおまんこだぞー♡.あたしのおまんこ舐めたい？\nそれとも挿れたい？♡,R_（しこしこする）,A_（がまんする）,（しごいちゃう）,いれたい,R_なめたい,A_いらない
-command,normal,expression4
-message,リオナ,ふーん……まだ従順にできないんだ？\w\nもしかしてわざとイラつかせて\nイジメてもらおうとでも思ってるわけ？
-command,expression1
-message,リオナ,……そんなのしてあげるわけないじゃん♡\w\n従えないあんたに興味とかないからｗ
-command,flash,break_wear,position2,expression3
-sound,Burdened1
-message,少年,……！
+command	expression1
+message	Riona	...Then next I'll seduce you from\na slightly different angle♡
+attack	qte	18	0.08	Riona	Lookie here―Riona-chan's pussy has\ngone all melty♡You wanna lick my pussy?\nOr stick it in?♡	R_(Jerk it)	A_(Endure)	(Jerk it anyway)	Put it in	R_Lick it	A_Don't want it
+command	normal	expression4
+message	Riona	Hmm... you still can't do as you're\ntold?\w Are you trying to piss me off on\npurpose just so I'll bully you?
+command	expression1
+message	Riona	...As if I'd ever do that for you♡\w Zero\ninterest in a guy who can't obey, lol
+command	flash	break_wear	position2	expression3
+sound	Burdened1
+message	Boy	...!
 turn
-command,expression1
-message,リオナ,……ほら、\wやりかた忘れちゃったなら\nあたしがお手本見せてあげる♡
-command,expression3
-attack,qte,20,0.10,リオナ,マゾちんぽこすって気持ちよくなろ……？\nしーこしーこ♡.ちゃんと動きにあわせて？\nほら、いっちにー、いっちにー♡,A_やらない……,R_なりたい……,やりたい……,いっち、に……,R_うっ、うぅ……,A_いや、だ……
-command,normal,expression4
-message,リオナ,はぁ……？\w\nなんで従順にできないわけ？\w\nちんぽ握って震えてるクセに……
-message,リオナ,あーあー……\w今回ちゃんとできたら\n"とっておきの方法"で\n可愛がってあげようかと思ってたのになー
+command	expression1
+message	Riona	...Here,\w if you've forgotten how,\nI'll give you a demonstration♡
+command	expression3
+attack	qte	20	0.10	Riona	Let's rub that maso dick and feel\ngood...? Jerk, jerk♡Match the motion properly, got it?\nCome on, one-two, one-two♡	A_I won't...	R_I want to be...	I want to do it...	One, two...	R_Ugh, uuh...	A_No... I won't...
+command	normal	expression4
+message	Riona	Haa...?\w Why can't you just be\nobedient?\w And you're shaking with your\ndick in my hand...
+message	Riona	Ahh, ahh...\w If you'd done it right this\ntime, I was gonna spoil you with a\n"special method"...
 turn
-command,normal,expression1
-message,リオナ,……で、ホントにそれでイイわけ？
-command,expression3
-message,リオナ,ここで意地張ったって\nどーせツラい時間が続くだけ……
-command,expression2
-message,リオナ,だったら素直に折れて\n思う存分出しちゃった方が\nいくらかマシだと思うけど……？
-command,expression3
-attack,qte,22,0.12,リオナ,……ほら、見られながら\n気持ちイイの出してぶっかけたいでしょ？♡.どこにかけたいのか言ってみなさいよ？\nくすくす……っ♡,出したい……っ,R_気持ちイイ……,A_止めたい……っ,A_かけない……,R_おっぱい……,おまんこ……
-command,normal,expression4
-message,リオナ,……わかった、もういい
-message,リオナ,あんたに"しつけ"が必要だってことは\nよーくわかったから……
-message,リオナ,それまでひとりで\n勝手に悶えて苦しんでれば？\w\n……この使えないダメちんぽ
+command	normal	expression1
+message	Riona	...So, you're really okay with that?
+command	expression3
+message	Riona	If you dig in your heels here, you'll\njust be in for a rough time anyway...
+command	expression2
+message	Riona	Then I think you'd be a bit better off\njust giving in and letting it all out\nas much as you want...?
+command	expression3
+attack	qte	22	0.12	Riona	...Come on, you wanna come while I\nwatch and splash it all over me, don't\nyou?♡Go on, tell me where you wanna splash\nit, hm? Heh heh...♡	I wanna cum...	R_It feels good...	A_I wanna stop...!	A_I won't splash it...	R_Boobs...	Pussy...
+command	normal	expression4
+message	Riona	...Alright, enough.
+message	Riona	I've got it loud and clear that\nyou need some "discipline"...
+message	Riona	Until then, just squirm and suffer\nall by yourself, why don't you?\w\n...You useless, worthless cock.

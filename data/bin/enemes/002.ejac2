@@ -1,30 +1,30 @@
-command,expression3,flash
-message,少年,んぐっ、うぅぅ……っ！
-command,expression1
-message,リオナ,ほーら、むーぎゅむーぎゅ♡\w\n女の子のお尻に潰されて\n気持ちイイねー♡
-command,expression2
-message,リオナ,せっかくここまで耐えたのに\n結局ゆーわくに敗けておねだりするの、\nホンっト情けなくて笑えるんだけど♡
-command,expression1
-message,リオナ,……まぁここまでガンバったんだし、\nあたしだって\n痛めつけたいわけじゃないから
-command,expression2
-message,リオナ,べつにシゴきたきゃ\n勝手にやっていーよ？\nこのマーゾ♡
-command,flash
-message,少年,んぅぅぅぅ……っ！
-finish,damege
-finish,strike
-command,expression3,fps_stand
-message,リオナ,……あはっ、うっそ♡\w\n触ってないのに射精したんだけどｗ
-message,リオナ,あたしに言葉でなじられんの\nそんなに気持ちよかったんだぁ♡\nくすくす……っ♡
-command,expression2
-message,リオナ,……てゆーか出しすぎ♡\w\nやっぱ顔に座られんの\n大好きなんじゃん♡
-message,リオナ,『イヤイヤ言いながら犯される』\nのが好きとかそんな感じ？\w\nホント変態でウケるんだけどｗ
-command,normal
-finish,end
-command,expression1
-message,リオナ,はい、敗北射精お疲れさまー♡\w\n女の子のお尻に敗けるのは\n気持ちよかったでちゅかー？♡
-command,expression2
-message,リオナ,……でもまだ許してあげないから♡\w\nあんたが最初反抗したのも\n事実なんだし……
-command,expression1
-message,リオナ,このままもーちょいイジメて\n自分の立場を\nしっかりわからせてあげないとね♡
-command,expression2
-message,リオナ,……あんたはもう\n“リオナちゃん専用”の\nマゾペットなんだってこと♡
+command	expression3	flash
+message	Boy	Nnguh, uuugh...!
+command	expression1
+message	Riona	There you go, smoosh, smoosh♡\w\nBeing crushed under a girl's butt\nfeels pretty good, doesn't it♡
+command	expression2
+message	Riona	After holding out this whole time, you\nlose to temptation and beg? Honestly,\nit's so pathetic I could laugh♡
+command	expression1
+message	Riona	...Well, you held out this long,\nand it's not like I\nwanna hurt you or anything.
+command	expression2
+message	Riona	Sure, if you wanna jerk off,\ngo right ahead, okay?\nYou masochist♡
+command	flash
+message	Boy	Nnguuuuu...!
+finish	damege
+finish	strike
+command	expression3	fps_stand
+message	Riona	...Ahaha, no way♡\w I didn't even touch\nyou and you came, lol
+message	Riona	Being insulted by me like that\nturned you on that much, huh♡\nHeh heh...♡
+command	expression2
+message	Riona	...Okay, that's way too much♡\w\nSo you really do love\nhaving your face sat on♡
+message	Riona	So you like 'getting fucked while\nsaying no' or something like that?\w\nYou're such a pervert it's hilarious, lol
+command	normal
+finish	end
+command	expression1
+message	Riona	Yes, good job on your defeat climax♡\w\nWas losing to a girl's butt\nfeel-goodie for you?♡
+command	expression2
+message	Riona	But I'm not letting you off the hook\nyet♡\w You did resist me at first, after\nall...
+command	expression1
+message	Riona	I've gotta tease you a little more\nand make sure you understand\nyour place good and proper♡
+command	expression2
+message	Riona	That you're already\nRiona-chan's very own\nmaso pet♡

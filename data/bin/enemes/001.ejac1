@@ -1,23 +1,23 @@
-command,expression1,flash
-message,少年,んっ……んぅっ……
-command,expression1
-message,リオナ,くすっ……必死で\n吸っちゃってカワイーｗ
-message,リオナ,もう興奮しすぎて\nちんぽバカになっちゃった？\w\nそんな吸っても母乳とかでないからｗ
-command,expression2
-message,リオナ,……ほら、もっとシコシコして\n気持ちよくなろ？♡
-message,リオナ,白いのびゅーってコキ捨てて、\nあたしのおっぱいで\n頭ん中まっしろに書き換えちゃお？♡
-command,flash
-message,少年,んうぅぅぅ……っ
-finish,damege
-finish,strike
-command,expression3
-message,リオナ,出た出た♡\w\nちゃーんと言いつけどーり\nお射精できてえらいでちゅねー♡
-command,expression2
-message,リオナ,ほら、もっと出して？\w\n赤ちゃんみたいに\n乳首ちゅぱちゅぱ吸いながら
-message,リオナ,キンタマ空っぽになるまで\nぜーんぶ白いの吐き出しちゃお♡
-command,normal,expression1
-finish,end
-message,リオナ,……はい、おしまい♡\w\nおっぱい吸いながら\nシコシコすんのは気持ちよかった？
-command,expression1
-message,リオナ,でもせっかくここまでガマンしたんだから、\nその努力に免じて\nもうちょっとだけ遊んだげる♡
-message,リオナ,精液いっぱい出して\nもーっと夢中になってよね？\nくすくす……っ♡
+command	expression1	flash
+message	Boy	Nn... mmh...
+command	expression1
+message	Riona	Heh... you're sucking so desperately.\nHow cute lol
+message	Riona	Are you so worked up that your dick's\ngone dumb?\w Sucking like that won't get\nyou breast milk lol
+command	expression2
+message	Riona	...Come on, jerk it more\nand feel good, okay?♡
+message	Riona	Shoot out your white stuff, big and\nhard, and let my boobs overwrite your\nbrain until it's totally blank, okay?♡
+command	flash
+message	Boy	Nnuuuuu...gh
+finish	damege
+finish	strike
+command	expression3
+message	Riona	There it comes, there it comes♡\w You\ndid your big-boy squirt just like I said―\nsuch a good boy♡
+command	expression2
+message	Riona	Come on, shoot out more?\w\nwhile you slurp and suck at my nipples\nlike a baby
+message	Riona	Let's shoot out every last drop of\nwhite stuff until your balls are totally\nempty♡
+command	normal	expression1
+finish	end
+message	Riona	There, all done♡\w\nDid you like it, sucking on my boobs\nwhile you jerked off?
+command	expression1
+message	Riona	But you held out this long,\nso I'll honor that effort and\nplay with you a little more♡
+message	Riona	Shoot out lots of semen,\nand fall even harder for me, okay?\nHehe...♡

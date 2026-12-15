@@ -1,51 +1,51 @@
-command,expression2
-message,リオナ,……まぁこの状況で\nいつまで持つかしんないけど、\w\n暴れたら電撃でお仕置きだから♡
-command,expression1
-message,リオナ,自分がどーすべきか\nちゃんと考えなさいよね？\nマゾ犬くん……♡
+command	expression2
+message	Riona	......Well, I dunno how long you'll\nlast like this, \w but if you act up,\nI'll shock you as punishment♡
+command	expression1
+message	Riona	You'd better think hard about\nwhat you oughta do.\nMaso-dog boy...♡
 turn
-command,tutorial
-message,リオナ,くすっ……じゃあ尋問開始ね♡
-command,expression2
-attack,qte,12,0.05,リオナ,ホントはお尻に潰されたいんでしょ？♡.女の子にイジメられんの好きだよね？\n……このマゾ♡,A_やめて……,R_うん……,おねがい……,……はい,A_……ちがう,R_……すきです
-command,normal,expression4
-message,リオナ,へぇー、そういう強がり言うんだ
-command,expression2
-message,リオナ,……勃起してるクセに♡
+command	tutorial
+message	Riona	Heh... Then let the interrogation begin♡
+command	expression2
+attack	qte	12	0.05	Riona	You actually wanna get squashed\nunder my ass, don't you?♡You like being bullied by girls, don't\nyou? ...You maso♡	A_Stop...	R_Yeah...	Please...	...Yes.	A_...No.	R_...I like it.
+command	normal	expression4
+message	Riona	Ohh, so that's the kind of front you\nput up.
+command	expression2
+message	Riona	...Even though you've got a hard-on♡
 turn
-command,expression4
-message,リオナ,じゃあコレならどうかな……？
-command,fps_high,expression1
-attack,qte,13,0.05,リオナ,顔うずめてペロペロしてもいーよ？\nほらほら……♡.おまんこ舐めさせてほしいんでしょ？\nこのマゾ犬っ♡,R_なめたい……っ,したい……っ,A_いらない……っ,なめたい……,A_いらない……,R_ほしい……
-command,normal,expression4,fps_stand
-message,リオナ,はぁ……意外と強情ねー……
-command,expression2
-message,リオナ,それじゃあ……えいっ♡
-command,flash,position2,expression1
-sound,kiss2
-message,少年,ぅぐ……っ！
-message,リオナ,あはっ☆\n無理やり座っちゃった♡
-command,expression2
-message,リオナ,……ほら嗅げ、変態♡\w\n女の子のニオイで\nちんぽバカになっちゃえっ♡
+command	expression4
+message	Riona	Then how about this...?
+command	fps_high	expression1
+attack	qte	13	0.05	Riona	You can bury your face and lick it all\nover, okay? Come on, come on...♡You want me to let you lick my pussy,\ndon't you? You maso dog♡	R_I wanna lick it...	I want to...	A_I don't want to...	I wanna lick it...	A_I don't want it...	R_I want it...
+command	normal	expression4	fps_stand
+message	Riona	Hah... You're surprisingly stubborn...
+command	expression2
+message	Riona	Then... take this♡
+command	flash	position2	expression1
+sound	kiss2
+message	Boy	Ugh...!
+message	Riona	Ahaha☆\nI forced myself right down on you♡
+command	expression2
+message	Riona	......There, sniff it, pervert♡\w\nLet a girl's scent make\nyour cock go stupid♡
 turn
-command,flash,shake,expression1
-message,リオナ,……次はこのまま座っといてあげる♡\w\n沈黙は肯定ととらえるから♪
-command,expression2
-message,リオナ,シゴきたかったら\n自分でシコってもいいわよ？\nくすくす……っ♡
-command,expression1
-attack,qte,14,0.06,リオナ,……ほら、顔に座られたまま\nぴゅっぴゅしたいんでしょ？♡.せーえき出して\n気持ちよーくなりたいよねー？\nうりうり♡,A_（首をふる）,（頷く）,R_（動かない）,受けいれる,R_なすがまま,A_抗う
-command,normal,expression4
-message,リオナ,へー、まだ抵抗できるんだ？\w\n…………生意気
-message,リオナ,まぁイイけどねー\w\nあたしはべつに困んないし
+command	flash	shake	expression1
+message	Riona	......Next time, I'll stay sitting on\nyou♡\w I'll take silence as a yes♪
+command	expression2
+message	Riona	If you wanna jerk off,\nyou can do it yourself, y'know?\nHeh heh...♡
+command	expression1
+attack	qte	14	0.06	Riona	......Come on, you wanna go\nspurt-spurt while I'm sitting on your\nface, right?♡You wanna let out your seed\nand feel all nice and good, huh?\nRub rub♡	A_(Shake head)	(Nod)	R_(Stay still)	Accept	R_Give in	A_Resist
+command	normal	expression4
+message	Riona	Ohh, you can still resist?\w\n...Cheeky.
+message	Riona	Well, that's fine by me\w\nIt's not like it bothers me.
 turn
-command,fps_high,expression2
-message,リオナ,……勃起させられっぱなしで\nホントにいいわけ？
-command,expression1
-message,リオナ,女の子のニオイに包まれたまま\n気持ちよーく\nぴゅっぴゅしたいとは思わないの？♡
-command,expression2
-message,リオナ,ちゃーんとおねだりできたら\n窒息するくらい\n思いっきりお尻で潰したげる♡
-message,リオナ,だからぁ……\w\n自分がどうすればイイかわかるよね？\nマゾ犬くん♡
-command,expression1
-attack,qte,15,0.06,リオナ,……ね、ホントは好きなんでしょ？\w\n素直になればリオナちゃん専用の\nイスにしてあげるよ？♡.ほら、もっと嗅いで？♡\w\n脳みそトロけちゃうくらい\nあたしのニオイでいっぱいにして♡,A_抵抗する,R_素直になる,服従する,R_息を吸う,A_反抗する,匂いを嗅ぐ
-command,normal,expression4,fps_stand
-message,リオナ,……っ、コイツなんで\nなびかないわけ？
-message,リオナ,まさか、あのデータ間違って……っ
+command	fps_high	expression2
+message	Riona	......Are you really okay with being\nkept hard like that?
+command	expression1
+message	Riona	Wrapped up in a girl's scent,\ndon't you wanna go squirty-squirt\nall nice and good?♡
+command	expression2
+message	Riona	If you can beg me properly,\nI'll crush you with my ass\ntill you suffocate♡
+message	Riona	Sooo...\w\nyou know what you need to do, right?\nmaso-dog boy♡
+command	expression1
+attack	qte	15	0.06	Riona	...Hey, you actually like it, right?\w\nBe honest, and I'll make you\nRiona-chan's personal chair♡Come on, sniff more?♡\w\nFill your head with my scent\ntill your brain melts♡	A_Resist	R_Be honest	Submit	R_Breathe in	A_Defy	Sniff the scent
+command	normal	expression4	fps_stand
+message	Riona	Ngh... Why isn't this guy\nfalling for it?
+message	Riona	No way, that data was wrong...?

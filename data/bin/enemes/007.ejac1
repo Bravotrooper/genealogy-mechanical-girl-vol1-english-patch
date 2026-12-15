@@ -1,33 +1,33 @@
-command,flash,attack
-message,少年,うぅっ……そんな……っ
-command,expression1
-message,リオナ,あーあ……ちょっとはガマンできてたのに\nおまんこ見せつけられて\n興奮しちゃったんだ？♡
-command,expression3
-message,リオナ,必死に見ながらゴシゴシして……\w\n目ぇ血走っててウケるんだけど♡
-command,expression1
-message,リオナ,……ほら、こーやって\n指で開いて見せられたら\nたまんないんでしょ？
-command,expression2
-message,リオナ,ガマンできるもんならしてみなさいよ？\n……この変態っ♡
-command,flash
-message,少年,あぁっ、ダメぇ……っ！
-finish,damege
-finish,strike
-command,flash
-message,リオナ,……あはっ、出たでた♡\w\nこんなのでイくとか\nマジでちょろすぎなんだけどｗ
-command,expression1
-message,リオナ,舐めも挿れもさせてもらえないのに、\nおまんこ見せられただけで\nガマンできずに射精しちゃうんだ？♡
-command,expression3
-message,リオナ,……あんたもう完全に堕ちてんじゃん♡\w\n触れられもせず\nイかされて悔しいねーｗ
-command,expression2
-message,リオナ,ほら、ちがうならなんとか言ってみなさいよ？\w\n……なーんて、気持ちよすぎて\nそれどころじゃないんだろうけどｗ
-command,normal,expression1
-finish,end
-message,リオナ,……はい、敗け犬射精お疲れさま♡\w\n人間やめさせられた気分はどう？
-command,expression3
-message,リオナ,なにがって……最初に言ったでしょ？\w\n『ここで出したら人間扱いしない』って
-command,expression2
-message,リオナ,……今日からあんたはあたしの奴隷♡
-command,expression1
-message,リオナ,これからは逆らおうったって\nきっとあんたの身体が\nそれを許さないんだから♡
-command,expression3
-message,リオナ,また射精させてほしかったら\nちゃーんとあたしの命令には従うのよ？\w\n忠実なマゾ犬奴隷くん♡
+command	flash	attack
+message	Boy	Uuh... No way...
+command	expression1
+message	Riona	Ahh... You were holding back\nokay for a bit, but then\nmy pussy got you worked up?♡
+command	expression3
+message	Riona	Staring so hard while you rub...\w\nThose bloodshot eyes of yours\nare just hilarious♡
+command	expression1
+message	Riona	Look... if I spread it open\nwith my fingers like this,\nyou can't take it, can you?
+command	expression2
+message	Riona	Go on, try holding back\nif you can?\n...You pervert♡
+command	flash
+message	Boy	Aah, no...!
+finish	damege
+finish	strike
+command	flash
+message	Riona	...Ahaha, there it went♡\w\nCumming from something like that?\nSeriously, you're way too easy lol
+command	expression1
+message	Riona	You don't even get to lick or put it in,\nbut just seeing my pussy\nmakes you cum without holding back?♡
+command	expression3
+message	Riona	You've totally fallen already, huh♡\w\nMade to cum without being touched at\nall... Must be frustrating, huh? lol
+command	expression2
+message	Riona	Come on, if I'm wrong, say something?\w\n...Though I bet it feels too good for\nyou to even think, lol
+command	normal	expression1
+finish	end
+message	Riona	There... good work on your loser-dog\nclimax♡\w How's it feel to be forced to\nquit being human?
+command	expression3
+message	Riona	What do you mean...? I told you first,\nright?\w I told you: 'Cum here and you're\nnot human.'
+command	expression2
+message	Riona	As of today... you're my slave♡
+command	expression1
+message	Riona	From now on, even if you try to defy\nme, I'm sure your body won't allow it♡
+command	expression3
+message	Riona	If you want me to make you cum again,\nyou'd better follow my orders properly,\ngot it?\w My faithful maso-dog slave boy♡

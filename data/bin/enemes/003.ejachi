@@ -1,36 +1,36 @@
-command,flash
-message,少年,ダメっ、もう……っ！
-command,expression2
-message,リオナ,あはっ、もう限界？\w\n薬漬けにしても\nちょっと早すぎらんじゃない？♡
-command,expression1
-message,リオナ,ま、これであんたの抵抗も\nもう見納め♡
-message,リオナ,もう２度と逆らえなくらるくらい\nこのマゾちんぽに\n快感叩き込んであげるから……♡
-command,expression3
-message,リオナ,あたしの舌に転がされて\nぶっ壊れるまでイっちゃえ、マーゾっ♡
-command,flash
-message,少年,あぁっ、やめてぇぇ……っ！
-finish,damege
-finish,strike
-command,expression2
-message,リオナ,あはっ、出たでたぁ♡\w\n敗け犬精液ぴゅっぴゅっぴゅーっ♡
-command,expression3
-message,リオナ,ほんっと、ムダな抵抗するわりに\n出るときは一瞬なんだから♡
-command,expression2
-message,リオナ,ねぇ悔しい？\w\nせっかくガマンしてきたのに\nこんな卑怯な手段で搾られて悔しい？ｗ
-message,リオナ,ガンバって誘惑にも耐えてきたのに\nこんなズルして敗かされんのは\nどんな気分？ｗ
-command,expression3
-message,リオナ,ほら、アンアン言ってないで\n何とか言ってみなさいよ？\nくすくす……っ♡
-command,normal,expression3
-finish,end
-message,リオナ,はいっ、敗け犬確定おめでとー♡\w\n溜めてたせーえき\nぶちまけんのは気持ち良かった？
-command,expression2
-message,リオナ,……っていうか出しすぎなんだけどｗ\w\nいったいどんだけ溜め込んでたのよ\nこのエロちんぽ♡
-message,リオナ,あたしの誘惑忘れらんなくて、\nそれでも必死にガマンしてたんだ？\w\nほんっと、けなげでウケるんだけど♡
-command,expression3
-message,リオナ,……じゃあそんなあんたへの\nご褒美として、\nもーっと搾ってイかせてあげなきゃね？
-command,expression1
-message,リオナ,当然でしょ？\nたった１回で終わっちゃ\nもったいないし……
-command,expression2
-message,リオナ,その薬の効き目が切れるまで、\n何度でもイかせて刻みこんであげる♡
-command,expression3
-message,リオナ,あたしでしかイけないカラダになるまで、\n何度でもね……♡
+command	flash
+message	Boy	No... not anymore...!
+command	expression2
+message	Riona	Ahaha, awweady at your wimit?\w\nEven pumped full of dwugs,\nisn't that a wittle too fast?♡
+command	expression1
+message	Riona	Well, that's the last you'll see\nof your wesistance♡
+message	Riona	I'll pound so much pleasure into this\nmaso dick of yours\nthat you'll nevew disobey me again...♡
+command	expression3
+message	Riona	Get played with by my tongue\nand cum until you bweak, ma-so♡
+command	flash
+message	Boy	Aah... stop iiit...!
+finish	damege
+finish	strike
+command	expression2
+message	Riona	Ahaha, here it comes, here it comes♡\w\nwoser-dog semen, spuwt spuwt spuwt♡
+command	expression3
+message	Riona	Honestwy, for aww your pointwess\nwesistance, you come in an instant♡
+command	expression2
+message	Riona	Hey, does it frustwate you?\w After you\nhewd out so wong, being miwked by a\ncheap twick―frustwating? lol
+message	Riona	You fought off my temptation so hawd,\nonwy to wose to a diwty twick wike\nthis― how does it feel? lol
+command	expression3
+message	Riona	Come on, quit going 'aah, aah'―\nwhy don't you twy saying something?\nHeh heh...♡
+command	normal	expression3
+finish	end
+message	Riona	Yep, congwats―woser dog, confirmed♡\w\nDid it feel good to dump\nthe seed you'd been saving up?
+command	expression2
+message	Riona	...Okay, that's way too much, lol\w\nHow wong were you howding that in?\nYou pervy dick♡
+message	Riona	Couldn't fowget my temptation, and you\nstill tried so hawd to howd out?\w\nHonestwy, so earnest it's hiwawious♡
+command	expression3
+message	Riona	...Then, as a reward for someone like\nyou, I'll just have to miwk you even\nmore and make you cum, won't I?
+command	expression1
+message	Riona	Well, obviously?\nStopping after just one round\nwould be such a waste...
+command	expression2
+message	Riona	Until that drug wears off, I'll make\nyou cum 'til it's etched in, nonstop♡
+command	expression3
+message	Riona	Until your body can only cum with me,\nover and over...♡

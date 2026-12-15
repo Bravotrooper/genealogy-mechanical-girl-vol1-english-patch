@@ -1,33 +1,33 @@
-command,flash
-message,少年,あぐっ……あぁっ……！
-command,expression2
-message,リオナ,ほらほら、ここ擦られたら\nもう声出ちゃうの抑えられないんでしょ？
-command,expression1
-message,リオナ,あんたがどんだけ足掻いたところで、\n結局はあたしの思いどおりに\n射精させられて終わりなんだから……♡
-command,expression2
-message,リオナ,あんな島のことなんかあきらめて、\n『ナマイキ言ってごめんなさい』って\nミジメな射精で謝りなさいよ♡
-command,expression1
-message,リオナ,……これは最後の調教♡\w\nあんたが立派な奴隷になれるまで\n絶対終わってやんないんだから♡
-command,expression2
-message,少年,だめっ……やめてぇ……っ♡
-finish,damege
-finish,strike
-command,expression3
-message,リオナ,……あーあ、出しちゃった♡
-command,expression1
-message,リオナ,島に帰りたいだのなんだの言って、\n結局は性欲に敗けて\n精液ぶちまけるだけのマゾじゃない♡
-command,expression2
-message,リオナ,……ね、こんな状態で\n島に帰ってどうするつもり？
-command,expression3
-message,リオナ,もうあたし以外で\n射精できなくなってんのに、\n島に帰ってどーすんのかって聞いてんのよｗ
-message,少年,……っ、……っ
-command,normal
-finish,end
-command,expression2
-message,リオナ,くすっ……ぜんぶ出しきった？\w\n服従証明お疲れさま♡
-command,expression1
-message,リオナ,ひさしぶりの射精はたまんないでしょ♡\w\n……なーんて、聞くまでもないわよね？ｗ
-command,expression2
-message,リオナ,……また射精したくなったら\nいつでもあたしの前で\nお尻振ってねだりなさいよね♡
-command,expression1
-message,リオナ,ちゃんと言いつけ守れるなら、\nあんたのマゾ汁くらいは\n搾り出してあげるから♡
+command	flash
+message	Boy	Agh...aah...!
+command	expression2
+message	Riona	See, see? When I rub you here, you\ncan't hold back your voice anymore,\ncan you?
+command	expression1
+message	Riona	No matter how much you struggle, in\nthe end you'll be made to cum just how\nI want, and that's how it ends...♡
+command	expression2
+message	Riona	Give up on that island of yours, say it:\n'Sorry for talking cheeky,' and\napologize with a pathetic ejaculation♡
+command	expression1
+message	Riona	...This is the final training♡\w\nUntil you become a proper slave,\nI'm never gonna end this♡
+command	expression2
+message	Boy	No...! Stop...♡
+finish	damege
+finish	strike
+command	expression3
+message	Riona	...Ahh, well. You let it out♡
+command	expression1
+message	Riona	You talk about going back to your\nisland, but you're just a masochist who\nloses to lust and splatters semen♡
+command	expression2
+message	Riona	...Hey, in that state, what're you\ngonna do back on the island?
+command	expression3
+message	Riona	You can't even cum for anyone but me\nnow, so what the hell are you gonna do\nback on the island, heh.
+message	Boy	Hah... hah...
+command	normal
+finish	end
+command	expression2
+message	Riona	Heh... Did you get it all out?\w\nNice work on your proof of submission♡
+command	expression1
+message	Riona	That long-overdue ejaculation felt\nirresistible, didn't it?♡\w ...Not that I\neven need to ask, right? Heh.
+command	expression2
+message	Riona	...If you ever want to cum again,\ncome wag your ass in front of me\nand beg for it, got it?♡
+command	expression1
+message	Riona	If you follow my orders properly,\nI'll at least milk out\nthat maso juice of yours for you♡

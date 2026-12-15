@@ -1,22 +1,22 @@
-command,expression1,flash
-message,少年,あぁ……っ、もうっ、ダメっ――！
-message,リオナ,――――余計な口きかなくていいから
-message,リオナ,ここでは射精があんたの仕事\w\nそれ以外にあんたの価値なんてないの
-message,リオナ,わかったらさっさと出しなさい？
-message,リオナ,ほらっ、びゅーっ、びゅるるーっ
-command,expression2
-finish,damege
-finish,strike
-message,リオナ,うわっ、なにこの量？\w\nどんだけ溜めこんでんのよ、あんた……
-message,リオナ,まぁ多すぎて困るわけじゃないから\nべつにいいけど……
-message,リオナ,こんな出したって\nゴミになるだけで使い道ないわよ？
-message,リオナ,ま、ムダ撃ちが好きなら\n勝手にしてくれればいいけど
-command,normal,expression1
-finish,end
-message,リオナ,……はい、おしまい
-command,normal,expression2
-message,リオナ,こんなに採れてもしょうがないけど、\n一応予備としてもらっておくわ
-command,normal,expression1
-message,リオナ,処理してもらえるだけ\nありがたいと思いなさいよね？
-command,normal,expression2
-message,リオナ,……ま、大半は使われもせず\nゴミ箱行きだろーけど
+command	expression1	flash
+message	Boy	Aah...! No, I can't―!
+message	Riona	――――You don't need to run your mouth\nabout anything else.
+message	Riona	Here, your job is to cum.\w\nBeyond that, you're worthless.
+message	Riona	If you understand, hurry up and shoot\nit out?
+message	Riona	There―squirt～ splurt-splurt～
+command	expression2
+finish	damege
+finish	strike
+message	Riona	Whoa, what's with this amount?\w How\nlong were you holding that in, you...?
+message	Riona	Well, having too much isn't exactly a\nproblem, so I don't really mind...
+message	Riona	Even if you shoot like this, it just\nturns to trash―no use for it, got it?
+message	Riona	Well, if you like wasting your shots,\njust go ahead and do as you please.
+command	normal	expression1
+finish	end
+message	Riona	...There, all done.
+command	normal	expression2
+message	Riona	Collecting this much is pointless, but\nI'll keep it as a spare, just in case.
+command	normal	expression1
+message	Riona	You should be grateful that\nsomeone's even processing it, got it?
+command	normal	expression2
+message	Riona	...Well, most of it probably won't get\nused and end up in the trash anyway.

@@ -5,7 +5,7 @@
 
 class Window_Mode < Window_Selectable
   # 定数
-  Currently = "設定中" # 設定されている難易度を示すための文字列
+  Currently = "Setting" # 設定されている難易度を示すための文字列
   # 行の高さ
   def line_height
     return 24
@@ -70,9 +70,9 @@ class Window_Mode < Window_Selectable
   # ヘルプウィンドウの更新
   def update_help
     case index
-    when 0; @help_window.set_text("通常の難易度です。\n難しめに設定されています。")
-    when 1; @help_window.set_text("難易度NORMALを難しいと感じた方向けの設定です。\n比較的攻略が簡単になります。")
-    when 2; @help_window.set_text("難易度EASYでも難しいと感じた方向けの設定です。")
+    when 0; @help_window.set_text("The standard difficulty.\nIt's set on the harder side.")
+    when 1; @help_window.set_text("A setting for those who found NORMAL difficult.\nIt makes clearing the game relatively easy.")
+    when 2; @help_window.set_text("A setting for those who found even EASY difficult.")
     end
   end
 end

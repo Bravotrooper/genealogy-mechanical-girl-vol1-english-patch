@@ -1,27 +1,27 @@
-command,flash
-message,少年,んぐぅっ……んうぅぅ……っ！
-message,リオナ,……もう限界？\w\nそんなに暴れても\n拘束されてんだから意味ないって♡
-command,expression3
-message,リオナ,……ほら、\wこーやって\nぐりぐり踏んづけられんのが\n気持ちイイんでしょ？
-message,リオナ,さっさとあきらめて\n精液ぶちまけちゃいなさいよ♡\nほらほら……っ♡
-command,flash
-message,少年,んぅぅぅぅ……っ！
-finish,damege
-finish,strike
-command,flash,expression2
-message,リオナ,……あはっ、出たでた♡\w\nちゃーんと命令どおりに\nお射精できてえらいでちゅねーｗ
-command,expression1
-message,リオナ,足で踏まれてガマンできなかったんだ？\w\nホントどーしようもないマゾ♡\w\nミジメすぎて笑えてくるんだけどｗ
-command,expression3
-message,リオナ,……っていうか量\n多すぎじゃない？ｗ\w\nどんだけガマンしてんのよあんた♡
-message,リオナ,あたしにイジメられんのが\nそんなに楽しみだったんだ？\w\nくすくす……っ、この変態っ♡
-command,normal
-finish,end
-command,expression1
-message,リオナ,……はい、おわり♡\w\nお尻で潰されながら\n無理やり搾られんのは気持ちよかった？
-command,expression3
-message,リオナ,今後もムダに反抗すれば\nこうして泣くまでイジメて\n精液搾り取ってあげる♡
-command,expression1
-message,リオナ,わかったら次は\nちゃんと言うこときいて\nあたしのために射精すんのよ？♡
-command,expression3
-message,リオナ,……無理やり搾られるのが\n好きならべつだけど♡
+command	flash
+message	Boy	Nnguh...nnuuuh...!
+message	Riona	...Already at your limit?\w\nNo matter how much you thrash,\nyou're tied down, so it's pointless♡
+command	expression3
+message	Riona	...See?\w Getting ground\nunder my foot like this―\nthat feels good, doesn't it?
+message	Riona	Hurry up and give up, and just splatter\nyour semen everywhere♡ Come on, come\non...♡
+command	flash
+message	Boy	Nnnghhhh...!
+finish	damege
+finish	strike
+command	flash	expression2
+message	Riona	...Ahaha, there it is♡\w\nYou did a big-boy squirt right on\ncommand―what a good boy♡ lol
+command	expression1
+message	Riona	You couldn't hold it under my foot?\w You\nhopeless maso♡\w So pathetic it's\nfunny―I'm dying lol.
+command	expression3
+message	Riona	...Okay, that's way too much, isn't\nit? lol\w How long were you holding that\nin, huh?♡
+message	Riona	You were that excited to get bullied\nby me?\w\nHehe... you pervert♡
+command	normal
+finish	end
+command	expression1
+message	Riona	...There, all done♡\w\nDid it feel good, getting crushed\nunder my butt and milked by force?
+command	expression3
+message	Riona	If you keep resisting for nothing,\nI'll bully you like this till you cry\nand milk all the semen out of you♡
+command	expression1
+message	Riona	Once you get it, next time\nyou'll do as you're told properly\nand cum for me, got it?♡
+command	expression3
+message	Riona	...Though if you like being milked\nby force, that's another story♡

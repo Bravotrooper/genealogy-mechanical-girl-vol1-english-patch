@@ -20,7 +20,7 @@ module Data_EnemyRecollect
     effects = nil
     sound = nil
     basic(enemy_id).each{|line|
-      line = line.split(",")
+      line = line.split("\t")
       case line[0]
       when "command"
         command_flg = true

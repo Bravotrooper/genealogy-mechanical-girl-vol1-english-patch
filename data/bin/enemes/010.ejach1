@@ -1,32 +1,32 @@
-command,flash
-message,少年,あぅっ……あぁ……っ♡
-command,expression2
-message,リオナ,ほらほら、ケツ穴イジメられただけで\nもうガマン汁噴き出して\n床がベトベトになってんじゃない♡
-command,expression1
-message,リオナ,あんたがどんだけ足掻いたところで\n結局はあたしの身体でしか\n興奮できないマゾなんだから……♡
-command,expression2
-message,リオナ,くだらない島のことなんかあきらめて、\n『飼ってください』って\nミジメに射精しておねだりしなさいよ♡
-command,expression1
-message,リオナ,ちゃんとできたら\nあたしのイスくらいにはしてあげるから♡
-command,flash
-message,少年,らめっ……やらぁ……っ♡
-finish,damege
-finish,strike
-command,expression3
-message,リオナ,……あーあ、出しちゃった♡
-message,リオナ,島に帰りたいだのナマイキ言っても、\n結局はケツ穴犯されて\n白いのまき散らすだけのゴミじゃない♡
-command,expression2
-message,リオナ,……ね、こんな状態で\nお姉さんたちに会ってどうするつもり？
-command,expression3
-message,リオナ,もうあたし以外で\n勃起すらできなくなってんのに、\n島に帰ってどーすんのかって聞いてんのｗ
-message,少年,……っ、……っ
-command,normal
-finish,end
-command,expression2
-message,リオナ,くすっ……ちゃんと出しきった？\w\n敗け犬宣言お疲れさま♡
-command,expression1
-message,リオナ,ひさしぶりの射精、気持ちよすぎて\n頭トロけてるって顔してるｗ\w\nそんなに良かったんだ？　こ・れ♡
-command,expression2
-message,リオナ,……まぁ、また射精したくなったら\nあたしのところへ\nおねだりしに来なさいよ？
-command,expression1
-message,リオナ,あんたがあたしに従う限り、\n見抜きくらいならつき合ってあげるわよ？\nくすくす……っ♡
+command	flash
+message	Boy	Auh... aah...♡
+command	expression2
+message	Riona	Just from having your asshole played\nwith, you're already spurting precum,\nand the floor's all sticky, isn't it♡
+command	expression1
+message	Riona	No matter how much you struggle, in\nthe end, you're a masochist who can\nonly get turned on by my body...♡
+command	expression2
+message	Riona	Give up on that stupid island,\nand cum pathetically and beg:\n'Please keep me'♡
+command	expression1
+message	Riona	If you do it right,\nI'll at least make you my chair♡
+command	flash
+message	Boy	N-no... stop...♡
+finish	damege
+finish	strike
+command	expression3
+message	Riona	...Ahh, you went and came♡
+message	Riona	You talk big about going home, but\nyou're just trash who sprays white\nwhen your asshole gets fucked♡
+command	expression2
+message	Riona	...Hey, what do you plan to do,\nmeeting your big sisters in this state?
+command	expression3
+message	Riona	You can't even get hard for anyone but\nme anymore, so I'm asking what you'll\ndo back home. Heh.
+message	Boy	Hah... hah...
+command	normal
+finish	end
+command	expression2
+message	Riona	Heh... Did you get it all out?\w Nice\nwork on your loser-dog declaration♡
+command	expression1
+message	Riona	First cum in a while felt so good your\nface is melting, huh? Heh.\w Did it really\nfeel that good? This♡
+command	expression2
+message	Riona	...Well, if you want to cum again,\ncome to me\nand beg for it, okay?
+command	expression1
+message	Riona	As long as you obey me,\nI'll at least watch you jerk off, okay?\nHehehe...♡

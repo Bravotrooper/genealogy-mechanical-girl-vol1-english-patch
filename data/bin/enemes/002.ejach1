@@ -1,26 +1,26 @@
-command,expression3,flash
-message,少年,んぅぅ……っ！
-command,expression1
-message,リオナ,お尻に押しつぶされて\nうれしいでちゅねー♡\nくすくす……っ♡
-command,expression2
-message,リオナ,ほら、動いてあげるから\nベロ突き出しなさいよ♡
-message,リオナ,あたしのおまんこ舐めたくって\nもう限界なんでしょ……？
-message,リオナ,無理やり舐めさせてあげるから\nさっさと舌出しなさいって♡
-command,flash
-message,少年,んぅぅぅぅ……っ
-finish,damege
-finish,strike
-command,expression3,fps_stand
-message,リオナ,……あはっ♡\nなに、お漏らししちゃったわけ？ｗ
-command,expression4
-message,リオナ,無理やりクンニさせられんの\nそんなにこーふんしたんだｗ
-command,expression2
-message,リオナ,……舐め犬の素質あるんじゃない？\w\nあたしが飼ってあげよっか♡\nくすくす……っ♡
-command,normal
-finish,end
-command,expression3
-message,リオナ,……うわぁ、すっごい量♡\w\n顔に座られただけで\nどんだけ出してんのよあんた……♡
-message,リオナ,それに濃くてくっさいし……\w\nこーふんしすぎだっつのｗ\nこの変態っ♡
-command,expression2
-message,リオナ,……そんなに好きなら\nこのままもうちょっと続けて\nイジメてあげるね♡
-message,リオナ,窒息してもしんないから\nせいぜい死なないよーにガンバってね？\n……舐め犬くん♡
+command	expression3	flash
+message	Boy	Nnghh...!
+command	expression1
+message	Riona	You're happy being squished\nunder Mama's butt, aren't you?♡\nHehe...♡
+command	expression2
+message	Riona	Come on, I'll move for you,\nso stick your tongue out♡
+message	Riona	You want to lick my pussy so bad\nyou're at your limit, aren't you...?
+message	Riona	I'll force you to lick it, so\nhurry up and stick your tongue out♡
+command	flash
+message	Boy	Nnnghhh...!
+finish	damege
+finish	strike
+command	expression3	fps_stand
+message	Riona	...Ahaha♡\nWhat, did you make a mess? lol
+command	expression4
+message	Riona	You got that turned on\nbeing forced to eat me out? lol
+command	expression2
+message	Riona	...Maybe you're licking dog material?\w\nWant me to keep you as my pet?♡\nHehe...♡
+command	normal
+finish	end
+command	expression3
+message	Riona	...Whoa, that's so much♡\w\nJust from having your face sat on,\nhow much are you letting out, you...?♡
+message	Riona	And it's thick and smelly...\w\nYou're way too worked up, lol\nYou pervert♡
+command	expression2
+message	Riona	...If you like it that much,\nI'll just keep going a little longer\nand tease you, okay♡
+message	Riona	No telling if you'll suffocate,\nso try your best not to die, okay?\n...licking dog-kun♡

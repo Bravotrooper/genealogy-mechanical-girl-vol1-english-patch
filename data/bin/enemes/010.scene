@@ -1,116 +1,116 @@
-command,expression1
-message,リオナ,あんたのメス穴犯して\nミジメな奴隷に堕としてあげるから♡
-sound,Burdened1
-command,flash
-message,少年,うぅっ……
-command,expression3
-message,リオナ,あはっ……♡\w\n結局クチでは拒んでても\n身体は命令に逆らえないんだ？
-command,expression1
-message,リオナ,じゃあ遠慮せずイジメてあげるわね？
-command,expression2
-message,リオナ,ほーら……あんたのお尻に\n固いのねじ込まれちゃうわよ？♡
-command,flash,white,position2,fade_in
-sound,kiss3
-message,nil,――っぷ♡
-message,少年,ひっ……！
+command	expression1
+message	Riona	I'm gonna fuck your bitch hole\nand turn you into a pathetic slave♡
+sound	Burdened1
+command	flash
+message	Boy	Uuh...
+command	expression3
+message	Riona	Ahaha...♡\w Even when you refuse with\nyour mouth, your body can't disobey\nthe command, huh?
+command	expression1
+message	Riona	Then I'll bully you without holding\nback, okay?
+command	expression2
+message	Riona	Lookie here... something hard's about\nto get shoved right up your ass, okay?♡
+command	flash	white	position2	fade_in
+sound	kiss3
+message	nil	―Squish♡
+message	Boy	Eek...!
 turn
-command,expression1
-message,リオナ,くすっ……押し当てられただけなのに\nずいぶんと可愛い声で鳴くじゃない♡
-command,expression2
-message,リオナ,じゃあ、あんたのマゾ穴\nたっぷり突いてお仕置きしてあげるわね♡
-command,attack,position1
-sound,l_sex3
-attack,mash,10,0.07
-command,normal,expression4
-message,リオナ,へぇー……これ耐えちゃうんだ？\w\nもっとカンタンに\n射精しちゃうもんだと思ってたけど
+command	expression1
+message	Riona	Heh... It's only pressing against you,\nand you're already squealing so cutely♡
+command	expression2
+message	Riona	Then I'll pound your maso hole good\nand give you plenty of punishment,\nokay?♡
+command	attack	position1
+sound	l_sex3
+attack	mash	10	0.07
+command	normal	expression4
+message	Riona	Huh... You can actually take this?\w\nI figured you'd\ncum way easier than that.
 turn
-command,expression1
-message,リオナ,まぁでも……♡
-command,flash,white,position2,fade_in
-sound,kiss1
-message,nil,――くちゅっ♡
-message,少年,……っ
-command,expression2
-message,リオナ,ガマンしたところで\n苦しい時間が長くなるだけ♡
-command,expression1
-message,リオナ,次はもーちょっと\n速めに動かしてあげるわね？
-sound,l_sex3
-command,fps_high,attack,position1
-attack,mash,12,0.08
-command,fps_stand,normal,expression4
-message,少年,ぁ……っ、っく……っ
-command,expression4
-message,リオナ,チッ……なかなか出ないわね、\w\nそうまでして\nあの島に帰りたいわけ？
-command,expression2
-message,リオナ,……まぁ好きにしなさいよ♡
-message,リオナ,どーせあんたが逆らったところで、\nこっちは折れるまで\n続けるだけだ・か・らっ！
-command,flash,white,attack,fps_stand,expression1,position2,expression1,fade_in
-sound,fera1
-message,nil,――ずぷぅ……っ♡
-message,少年,ふあぁぁ……っ！
+command	expression1
+message	Riona	Well, still...♡
+command	flash	white	position2	fade_in
+sound	kiss1
+message	nil	―Squelch♡
+message	Boy	Ngh...!
+command	expression2
+message	Riona	But holding back\njust makes the suffering last longer♡
+command	expression1
+message	Riona	Next time I'll move it\na little faster, okay?♡
+sound	l_sex3
+command	fps_high	attack	position1
+attack	mash	12	0.08
+command	fps_stand	normal	expression4
+message	Boy	Ah... ngh... kuh...
+command	expression4
+message	Riona	Tch... Still not coming out, \w\nYou really want to get back\nto that island that badly?
+command	expression2
+message	Riona	...Well, do whatever you want♡
+message	Riona	No matter how much you resist,\nI'm just gonna keep going\nuntil you break, so there!
+command	flash	white	attack	fps_stand	expression1	position2	expression1	fade_in
+sound	fera1
+message	nil	―Schluuup...♡
+message	Boy	Fuaaah...!
 turn
-command,expression3
-message,リオナ,……すっご、根元まで挿入っちゃった♡\w\n実は相当イジられ慣れてんでしょ？\nこ・こ♡
-command,expression2
-message,リオナ,あんたが素直になれないなら、\nあたしが身体の内側から\n無理やり敗け汁搾り出してあげる♡
-message,リオナ,べつに従わないのは勝手だけど、\n後悔したって知んないわよ？
-sound,l_sex3
-command,attack
-attack,mash,11,0.09
-command,expression4
-message,少年,ぅっ……ぅぅっ……！
-message,リオナ,はぁ……どんだけ強情なわけ？\nこのバカちんぽ
-message,リオナ,優しくしてあげてるうちに\n折れときなさいよ？\w\nどーせ無意味に終わるんだから
+command	expression3
+message	Riona	...Whoa, it slid all the way to the hilt♡\w\nActually, you're quite used to being\ntoyed with? Right... here♡
+command	expression2
+message	Riona	If you can't be honest with me,\nI'll milk the loser juice out by force\nfrom inside your body♡
+message	Riona	You're free to disobey, but\ndon't blame me if you regret it, okay?
+sound	l_sex3
+command	attack
+attack	mash	11	0.09
+command	expression4
+message	Boy	Ugh... uuugh...!
+message	Riona	Haa... Just how stubborn are you?\nYou stupid dick.
+message	Riona	You should break while I'm\nbeing nice to you, okay?\w\nIt'll just end pointlessly anyway.
 turn
-command,white,expression1,fade_in
-message,nil,……っ
-command,expression1
-message,リオナ,ほら、ペース上げてくわよ？
-message,リオナ,ここで射精しといたほうが\n身のためだと思うけど？
-command,fps_high
-sound,l_sex3
-attack,mash,13,0.10
-command,fps_stand,position1,normal,expression4
-finish,force
-message,リオナ,はぁ……わかった、もういい
-message,リオナ,あんたに従う気がないなら\nどこへでも好きに行けばいいじゃない
-message,リオナ,どーせあたしの計画だって\nすでに完成したようなもんなんだし――
-command,expression2
-message,リオナ,――なーんて、\w\nこのあたしが言うとでも思った？
-message,少年,ぇ……っ
-command,flash,white,fps_high,attack,fade_in
-sound,fera1
-message,nil,――ずぷぅっ！！
-message,少年,あぁぁ……っ！
-sound,l_sex3
-command,expression3
-message,リオナ,……あはっ、すっごい声♡\w\nいま完全に油断してたでしょ？\nねぇ？ｗ
-command,expression2
-message,リオナ,あと一歩であの女を\n引きずり下ろせるってときに\nみすみす逃がすわけないでしょ、ばーか♡
-command,expression3
-message,リオナ,……ほら、イけ♡\w　精子出せっ♡\w\nあんたの身体はもう\nあたしに絶対服従誓ってんだから♡
-message,リオナ,ミジメにケツ穴犯されながら\n奴隷らしく射精しなさいよ、ざぁーこ♡
-command,flash,white,expression1,fade_in
-sound,stop
-message,少年,あっ……やめっ……！
-message,少年,あぁぁぁぁ……っ♡
-finish,damege
-finish,strike
-command,expression3
-message,リオナ,……ぷっ、あははははっ♡\w\nやっぱあんた\nあたしの命令に逆らえないんじゃん♡
-command,expression2
-message,リオナ,『出せ♡』って言われて\n出しちゃったんでしょ？\w\nぜーんぶ手の平の上なのよ、くすくす……っ♡
-message,リオナ,あんたが勃たなくて苦しんでんのも、\w\nあの女がすべてを失って\nミジメに堕ちてくのもぜーんぶね♡
-command,expression1
-message,リオナ,……ほらほら、ちゃんと白いの出して\nご主人様に服従の誓いを立てなさいよ♡
-command,expression2
-message,リオナ,あんたはあたしの奴隷なんだって、\nマゾ汁ぶちまけて\n情けなーく宣言しちゃいなさい♡
-message,少年,あっ……、あぁっ……♡
-command,normal,expression1
-finish,end
-message,nil,――ぬぷっ♡
-message,少年,……っ♡
-message,リオナ,……はい、お疲れさま♡\w\n必死で耐えてきたのに\n無理やり敗かされた気分はどう？
-command,expression2
-message,リオナ,その顔上げて\nカワイイ泣き顔見せなさいよ？
-message,リオナ,あんたはもうあたしの言いなり♡\w\n射精させてもらうためなら\nどんな命令にも従っちゃうマゾ奴隷なんだから♡
+command	white	expression1	fade_in
+message	nil	Nn...
+command	expression1
+message	Riona	Come on, I'm picking up the pace,\nokay?
+message	Riona	I think it'd be better for you\nto just cum here, you know?
+command	fps_high
+sound	l_sex3
+attack	mash	13	0.10
+command	fps_stand	position1	normal	expression4
+finish	force
+message	Riona	Haa... Fine, whatever.
+message	Riona	If you've got no intention of obeying\nme, then go wherever the hell you\nwant.
+message	Riona	Besides, my plan's pretty much\nalready complete anyway――
+command	expression2
+message	Riona	――Just kidding,\w\nDid you really think I'd say that?
+message	Boy	Eh...?
+command	flash	white	fps_high	attack	fade_in
+sound	fera1
+message	nil	――Sluuup!!
+message	Boy	Aaaah...!
+sound	l_sex3
+command	expression3
+message	Riona	...Ahaha, what a voice♡\w You were\ntotally off guard just now, huh? Hmm?\nlol
+command	expression2
+message	Riona	When I'm one step away from\ndragging that woman down,\nyou think I'd let you get away? Idiot♡
+command	expression3
+message	Riona	...Come on, cum♡\w　Shoot your sperm♡\w\nYour body's already\nsworn absolute obedience to me♡
+message	Riona	While you're getting your asshole\nfucked so pathetically, cum like a\nslave, loooser♡
+command	flash	white	expression1	fade_in
+sound	stop
+message	Boy	Ah... stop...!
+message	Boy	Aaaaaah...♡
+finish	damege
+finish	strike
+command	expression3
+message	Riona	Pfft, ahahahaha♡\w\nGuess you really\ncan't defy my orders after all♡
+command	expression2
+message	Riona	When I said 'Shoot♡', you went and\nshot it, didn't you?\w It's all in the palm\nof my hand, hehe...♡
+message	Riona	Your suffering 'cause you can't get it\nup,\w and that woman losing everything\nand falling so pathetically―all of it♡
+command	expression1
+message	Riona	......Come on, come on, shoot\nsomething white and pledge your\nobedience to your master♡
+command	expression2
+message	Riona	Spill your maso juice and\npathetically declare\nthat you're my slave♡
+message	Boy	Ah... aah...♡
+command	normal	expression1
+finish	end
+message	nil	――Schlup♡
+message	Boy	Nn...♡
+message	Riona	......Yes, good job♡\w\nYou desperately held out, and yet\nhow's it feel to be forced to lose?
+command	expression2
+message	Riona	Lift your face and show me that cute\ncrying face, hm?
+message	Riona	You already do whatever I say♡\w If it\nmeans getting to cum, you'll obey any\norder―you're my maso slave♡

@@ -1,26 +1,26 @@
-command,flash
-message,少年,……っぅ、そんなぁ、ぁ……っ！
-message,リオナ,くすっ……やっぱ相当溜めこんでんじゃん♡\w\nどんだけ期待して待ってたわけ？\nこのマゾ♡
-command,expression1
-message,リオナ,もう手加減したって\n時間のムダだから\nこのまま搾ってイかせちゃうね？
-message,リオナ,大好きなおっぱいにシゴかれて、\nせっかく溜めたせーえき\nぜーんぶ吐き出しちゃえ、ざぁーこ♡
-command,flash
-message,少年,あぁ……っ、ダメぇぇ……っ！
-finish,damege
-finish,strike
-command,expression3
-message,リオナ,あーあ、出しちゃった♡\w\nこんなにドピュドピュ出して\nどんだけ興奮してんのよ、あんた♡
-command,expression1
-message,リオナ,おっぱいで搾ってもらえんの\nそんなにうれしかったんだ？\w\n……だとしても早すぎでしょ、くすくすっ♡
-command,expression3
-message,リオナ,ほら、もっと出しときなさいよ？\w\nいま出し切っとかないと\n次はいつ許してもらえるかわかんないわよ？
-command,expression1
-message,リオナ,ガンバって溜めた大事なせーえき、\nあたしのおっぱいで\nぜーんぶ搾ってムダ遣いしちゃお♡
-command,normal,expression3
-finish,end
-message,リオナ,……くすっ、気持ちよかった？\n早漏くん♡
-message,リオナ,次もあたしに任せてくれたら\nまたこーやって\n思う存分びゅるびゅるさせたげる♡
-command,expression1
-message,リオナ,だからあんたはこの身体に夢中になって、\nあたしの言うことにだけ\n従ってればいーの♡
-command,expression3
-message,リオナ,……それがいまのあんたにとって\nいちばん幸せな選択なんだから♡
+command	flash
+message	Boy	Nngh... no, please... aah...!
+message	Riona	Heh... You really held a ton in, huh♡\w\nHow badly were you waiting for this?\nYou masochist♡
+command	expression1
+message	Riona	At this point, going easy on you would\njust waste time, so I'll just milk you\ntill you cum, okay?
+message	Riona	Get jerked off by the boobs you love,\nall that seed you saved up so\ncarefully, spit it all out, loooser♡
+command	flash
+message	Boy	Aah... nooo...!
+finish	damege
+finish	strike
+command	expression3
+message	Riona	Aww, you went and came♡\w\nShooting it out in such thick spurts―\njust how worked up are you, huh♡
+command	expression1
+message	Riona	Getting milked by my boobs\nmade you that happy?\w\n...Even so, that's way too fast, hehe♡
+command	expression3
+message	Riona	Come on, get more out, why don't you?\w\nIf you don't drain it all now, there's\nno telling when I'll let you cum again?
+command	expression1
+message	Riona	All that precious seed you worked so\nhard to save― I'll milk every last drop\nwith my boobs and waste it all♡
+command	normal	expression3
+finish	end
+message	Riona	...Heh, did it feel good?\nPremature-kun♡
+message	Riona	Next time, if you let me handle it too,\nI'll make you spurt just like this\nas much as you want♡
+command	expression1
+message	Riona	So just get obsessed with this body of\nmine, and all you gotta do is follow\nwhat I say♡
+command	expression3
+message	Riona	...Because that's the happiest choice\nyou could make right now♡

@@ -1,73 +1,73 @@
-command,flash
-message,少年,あっ……あぁっ……♡
-command,expression2
-message,リオナ,あーあ……やっぱ折れちゃった♡
-command,expression3
-message,リオナ,せっかくここまで\nだましダマしにでも耐えてきたのに……
-command,expression1
-message,リオナ,あたしに無理やり組み伏せられて、\n精液溜まって\nガマンできなくなっちゃったんだ？♡
-command,expression3
-message,リオナ,くすっ……ホントしょーがないマゾちんぽ♡
-command,expression2
-message,リオナ,……でも安心なさい？
-message,リオナ,やっとおねだりできたんだもの、\nお望みどおりに犯してあげる♡
-command,expression1
-message,リオナ,あんたがいままで守ってきたもの、\nぜんぶあたしが\n奪い取ってあげるから♡
-command,expression3
-message,リオナ,いまのうちに別れの言葉でも\n残しておいたら？
-command,expression1
-message,リオナ,……もちろん、\nあんたの優しいお姉さんにね♡
-sound,fera1
-command,flash,attack
-message,nil,――ずぷぅ……っ♡
-message,少年,ひあぁぁ……っ！
-sound,l_sex3
-command,expression2
-message,リオナ,ふふっ……あははっ♡\w\nほら、お望みどおり挿入れてやったわよ？
-command,expression3
-message,リオナ,あんたのちんぽが\n狂ったみたいに暴れてんのが\n伝わってくる……っ♡
-command,expression1
-message,リオナ,……ホントはずーっと\nこうされたかったんでしょ？
-command,expression2
-message,リオナ,何度も何度もナマイキ言って……、\w\nこんなふうに犯してもらうために……っ♡
-sound,l_sex4_2L
-command,flash,fps_high
-message,nil,――ぎゅぅぅ……っ♡
-message,少年,いやっ……やぁぁ……っ♡
-command,expression3
-message,リオナ,……いまさら暴れたってムダ♡\w\n最初に言ったでしょ？\nもうこーなったら抵抗できないって♡
-command,expression1
-message,リオナ,あんたはいまから\nなんの抵抗もできずに\nあたしのナカで最高の瞬間を迎えんの♡
-command,expression2
-message,リオナ,その機械で脳みそイジくられながら、\nちんぽ壊れるまで搾られて\nあたしの快楽奴隷にされちゃうわけ♡
-command,expression1
-message,リオナ,……でも大丈夫、\w\n壊すと言っても廃人になるまでは\nやりすぎないよう手加減してあげるから♡
-command,flash
-message,少年,あ゛ぁっ、あぁ゛ぁ゛ぁ゛ぁぁ……っ
-finish,damege
-finish,strike
-command,expression2
-message,リオナ,……っ、出てるっ♡\w\n劣等遺伝子があたしの膣内に……っ♡
-command,expression1
-message,リオナ,ほらっ、遠慮しないで出しなさいよ？\w\nこのあたしにマゾ汁注ぎ込める\n二度とないチャンスなんだから……っ♡
-command,expression2
-message,リオナ,キンタマの奥から必死で集めて、\nぜんぶまとめて搾り出しなさい？♡
-command,flash
-message,少年,……っ、……っぅ！
-command,expression3
-message,リオナ,……そうそう、目を閉じて\nあたしの膣内を感じるの♡
-command,expression1
-message,リオナ,いまは精液注ぎ込むことだけに\n集中しなさい？
-command,expression2
-message,リオナ,過去のことなんかぜーんぶ忘れて、\w\nあたしの腕のなかで\n気持ちよくなってればいいんだから……♡
-command,normal
-finish,end
-message,nil,――ずるんっ♡
-command,expression3
-message,リオナ,くすっ……ごちそうさま♡
-command,expression1
-message,リオナ,こんなに出して……\w\n無理やり犯されてんのに\nどんだけ興奮してんのよ、まったく……♡
-command,expression2
-message,リオナ,……ま、あたしに\nここまでさせたことだけは\nほめてあげるわよ？
-command,expression3
-message,リオナ,……こんな状態じゃ\nもうなにも聞こえてないんだろうだけど♡
+command	flash
+message	Boy	Ah... Aah...♡
+command	expression2
+message	Riona	Ahh... you really did break after all♡
+command	expression3
+message	Riona	Even though you'd held out this whole\ntime, barely managing to keep it\ntogether...
+command	expression1
+message	Riona	Did me pinning you down by force\nmake you so full of semen\nyou just couldn't hold it in?♡
+command	expression3
+message	Riona	Heh... honestly, what a hopeless maso\ncock♡
+command	expression2
+message	Riona	...But don't worry, okay?
+message	Riona	You finally managed to beg,\nso I'll fuck you just like you want♡
+command	expression1
+message	Riona	Everything you've protected till now,\nI'll take it all away\nfrom you♡
+command	expression3
+message	Riona	Why not get your goodbyes in\nwhile you still can?
+command	expression1
+message	Riona	...To your sweet big sisters,\nof course♡
+sound	fera1
+command	flash	attack
+message	nil	――Shluup...♡
+message	Boy	Hyaaah...!
+sound	l_sex3
+command	expression2
+message	Riona	Fufu... ahaha♡\w There, I put it in just\nlike you wanted, see?
+command	expression3
+message	Riona	I can feel your cock\nthrashing around like it's\nlost its mind...♡
+command	expression1
+message	Riona	...Actually, you've wanted this\nall along, haven't you?
+command	expression2
+message	Riona	Mouthing off over and over...\w just so\nyou could get fucked like this...♡
+sound	l_sex4_2L
+command	flash	fps_high
+message	nil	――Squeezing tight...♡
+message	Boy	No... Nooo...♡
+command	expression3
+message	Riona	...Struggling now is pointless♡\w I told\nyou from the start, didn't I? Once it's\ncome to this, you can't resist♡
+command	expression1
+message	Riona	From now on, completely unable to\nresist, you're going to reach the\ngreatest moment inside me♡
+command	expression2
+message	Riona	That machine scrambles your brain,\nmilks your cock till it breaks, and\nmakes you my pleasure slave♡
+command	expression1
+message	Riona	...But don't worry, \w\nEven if I say break, I'll hold back\nso you don't end up a vegetable♡
+command	flash
+message	Boy	Agh...! Aaah... aah... aaah...
+finish	damege
+finish	strike
+command	expression2
+message	Riona	...Ngh, it's coming out♡\w Those inferior\ngenes, inside my pussy...♡
+command	expression1
+message	Riona	Come on, don't hold back. Let it out?\w\nPumping your maso juice into me―you'll\nnever get a chance like this again...♡
+command	expression2
+message	Riona	Gather up every last bit from deep in\nyour balls and squeeze it all out?♡
+command	flash
+message	Boy	...Ngh, ...nngh!
+command	expression3
+message	Riona	...That's it, that's it. Close your eyes\nand feel the inside of my pussy♡
+command	expression1
+message	Riona	For now, just focus on pumping your\nsemen into me, okay?
+command	expression2
+message	Riona	Just forget aaaall about the past,\w\nall you have to do is feel good\nin my arms...♡
+command	normal
+finish	end
+message	nil	――Shlup♡
+command	expression3
+message	Riona	Heh... thanks for the meal♡
+command	expression1
+message	Riona	You came this much...\w\nEven though you were being forced,\nhow turned on are you? Honestly...♡
+command	expression2
+message	Riona	...Well, I'll give you credit\nfor making me go this far.\nYou've earned that much praise, okay?
+command	expression3
+message	Riona	...In this state,\nyou can't hear a thing anymore,\ncan you?♡

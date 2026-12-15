@@ -99,18 +99,18 @@ class Window_CG < Window_Command
   # ヘルプウィンドウの更新
   def update_help
     case index
-    when 0; @help_window.set_text("待機 - 表情1" + "\nパターン-" + @pattern.to_s)
-    when 1; @help_window.set_text("待機 - 表情2" + "\nパターン-" + @pattern.to_s)
-    when 2; @help_window.set_text("待機 - 表情3" + "\nパターン-" + @pattern.to_s)
-    when 3; @help_window.set_text("待機 - 表情4" + "\nパターン-" + @pattern.to_s)
-    when 4; @help_window.set_text("攻撃 - 表情1" + "\nパターン-" + @pattern.to_s)
-    when 5; @help_window.set_text("攻撃 - 表情2" + "\nパターン-" + @pattern.to_s)
-    when 6; @help_window.set_text("攻撃 - 表情3" + "\nパターン-" + @pattern.to_s)
-    when 7; @help_window.set_text("攻撃 - 表情4" + "\nパターン-" + @pattern.to_s)
-    when 8; @help_window.set_text("射精 - 表情1" + "\nパターン-" + @pattern.to_s)
-    when 9; @help_window.set_text("射精 - 表情2" + "\nパターン-" + @pattern.to_s)
-    when 10; @help_window.set_text("射精 - 表情3" + "\nパターン-" + @pattern.to_s)
-    when 11; @help_window.set_text("射精 - 表情4" + "\nパターン-" + @pattern.to_s)
+    when 0; @help_window.set_text("Standby 1" + "\nPattern-" + @pattern.to_s)
+    when 1; @help_window.set_text("Standby 2" + "\nPattern-" + @pattern.to_s)
+    when 2; @help_window.set_text("Standby 3" + "\nPattern-" + @pattern.to_s)
+    when 3; @help_window.set_text("Standby 4" + "\nPattern-" + @pattern.to_s)
+    when 4; @help_window.set_text("Attack 1" + "\nPattern-" + @pattern.to_s)
+    when 5; @help_window.set_text("Attack 2" + "\nPattern-" + @pattern.to_s)
+    when 6; @help_window.set_text("Attack 3" + "\nPattern-" + @pattern.to_s)
+    when 7; @help_window.set_text("Attack 4" + "\nPattern-" + @pattern.to_s)
+    when 8; @help_window.set_text("Ejac 1" + "\nPattern-" + @pattern.to_s)
+    when 9; @help_window.set_text("Ejac 2" + "\nPattern-" + @pattern.to_s)
+    when 10; @help_window.set_text("Ejac 3" + "\nPattern-" + @pattern.to_s)
+    when 11; @help_window.set_text("Ejac 4" + "\nPattern-" + @pattern.to_s)
     end
   end
   # スプライトの取得

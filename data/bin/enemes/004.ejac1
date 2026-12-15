@@ -1,29 +1,29 @@
-command,flash
-message,少年,あっ……や、ぁ……っ
-command,expression2
-message,リオナ,くすっ……もう限界かな？\w\nいっぱいガマンしてたんだ♡\nカワイーイｗ
-command,expression3
-message,リオナ,……でもいいの？\w　このままだと\nせっかく溜めた精液\nぜーんぶあたしに搾り取られちゃうよ？
-command,expression1
-message,リオナ,ほらほら、ガンバって♡\w\nいじわるなお手てに敗けないよーに\n必死で耐えて深呼吸してっ♡
-command,flash
-message,少年,あぁっ……だめぇぇ……っ
-command,expression4
-finish,damege
-finish,strike
-message,リオナ,……あはっ、出たぁ♡\w\nガンバって溜めた精液\nびゅるるるーっｗ♡
-command,expression2
-message,リオナ,ねぇ、いまどんな気持ちでイってんの？\w\n搾られてうれしい？\nそれとも悔しい？
-command,expression2
-message,リオナ,……なーんて♡\w\n気持ちよすぎて\nそんなの考えらんないよね♡
-command,expression3
-message,リオナ,……ほら、もっと深く息吸って？♡\w\nあたしのパンツでメロメロになりながら\n思いっきり精液ぶっぱなして♡
-command,normal,expression1
-finish,end
-message,リオナ,……終わった、かな？
-command,expression2
-message,リオナ,やっと出せてよかったねー♡\w\nいっぱいガマンしたあとの射精は\n気持ちよかった？
-command,expression3
-message,リオナ,次も言うとおりにできたら\nまたこーやって\nあたしが搾り取ってあげるから♡
-command,expression4
-message,リオナ,だからまたガンバって\nせーえき溜めといてね？\w\nあたし専用のマゾ犬くん……♡
+command	flash
+message	Boy	Ah... N-no, ah...
+command	expression2
+message	Riona	Heh... Already at your limit?\w\nYou were holding back so much♡\nSo cuuute, lol
+command	expression3
+message	Riona	...But is that okay?\w If this keeps up,\nthe semen you worked so hard to save\nis all gonna get milked out by me?
+command	expression1
+message	Riona	Come on, do your best♡\w Don't lose to\nmy mean little hands― desperately hold\nout and take a deep breath♡
+command	flash
+message	Boy	Aah... nooo...
+command	expression4
+finish	damege
+finish	strike
+message	Riona	...Ahaha, it's coming out♡\w All that\nsemen you worked so hard to save\nBwurururu～♡
+command	expression2
+message	Riona	Hey, how does it feel to cum right\nnow?\w Happy to be milked? Or\nfrustrated?
+command	expression2
+message	Riona	...Just kidding♡\w It feels so good you\ncan't even think about that, right?♡
+command	expression3
+message	Riona	...Come on, take a deeper breath?♡\w\nWhile you're getting all melty over my\npanties Shoot out all your semen♡
+command	normal	expression1
+finish	end
+message	Riona	...You finished, I wonder?
+command	expression2
+message	Riona	Good for you, you finally got it out♡\w\nDid it feel good, cumming\nafter holding back so much?
+command	expression3
+message	Riona	Next time you do as you're told,\nI'll milk it right out of you\njust like this again♡
+command	expression4
+message	Riona	So work hard and\nsave up your seed again, okay?\w\nMy very own maso-dog boy...♡

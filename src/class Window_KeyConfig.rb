@@ -29,79 +29,79 @@ class Window_KeyConfig < Window_Selectable
     case index
     when 0    # 決定
       if index == @index
-        draw_text(rect_x, rect_y, "\\C[3]決定\\C[0]")
+        draw_text(rect_x, rect_y, "\\C[3]Confirm\\C[0]")
       else
-        draw_text(rect_x, rect_y, "決定")
+        draw_text(rect_x, rect_y, "Confirm")
       end
       text = sprintf(": %s", Key.display_char(Key.bind[:ok]))
     when 1    # キャンセル／メニュー
       if index == @index
-        draw_text(rect_x, rect_y, "\\C[3]キャンセル/メニュー\\C[0]")
+        draw_text(rect_x, rect_y, "\\C[3]Cancel/Menu\\C[0]")
       else
-        draw_text(rect_x, rect_y, "キャンセル/メニュー")
+        draw_text(rect_x, rect_y, "Cancel/Menu")
       end
       text = sprintf(": %s", Key.display_char(Key.bind[:cancel]))
     when 2    # メッセージ：オート
       if index == @index
-        draw_text(rect_x, rect_y, "\\C[3]メッセージ：オート\\C[0]")
+        draw_text(rect_x, rect_y, "\\C[3]Message: Auto\\C[0]")
       else
-        draw_text(rect_x, rect_y, "メッセージ：オート")
+        draw_text(rect_x, rect_y, "Message: Auto")
       end
       text = sprintf(": %s", Key.display_char(Key.bind[:auto]))
     when 3    # メッセージ：スキップ
       if index == @index
-        draw_text(rect_x, rect_y, "\\C[3]メッセージ：スキップ\\C[0]")
+        draw_text(rect_x, rect_y, "\\C[3]Message: Skip\\C[0]")
       else
-        draw_text(rect_x, rect_y, "メッセージ：スキップ")
+        draw_text(rect_x, rect_y, "Message: Skip")
       end
       text = sprintf(": %s", Key.display_char(Key.bind[:skip]))
     when 4    # ログ
       if index == @index
-        draw_text(rect_x, rect_y, "\\C[3]会話ログ\\C[0]")
+        draw_text(rect_x, rect_y, "\\C[3]Dialogue Log\\C[0]")
       else
-        draw_text(rect_x, rect_y, "会話ログ")
+        draw_text(rect_x, rect_y, "Dialogue Log")
       end
       text = sprintf(": %s", Key.display_char(Key.bind[:log]))
     when 5   # SAVE
       if index == @index
-        draw_text(rect_x, rect_y, "\\C[3]セーブ\\C[0]")
+        draw_text(rect_x, rect_y, "\\C[3]Save\\C[0]")
       else
-        draw_text(rect_x, rect_y, "セーブ")
+        draw_text(rect_x, rect_y, "Save")
       end
       text = sprintf(": %s", Key.display_char(Key.bind[:save]))
     when 6   # シャットダウン
       if index == @index
-        draw_text(rect_x, rect_y, "\\C[3]シャットダウン\\C[0]")
+        draw_text(rect_x, rect_y, "\\C[3]Shut Down\\C[0]")
       else
-        draw_text(rect_x, rect_y, "シャットダウン")
+        draw_text(rect_x, rect_y, "Shut Down")
       end
       text = sprintf(": %s", Key.display_char(Key.bind[:exit]))
     when 7   # 戦闘：あきらめる
       if index == @index
-        draw_text(rect_x, rect_y, "\\C[3]戦闘：あきらめる\\C[0]")
+        draw_text(rect_x, rect_y, "\\C[3]Battle: Give Up\\C[0]")
       else
-        draw_text(rect_x, rect_y, "戦闘：あきらめる")
+        draw_text(rect_x, rect_y, "Battle: Give Up")
       end
       text = sprintf(": %s", Key.display_char(Key.bind[:giveup]))
     when 8   # UI
       if index == @index
-        draw_text(rect_x, rect_y, "\\C[3]UI非表示\\C[0]")
+        draw_text(rect_x, rect_y, "\\C[3]Hide UI\\C[0]")
       else
-        draw_text(rect_x, rect_y, "UI非表示")
+        draw_text(rect_x, rect_y, "Hide UI")
       end
       text = sprintf(": %s", Key.display_char(Key.bind[:ui]))
     when 9    # 初期化
       if index == @index
-        draw_text(rect_x, rect_y, "\\C[3]初期配置に戻す\\C[0]")
+        draw_text(rect_x, rect_y, "\\C[3]Reset to Defaults\\C[0]")
       else
-        draw_text(rect_x, rect_y, "初期配置に戻す")
+        draw_text(rect_x, rect_y, "Reset to Defaults")
       end
       text = " "
     when 10    # OPTION選択に戻る
       if index == @index
-        draw_text(rect_x, rect_y, "\\C[3]戻る\\C[0]")
+        draw_text(rect_x, rect_y, "\\C[3]Back\\C[0]")
       else
-        draw_text(rect_x, rect_y, "戻る")
+        draw_text(rect_x, rect_y, "Back")
       end
       text = " "
     end
@@ -205,21 +205,21 @@ class Window_KeyConfig < Window_Selectable
   # ヘルプウィンドウの更新
   def update_help
     case index
-    when 0; @help_window.set_text("決定キーを押し、点滅時に指定したいキーを入力で変更できます。\nサブキー：Enter,Space（サブキーは変更できません）")
-    when 1; @help_window.set_text("決定キーを押し、点滅時に指定したいキーを入力で変更できます。\nサブキー：Backspace（サブキーは変更できません）")
-    when 2; @help_window.set_text("決定キーを押し、点滅時に指定したいキーを入力で変更できます。")
-    when 3; @help_window.set_text("決定キーを押し、点滅時に指定したいキーを入力で変更できます。")
-    when 4; @help_window.set_text("決定キーを押し、点滅時に指定したいキーを入力で変更できます。")
-    when 5; @help_window.set_text("決定キーを押し、点滅時に指定したいキーを入力で変更できます。")
-    when 6; @help_window.set_text("決定キーを押し、点滅時に指定したいキーを入力で変更できます。")
-    when 7; @help_window.set_text("決定キーを押し、点滅時に指定したいキーを入力で変更できます。")
-    when 8; @help_window.set_text("決定キーを押し、点滅時に指定したいキーを入力で変更できます。")
-    when 9; @help_window.set_text("キーの配列を初期状態に戻します。")
+    when 0; @help_window.set_text("Press confirm, then press a key when it flashes.\nSub-key: Enter, Space (cannot be changed)")
+    when 1; @help_window.set_text("Press confirm, then press a key when it flashes.\nSub-key: Backspace (cannot be changed)")
+    when 2; @help_window.set_text("Press confirm, then press a key when it flashes.")
+    when 3; @help_window.set_text("Press confirm, then press a key when it flashes.")
+    when 4; @help_window.set_text("Press confirm, then press a key when it flashes.")
+    when 5; @help_window.set_text("Press confirm, then press a key when it flashes.")
+    when 6; @help_window.set_text("Press confirm, then press a key when it flashes.")
+    when 7; @help_window.set_text("Press confirm, then press a key when it flashes.")
+    when 8; @help_window.set_text("Press confirm, then press a key when it flashes.")
+    when 9; @help_window.set_text("Restores the default key layout.")
     when 10
       if key_check
-        @help_window.set_text("オプション選択へ戻ります。")
+        @help_window.set_text("Returns to option selection.")
       else
-        @help_window.set_text("キーが重複しています。")
+        @help_window.set_text("This key is already assigned.")
       end
     end
   end

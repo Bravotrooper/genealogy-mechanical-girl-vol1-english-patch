@@ -1,21 +1,21 @@
-command,expression2,flash
-message,少年,んっ……んぅっ……！
-message,リオナ,あはっ、なになに？\w\nまさかここまでガンバったのに\nお漏らししちゃうわけ？
-command,expression3
-message,リオナ,いいよ……♡\w\nどーせイくなら\n思いっきり気持ちイイ射精させたげる♡
-message,リオナ,あたしのおっぱいに夢中になったまま\n敗け犬射精キメちゃえ♡\nざぁーこ♡
-command,flash
-message,少年,んうぅぅぅ……っ
-finish,damege
-finish,strike
-command,expression2
-message,リオナ,……あはっ、出てる出てる♡\w\nおっぱい吸いながら射精できて\n気持ちイイでちゅねーｗ
-command,expression3
-message,リオナ,せっかくガンバって耐えたのに\n無理やり乳首ねじ込まれて\n発情させられるのってどんな気分？♡
-message,リオナ,おっぱいに敗けて悔しいでちゅかー？\w\nザーメン搾られてうれしいでちゅねーｗ\nくすくす……♡
-command,normal,expression1
-finish,end
-message,リオナ,……はい、おしまい♡\w\n敗け確お漏らしよくできました♡
-command,expression3
-message,リオナ,せっかくだから\nこのままもーちょい搾ってあげるね？
-message,リオナ,快感でアタマ真っ白にして\nあたしの言うことしか聞けない\nマゾ奴隷になっちゃおーね、変態くん♡
+command	expression2	flash
+message	Boy	Nn... mmh...!
+message	Riona	Ahaha, what's this?\w\nNo way you held out this long\njust to make a mess?
+command	expression3
+message	Riona	Fine...♡\w\nIf you're gonna cum anyway,\nI'll give you the most amazing climax♡
+message	Riona	Stay crazy about my boobs\nand go have a loser-dog climax♡\nLoooser♡
+command	flash
+message	Boy	Nn... uuugh...
+finish	damege
+finish	strike
+command	expression2
+message	Riona	...Ahaha, it's coming out, it's coming\nout♡\w Cumming while you suck Mama's\nbooby feels so good, doesn't it? Hehe
+command	expression3
+message	Riona	After holding out so bravely, how's it\nfeel to have a nipple forced in and get\nturned on against your will?♡
+message	Riona	Lost to Mama's booby? Is you\nfrustrated?\w Is you happy when Mama\nmilks your semen? Hehe Heh heh...♡
+command	normal	expression1
+finish	end
+message	Riona	There, all done♡\w Good job making a\nmess and confirming your loss♡
+command	expression3
+message	Riona	Since we're at it, I'll milk you a little\nmore just like this, okay?
+message	Riona	Let's blank your head with pleasure\nand make you a maso slave who only\nobeys me, okay, Pervert-kun♡

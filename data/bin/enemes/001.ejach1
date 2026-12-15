@@ -1,29 +1,29 @@
-command,expression1,flash
-message,少年,あっ……あぁっ……
-message,リオナ,くすっ……もうシコシコ\n止まんなくなっちゃった？\w\n必死にシゴいててウケるんだけどｗ
-command,expression2
-message,リオナ,あたしのおっぱい舐めて\nバカになっちゃったんだ？ｗ\w\nホント変態じゃん、バーカ♡
-command,expression1
-message,リオナ,そんなにイきたいなら勝手にイけば？\w\n……ま、言われなくても\nもう止められないだろうけど♡
-command,flash
-message,少年,あぁっ……ダメぇ……っ！
-finish,damege
-finish,strike
-command,expression2
-message,リオナ,……うわっ、マジでイったｗ\w\n自分でシゴいて自滅とか\nめっちゃミジメじゃん♡
-command,expression3
-message,リオナ,女の子にイイようにもてあそばれて\n恥ずかしくないわけ？\n……この変態ｗ
-message,リオナ,乳首ちゅーちゅーしてムダ撃ちとか\n情けなすぎて\n笑っちゃうんだけどｗ
-command,expression1
-message,リオナ,ほら、ザーメンまき散らしてないで\nなんとか言ってみなさいよ？
-message,リオナ,こんなに汚して……\nちゃーんと責任とってもらうからね？♡\nくすくす……っ♡
-command,normal
-finish,end
-command,expression2
-message,リオナ,……はい、マゾ射精お疲れさまー♡
-command,expression3
-message,リオナ,おっぱいに敗けて\n敗け犬ミルクぶちまけるのは\n気持ちよかったでちゅねーｗ
-command,expression1
-message,リオナ,……ふふっ、そんな切なそうな顔しないの♡\w\n素直になれたご褒美として\n特別にもうちょっとだけ付き合ったげるから♡
-command,expression3
-message,リオナ,だから次もあたしの言いなりになって\n気持ちよーく射精しよーね？\w\n……敗け犬くん♡
+command	expression1	flash
+message	Boy	Ah... Aah...
+message	Riona	Heh... Can't stop jerking it anymore?\w\nJerking that desperately is hilarious,\nlol
+command	expression2
+message	Riona	Did sucking on my boobs\nmake you stupid?\w\nYou're seriously a pervert, dumbass♡
+command	expression1
+message	Riona	If you wanna cum that badly, just go\nahead.\w ...Well, even without being\ntold, you probably can't stop anymore♡
+command	flash
+message	Boy	Aah... I can't...!
+finish	damege
+finish	strike
+command	expression2
+message	Riona	Ugh, you actually came, lol\w Jerking\nyourself off and self-destructing is just\nso pathetic♡
+command	expression3
+message	Riona	Getting toyed with by a girl like that,\nyou're not even embarrassed?\n...You pervert, lol
+message	Riona	Sucking on my nipples and wasting your\nshot is so damn pitiful I can't help\nlaughing, lol
+command	expression1
+message	Riona	Come on, quit spraying semen\neverywhere and try saying something?
+message	Riona	Making such a mess... You're gonna\ntake proper responsibility, okay?♡\nHehe...♡
+command	normal
+finish	end
+command	expression2
+message	Riona	...Well then, good job on your maso\nclimax♡
+command	expression3
+message	Riona	Did losing to boobies and\nspraying loser-dog milk\nfeel good, hmm? lol
+command	expression1
+message	Riona	...Fufu, don't look so sad♡\w As a\nreward for being honest, I'll specially\nkeep you company a bit longer♡
+command	expression3
+message	Riona	So next time, do exactly as I say again\nand cum nice and good, okay?\w\n...Loser-dog boy♡

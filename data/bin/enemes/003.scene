@@ -1,70 +1,70 @@
-command,expression3
-message,リオナ,じゃあ薬が効いてるうちに\nたっぷりイジメて\n躾けてあげなきゃね？♡
-command,expression2
-message,リオナ,だいじょーぶ……♡\w\n『すぐに出して終わり』\nなんてぬるい調教にはしないから♡
+command	expression3
+message	Riona	Then while the drug's still working,\nI've gotta tease you plenty\nand train you properly, hmm?♡
+command	expression2
+message	Riona	It's okay...♡\w\nI won't give you lukewarm training\nlike 'just cum and get it over with'♡
 turn
-command,expression3
-message,リオナ,……まずは先っぽからイジメてあげる♡
-message,リオナ,ここだけ舐めたらどうなるか\n試してみよっか♡
-sound,l_faprush2
-command,attack
-attack,mash,13,0.07
-command,normal,expression4
-message,リオナ,ふーん……ガマンできるんだ？\w\nまぁこんなので\nイくとは思ってないけど
+command	expression3
+message	Riona	...First, I'll start by teasing the tip♡
+message	Riona	Let's see what happens\nif you lick just here♡
+sound	l_faprush2
+command	attack
+attack	mash	13	0.07
+command	normal	expression4
+message	Riona	Hmm... so you can hold out?\w\nWell, I don't think\nsomething like this'll make you cum.
 turn
-command,expression3
-message,リオナ,……カリのとこ弱いんでしょ？\w\nあたしの舌で可愛がってあげる♡
-sound,l_faprush2
-command,attack
-attack,mash,14,0.08
-command,expression3
-message,リオナ,へぇー、これも耐えるんら？\w\nでも顔真っ赤じゃん♡\n情っさけなｗ
-command,expression2
-message,リオナ,そんな調子でいつまれ持つわけ？\w\nちょっと触れたらけでも震えてるクセに♡
+command	expression3
+message	Riona	You're weak right at the tip, aren't\nyou?\w I'll spoil it with my tongue♡
+sound	l_faprush2
+command	attack
+attack	mash	14	0.08
+command	expression3
+message	Riona	Huh, ya can take thish one too?\w\nBut yer face's all red♡\nSpineless, huh? Heh.
+command	expression2
+message	Riona	How long d'ya think ya'll last like\nthat?\w Even though yer shaking from a\ntouch♡
 turn
-command,expression3
-message,リオナ,次はもうちょっろ\n激しめに舐めれあげる♡
-message,リオナ,うれしいれしょ？\w\nこのあたしに遊んれもらえるんだから♡
-command,fps_high
-sound,l_faprush1
-attack,mash,15,0.09
-command,normal,expression4
-message,リオナ,チッ……なんでイかないわけ？\w\nクスリの調合は\n完璧なはずなのに……
-command,expression1
-message,リオナ,……まぁでも、\nこうなることだって想定のうち
-command,expression3
-message,リオナ,今日はなにがなんでも\nイかせてやるんだから――――
-command,position2,expression4,fps_stand,flash
-sound,kiss2
-message,nil,――んちゅうっ……っ♡
-message,少年,っぁぁ……っ！
-command,expression1
-message,リオナ,ふふっ……捕まえら♡\w\nもう絶対逃がさないんらから♪
-command,expression3
-message,リオナ,敏感になっらマゾちんぽ、\n次はお口でひゃぶってあげる♡
-message,リオナ,いい加減あんたの強情にも\n付きあっれらんないひね♡
+command	expression3
+message	Riona	Next I'll lick ya a li'l\nharder♡
+message	Riona	You're happy, aren't ya?\w 'Cause ya get\nto be toyed with by yours truly♡
+command	fps_high
+sound	l_faprush1
+attack	mash	15	0.09
+command	normal	expression4
+message	Riona	Tch... Why won't you cum?\w\nMy drug formula\nshould've been perfect...
+command	expression1
+message	Riona	...Well, I did expect\nthis could happen too.
+command	expression3
+message	Riona	Today, no matter what,\nI'm gonna make you cum――――
+command	position2	expression4	fps_stand	flash
+sound	kiss2
+message	nil	――Nchuu...♡
+message	Boy	Aah...!
+command	expression1
+message	Riona	Fufu... caught ya♡\w\nYou're never gettin' away now♪
+command	expression3
+message	Riona	Your maso cock's gotten sensitive,\nNext I'll give it a suck wit' my mouth♡
+message	Riona	I can't keep puttin' up wit' yer\nstubbornness♡
 turn
-command,expression1
-message,リオナ,そろそろホンキで出させれあげる……♡
-sound,l_faprush1
-command,attack
-attack,mash,16,0.12
-command,expression4
-message,リオナ,なにこれ……まだ耐えれんの？\w\nどーなっれんのよ、このダメちんぽ……
+command	expression1
+message	Riona	It's about time I made ya cum for\nreal...♡
+sound	l_faprush1
+command	attack
+attack	mash	16	0.12
+command	expression4
+message	Riona	What the... ya still holdin' out?\w What's\ngoin' on with this useless cock...?
 turn
-command,expression1
-message,リオナ,こんなのあたひのプライドが許さない……
-command,expression3
-message,リオナ,絶対堕とすまで\nやめないんらから……\wんちゅっ……♡
-sound,l_faprush2
-attack,mash,17,0.13
-command,expression4
-message,リオナ,……いい度胸ひてんじゃない、\w\nさすがにイラついてきたんらけど
-message,リオナ,じゅるっ……\w\nでもそれも次で終わり、\w\n絶対泣かせて搾り取ってやるんらから
+command	expression1
+message	Riona	My pride won't allow this...
+command	expression3
+message	Riona	Until I've made ya fall for sure,\nI won't stop...\wNchuu...♡
+sound	l_faprush2
+attack	mash	17	0.13
+command	expression4
+message	Riona	...You've got quite the nerve,\w\nNow I'm really gettin' annoyed.
+message	Riona	Juru...\w But that ends with the next\none,\w I'll definitely make ya cry and\nmilk ya dry.
 turn
-message,リオナ,……耐えられるもんなら耐えてみらさいよ\w\nじゅぽっ、じゅぷっ……♡
-sound,l_faprush1
-command,attack,fps_high
-attack,mash,18,0.15
-command,position1,normal,expression4,fps_stand
-message,リオナ,ありえない……\w\nこのあたしが\nここまでやってんのに……
+message	Riona	...Try holdin' out if ya can.\w\nJupo, jupu...♡
+sound	l_faprush1
+command	attack	fps_high
+attack	mash	18	0.15
+command	position1	normal	expression4	fps_stand
+message	Riona	No way...\w\nMe, of all people,\nafter doing all this...

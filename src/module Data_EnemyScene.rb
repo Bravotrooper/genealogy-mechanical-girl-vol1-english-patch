@@ -26,7 +26,7 @@ module Data_EnemyScene
     data = data.split("\n")
     f.close
     data.each{|line|
-      line = line.split(",")
+      line = line.split("\t")
       case line[0]
       when "command"
         command_flg = true

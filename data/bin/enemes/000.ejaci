@@ -1,18 +1,18 @@
-command,expression2
-finish,damege
-command,flash
-message,少年,あぁっ……そんな、もう――
-message,リオナ,えっ……？
-finish,strike
-message,リオナ,うっそ……もう出しちゃったわけ？
-command,expression1
-message,リオナ,たしかに早く出せとは言ったけど、\nいくらなんでも早すぎっていうか……
-message,リオナ,あんたオスとして恥ずかしくないわけ？\w\nまぁあたしは楽だからいいけど……
-message,リオナ,とりあえずしっかり出しなさい？\w\n残したりしたら承知しないわよ？
-message,少年,……っ、……っ！
-command,normal
-finish,end
-command,expression2
-message,リオナ,……おわった……かな？\w\n早漏のクセに\n量だけはいっちょ前じゃない
-message,リオナ,ま、楽させてもらったし\n今日はこんくらいで勘弁したげるから
-message,リオナ,次もこれくらい素直に射精して\nあたしに楽させなさいよね？
+command	expression2
+finish	damege
+command	flash
+message	Boy	Aah... no, I'm already――
+message	Riona	Huh...?
+finish	strike
+message	Riona	No way... you already came?
+command	expression1
+message	Riona	I did tell you to hurry up and come,\nbut this is way too fast, even for\nyou...
+message	Riona	Aren't you ashamed as a male?\w Well,\nit's easier for me, so whatever...
+message	Riona	For now, make sure you squeeze it all\nout, okay?\w If you leave any behind, I\nwon't forgive you.
+message	Boy	Ngh... hngh...!
+command	normal
+finish	end
+command	expression2
+message	Riona	...That's... it?\w\nFor a quick-shot,\nyou sure came a proper load.
+message	Riona	Well, you did make it easy on me,\nso I'll let you off with just this today.
+message	Riona	Next time, come just as obediently\nand make it easy on me, got it?

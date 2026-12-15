@@ -68,7 +68,7 @@ class Window_File < Window_Selectable
       if @header[:chapter] == 0
         "PHASE:0　CHAPTER:0"
       elsif @header[:game_clear]
-        "ゲームクリア"
+        "Game Clear"
       else
         chap = Data_Enemy.chapter(@header[:chapter] - 1)
         "PHASE:" + chap[0].to_s + "　CHAPTER:" + chap[1].to_s

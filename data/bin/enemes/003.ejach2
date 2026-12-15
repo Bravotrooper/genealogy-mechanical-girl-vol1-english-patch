@@ -1,30 +1,30 @@
-command,flash
-message,少年,やめっ、もう……っ！
-command,expression2
-message,リオナ,くふふ……っ♡\nもうらめ？\n精子れちゃう？♡
-command,expression1
-message,リオナ,いいよー♡\nむひろここまで\nよくガンバったほうらと思うし……♡
-command,expression2
-message,リオナ,どーせミジメに射精ひちゃうなら、\n思いっきりぶちまけて\nあたひの口ん中ドロドロにひちゃお？♡
-command,expression1
-message,リオナ,イヤなこととかぜーんぶ忘れて、\nもう気持ひイイことしか\n考えられなくなっちゃうくらい……♡
-command,expression2
-message,リオナ,あたひに屈した証明として、\n白旗あげるみたいに\nマゾ汁ぴゅっぴゅして降参ひちゃお♡
-command,flash
-message,少年,やだ……っ、らめぇぇ……っ
-finish,damege
-finish,strike
-message,リオナ,んっ、んくっ……♡\nせーしきたぁ……っ♡\w\n喉の奥にビュルビュルーって♡
-message,リオナ,なにこれ……めっちゃ濃くて\nからみふいて……っ♡
-command,expression3
-message,リオナ,んっ……ふふっ♡\nほら、もっと出ひなさいよ♡\w\n一滴でも残したら許さないんだから……♡
-command,expression1
-message,リオナ,あたしに見られながら射精して、\nもっとあたしに夢中になっちゃえ♡\n……じゅぷぷぷっ♡
-message,少年,……っ、……っ！
-command,normal,position1,expression2
-finish,end
-message,リオナ,んっ……ぷはっ♡\w\n敗け犬精液ごちそうさま♡\w\nごっくんされてうれしかった？
-command,expression3
-message,リオナ,これからもあんたが望めば\n毎日だってイジメて\nこんなふうに精液飲み干してあげる♡
-command,expression1
-message,リオナ,そんな生活、\n悪くないかもって思ってるでしょ？\w\nミジメなマゾ犬ペットくん♡
+command	flash
+message	Boy	Stop, no more...!
+command	expression2
+message	Riona	Kufufu...♡\nCan't hold it anymowe?\nYou'we gonna shoot youw sperm?♡
+command	expression1
+message	Riona	It's okay♡\nIf anything, I think you\ndid gweat howding out this far...♡
+command	expression2
+message	Riona	If you'we gonna cum patheticalwy\nanyway, just bwast it aww out and\nmake my mouth aww thick and messy?♡
+command	expression1
+message	Riona	Forget aww the bad stuff,\nuntil you can't think of\nanything but how good it feews...♡
+command	expression2
+message	Riona	As proof of your submission to me,\nlike you're raising a white flag,\nsquirt your maso juice and surrendew♡
+command	flash
+message	Boy	No...! I can't...!
+finish	damege
+finish	strike
+message	Riona	Nn, mmgh...♡\nThe semen's coming...♡\w\nSpurting deep in my throat♡
+message	Riona	What the... it's crazy thick\nand all stringy...♡
+command	expression3
+message	Riona	Nn... fufu♡ Come on, squeeze out\nmowe♡\w Leave even one drop and I won't\nforgive you...♡
+command	expression1
+message	Riona	Cum while I'm watching,\nand get even mowe obsessed with me♡\n...Sluuurp♡
+message	Boy	Hn...! Hn...!
+command	normal	position1	expression2
+finish	end
+message	Riona	Nn... puha♡\w\nThanks for the woser-dog semen♡\w\nWere you happy having it gulped down?
+command	expression3
+message	Riona	Fwom now on, if you want it,\nI'll bully you evewy day\nand dwink down your semen wike this♡
+command	expression1
+message	Riona	You'we thinking that kind of life\nmight not be so bad, awen't you?\w\nYou pathetic maso-dog pet boy♡

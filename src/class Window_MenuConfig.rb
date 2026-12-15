@@ -27,7 +27,7 @@ class Window_MenuConfig < Window_Selectable
         draw_text(rect_x, rect_y, "BGM", nil, :mplus)
       end
       if $system.bgm_volume == 0
-        text = "ミュート"
+        text = "Mute"
       elsif $system.bgm_volume == 100
         text = "■■■■■■■■■■　MAX"
       else
@@ -43,7 +43,7 @@ class Window_MenuConfig < Window_Selectable
         draw_text(rect_x, rect_y, "SE", nil, :mplus)
       end
       if $system.se_volume == 0
-        text = "ミュート"
+        text = "Mute"
       elsif $system.se_volume == 100
         text = "■■■■■■■■■■　MAX"
       else
@@ -54,64 +54,64 @@ class Window_MenuConfig < Window_Selectable
       end
     when 2    # 敗北シーン
       if index == @index
-        draw_text(rect_x, rect_y, "\\C[3]敗北シーン\\C[0]", nil, :mplus)
+        draw_text(rect_x, rect_y, "\\C[3]Defeat Scene\\C[0]", nil, :mplus)
       else
-        draw_text(rect_x, rect_y, "敗北シーン", nil, :mplus)
+        draw_text(rect_x, rect_y, "Defeat Scene", nil, :mplus)
       end
       text = case $system.lose_scene
-      when 1 ; "オン　　\\C[9]オフ　　毎回選択"
-      when 2 ; "\\C[9]オン　　\\C[0]オフ　　\\C[9]毎回選択"
-      when 3 ; "\\C[9]オン　　オフ　　\\C[0]毎回選択"
+      when 1 ; "On　　\\C[9]Off　　Ask Each Time"
+      when 2 ; "\\C[9]On　　\\C[0]Off　　\\C[9]Ask Each Time"
+      when 3 ; "\\C[9]On　　Off　　\\C[0]Ask Each Time"
       end
     when 3    # メッセージ速度
       if index == @index
-        draw_text(rect_x, rect_y, "\\C[3]メッセージ速度\\C[0]", nil, :mplus)
+        draw_text(rect_x, rect_y, "\\C[3]Message Speed\\C[0]", nil, :mplus)
       else
-        draw_text(rect_x, rect_y, "メッセージ速度", nil, :mplus)
+        draw_text(rect_x, rect_y, "Message Speed", nil, :mplus)
       end
       text = case $system.message_speed
-      when 1 ; "低速　　\\C[9]中速　　高速　　瞬時"
-      when 2 ; "\\C[9]低速　　\\C[0]中速　　\\C[9]高速　　瞬時"
-      when 3 ; "\\C[9]低速　　中速　　\\C[0]高速　　\\C[9]瞬時"
-      when 4 ; "\\C[9]低速　　中速　　高速　　\\C[0]瞬時"
+      when 1 ; "Slow　\\C[9]Medium　Fast　Instant"
+      when 2 ; "\\C[9]Slow　\\C[0]Medium　\\C[9]Fast　Instant"
+      when 3 ; "\\C[9]Slow　Medium　\\C[0]Fast　\\C[9]Instant"
+      when 4 ; "\\C[9]Slow　Medium　Fast　\\C[0]Instant"
       end
     when 4    # メッセージ送り待ち速度
       if index == @index
-        draw_text(rect_x, rect_y, "\\C[3]メッセージ送り待ち\\C[0]", nil, :mplus)
+        draw_text(rect_x, rect_y, "\\C[3]Message Wait\\C[0]", nil, :mplus)
       else
-        draw_text(rect_x, rect_y, "メッセージ送り待ち", nil, :mplus)
+        draw_text(rect_x, rect_y, "Message Wait", nil, :mplus)
       end
       text = case $system.message_wait_speed
-      when 1 ; "低速　　\\C[9]中速　　高速　　瞬時"
-      when 2 ; "\\C[9]低速　　\\C[0]中速　　\\C[9]高速　　瞬時"
-      when 3 ; "\\C[9]低速　　中速　　\\C[0]高速　　\\C[9]瞬時"
-      when 4 ; "\\C[9]低速　　中速　　高速　　\\C[0]瞬時"
+      when 1 ; "Slow　\\C[9]Medium　Fast　Instant"
+      when 2 ; "\\C[9]Slow　\\C[0]Medium　\\C[9]Fast　Instant"
+      when 3 ; "\\C[9]Slow　Medium　\\C[0]Fast　\\C[9]Instant"
+      when 4 ; "\\C[9]Slow　Medium　Fast　\\C[0]Instant"
       end
     when 5    # カーソル移動速度
       if index == @index
-        draw_text(rect_x, rect_y, "\\C[3]カーソル移動速度\\C[0]", nil, :mplus)
+        draw_text(rect_x, rect_y, "\\C[3]Cursor Speed\\C[0]", nil, :mplus)
       else
-        draw_text(rect_x, rect_y, "カーソル移動速度", nil, :mplus)
+        draw_text(rect_x, rect_y, "Cursor Speed", nil, :mplus)
       end
       text = case $system.cursor_speed
-      when 1 ; "低速　　\\C[9]中速　　高速"
-      when 2 ; "\\C[9]低速　　\\C[0]中速　　\\C[9]高速"
-      when 3 ; "\\C[9]低速　　中速　　\\C[0]高速"
+      when 1 ; "Slow　　\\C[9]Medium　　Fast"
+      when 2 ; "\\C[9]Slow　　\\C[0]Medium　　\\C[9]Fast"
+      when 3 ; "\\C[9]Slow　　Medium　　\\C[0]Fast"
       end
     when 6    # アニメーション
       if index == @index
-        draw_text(rect_x, rect_y, "\\C[3]戦闘アニメーション\\C[0]", nil, :mplus)
+        draw_text(rect_x, rect_y, "\\C[3]Battle Animation\\C[0]", nil, :mplus)
       else
-        draw_text(rect_x, rect_y, "戦闘アニメーション", nil, :mplus)
+        draw_text(rect_x, rect_y, "Battle Animation", nil, :mplus)
       end
-      text =  $system.animation ? "オン　　\\C[9]オフ" : "\\C[9]オン　　\\C[0]オフ"
+      text =  $system.animation ? "On　　\\C[9]Off" : "\\C[9]On　　\\C[0]Off"
     when 7    # 全画面表示
       if index == @index
-        draw_text(rect_x, rect_y, "\\C[3]全画面表示\\C[0]", nil, :mplus)
+        draw_text(rect_x, rect_y, "\\C[3]Fullscreen\\C[0]", nil, :mplus)
       else
-        draw_text(rect_x, rect_y, "全画面表示", nil, :mplus)
+        draw_text(rect_x, rect_y, "Fullscreen", nil, :mplus)
       end
-      text =  $game_window_fullscreen ? "オン　　\\C[9]オフ" : "\\C[9]オン　　\\C[0]オフ"
+      text =  $game_window_fullscreen ? "On　　\\C[9]Off" : "\\C[9]On　　\\C[0]Off"
     end
     draw_text(rect_x + 220, rect_y, "　-　" + text, nil, :mplus)
   end
@@ -261,14 +261,14 @@ class Window_MenuConfig < Window_Selectable
   # ヘルプウィンドウの更新
   def update_help
     case index
-    when 0; @help_window.set_text("背景音楽の音量を調整します。\n決定キーか矢印キーで変更できます。")
-    when 1; @help_window.set_text("各種効果音の音量を調整します。\n決定キーか矢印キーで変更できます。")
-    when 2; @help_window.set_text("敗北時のイベントシーンを見るか設定します。\n毎回選択に設定すると、敗北時に選択肢が表示されます。\n決定キーか矢印キーで変更できます。")
-    when 3; @help_window.set_text("会話中にメッセージが表示される速度を変更できます。\n瞬時に設定すると、1文字ずつではなく一度に表示されます。\n決定キーか矢印キーで変更できます。")
-    when 4; @help_window.set_text("会話中にオートモードがONの時、\nメッセージが更新されるまでの待ち時間を変更できます。\n決定キーか矢印キーで変更できます。")
-    when 5; @help_window.set_text("メニュー画面などで矢印キーを長押しした時の\nカーソルの移動速度を変更できます。\n決定キーか矢印キーで変更できます。")
-    when 6; @help_window.set_text("戦闘中やギャラリーでアニメーションを再生するか変更します。\n決定キーか矢印キーで変更できます。")
-    when 7; @help_window.set_text("全画面表示するか変更できます。\nF11キーでいつでも切り替え可能です。\n決定キーか矢印キーで変更できます。")
+    when 0; @help_window.set_text("Adjusts the background music volume.\nPress Confirm or an arrow key to change.")
+    when 1; @help_window.set_text("Adjusts the volume of sound effects.\nPress Confirm or an arrow key to change.")
+    when 2; @help_window.set_text("Sets whether defeat event scenes are shown.\nIf Ask Each Time, a choice appears on defeat.\nPress Confirm or an arrow key to change.")
+    when 3; @help_window.set_text("Adjusts message display speed during dialogue.\nInstant shows all text at once, not by letter.\nPress Confirm or an arrow key to change.")
+    when 4; @help_window.set_text("When Auto is on in dialogue, adjusts the wait\nbefore the next message updates.\nPress Confirm or an arrow key to change.")
+    when 5; @help_window.set_text("Changes cursor speed when an arrow key is held\non menus and similar screens.\nPress Confirm or an arrow key to change.")
+    when 6; @help_window.set_text("Sets if animations play in battle and gallery.\nPress Confirm or an arrow key to change.")
+    when 7; @help_window.set_text("Sets whether to display in fullscreen.\nF11 toggles it at any time.\nPress Confirm or an arrow key to change.")
     end
   end
 end

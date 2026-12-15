@@ -1,59 +1,59 @@
-command,expression2
-message,リオナ,あんたはいまから\nあたしの言うとおりに動いて\nお尻の前で服従を誓うの……♡
-command,expression3
-message,リオナ,逆らったらどうなるかわかってるわよね？\w\nさすがにそこまでバカじゃないって\n信じたいけど……♡
-message,少年,うぅっ……
-command,flash,expression2
-sound,Burdened1
-message,nil,…………
-message,リオナ,くすっ……イイ子♡\w\nあこがれのおまんこ拝めてどんな気分？
-message,リオナ,べつにシコりたかったらシコっていいわよ？\w\n射精した時点で\nあたしの奴隷決定だけど……♡
+command	expression2
+message	Riona	From now on, you'll do exactly\nas I say and swear your submission\nright in front of my ass...♡
+command	expression3
+message	Riona	You know what happens if you disobey,\nright?\w I'd like to believe you're not\nthat stupid, but...♡
+message	Boy	Ugh...
+command	flash	expression2
+sound	Burdened1
+message	nil	...
+message	Riona	Heh... Good boy♡\w How's it feel to\nworship the pussy of your dreams?
+message	Riona	It's not like I mind if you jerk off,\ny'know?\w The moment you cum, though,\nyou're officially my slave...♡
 turn
-command,expression1
-message,リオナ,じゃあまずは\n"ここ"を舐めて奉仕しなさい♡
-command,expression2
-attack,qte,14,0.06,リオナ,あたしのまんこ舐めたいんでしょ？.しっかり舐めて奉仕しなさいよ♡,A_舐めない,R_奉仕する,舐めたい,奉仕したい,A_舐めたくない,R_耐えられない
-command,normal,expression1
-message,リオナ,へぇ……まだ抵抗できるんだ？\w\nでも無意識に舌でてるわよ？\nくすくす……っ♡
+command	expression1
+message	Riona	Then first,\nlick "here" and serve me♡
+command	expression2
+attack	qte	14	0.06	Riona	You wanna lick my pussy, don't you?Lick it properly and serve me♡	A_Don't lick it	R_Serve her	Want to lick it	Want to serve her	A_Don't want to lick it	R_Can't take it anymore
+command	normal	expression1
+message	Riona	Heh...? You can still resist?\w But your\ntongue's sticking out on its own?\nKusukusu...♡
 turn
-command,expression2
-message,リオナ,……ほら、もっとお尻に\n顔近づけてニオイ嗅ぎなさいよ♡
-command,expression1
-attack,qte,15,0.08,リオナ,えっちなニオイ\nたまんないでしょ……♡.ちゃーんと奥まで舐めて\n味わいなさい♡,R_たまんない……,A_さからいたい……,さからえない……,したをだす,R_みをまかす,A_めをそらす
-command,normal,expression4
-message,リオナ,ふーん……\wこれも耐えるんだ？\w\n舐めるだけじゃ満足できなかった？
-command,expression2
-message,リオナ,しょうがないわね……\wじゃあ今日は特別♡
-command,expression2
-message,リオナ,もしここで服従を誓えるのなら、\nあんたのマゾ汁\nあたしのナカに出させてあげる♡
-message,少年,っ……！
-command,expression1
-message,リオナ,その情けないダメちんぽ突っ込んで、\nトロトロのおまんこの中で\nジュポジュポしごいて射精すんの♡
-command,expression2
-message,リオナ,……興味あるでしょ？
-command,expression3
-message,リオナ,わかったら立ち上がって\nちんぽ出しておねだりしなさいよ♡
-command,flash,position2
-sound,Burdened1
-message,少年,ぁぁ……っ
+command	expression2
+message	Riona	...Come on, get your face closer\nto my ass and sniff it♡
+command	expression1
+attack	qte	15	0.08	Riona	That naughty smell\ndrives you crazy, doesn't it...♡Lick it properly, all the way deep,\nand savor it♡	R_Too irresistible...	A_Want to resist...	Can't resist...	Stick out tongue	R_Give in	A_Look away
+command	normal	expression4
+message	Riona	Hmm...\w You can endure this too?\w So\nlicking alone wasn't enough to satisfy\nyou?
+command	expression2
+message	Riona	Oh, fine...\w Today, you get something\nspecial♡
+command	expression2
+message	Riona	If you swear your obedience right\nhere, I'll let you spill your maso juice\ninside me♡
+message	Boy	Ngh...!
+command	expression1
+message	Riona	You'll shove that pathetic, useless\ncock in, pump it with wet slurps in my\nsopping pussy, then cum♡
+command	expression2
+message	Riona	...You're interested, aren't you?
+command	expression3
+message	Riona	If you understand, stand up\nand pull your cock out and beg♡
+command	flash	position2
+sound	Burdened1
+message	Boy	Aah...!
 turn
-command,expression2
-message,リオナ,くすっ……\wもうバッキバキじゃん♡\w\n本番できるって聞いて\n身体が反応しちゃったんだ？
-message,リオナ,情けなーくビクビク震えてんの、\n先っちょ触れてるだけでも\nバレバレなんだけどｗ
-command,expression3
-attack,qte,16,0.09,リオナ,ほら、あたしのまんこで\nちんぽシゴきたいでしょ？♡.ちゃんと奥まで突きなさいよ♡\n届かないかもだけどｗ,シゴきたい……っ,A_抵抗したい……っ,R_射精したい……っ,R_止まらない……っ,気持ちイイ……っ,A_我慢したい……っ
-command,normal,expression4
-message,リオナ,……はぁ、まだ折れないわけ？\w\nむしろここまで強情だと\n逆に感心するんだけど
+command	expression2
+message	Riona	Heh...\w You're already rock hard♡\w\nJust hearing you can go all the way,\ndid your body react?
+message	Riona	Pathetically twitching and trembling―\neven just the tip touching you\nmakes it painfully obvious, lol
+command	expression3
+attack	qte	16	0.09	Riona	Come on, you wanna pump your cock\nwith my pussy, don't you?♡Make sure you push it all the way in♡\nThough it might not reach, lol	I wanna pump it...!	A_I wanna resist...!	R_I wanna cum...!	R_I can't stop...!	Feels good...!	A_I wanna hold back...!
+command	normal	expression4
+message	Riona	...Haa. Still not breaking?\w\nHonestly, I'm impressed\nyou're this stubborn.
 turn
-command,expression1
-message,リオナ,……でもこれが最後のチャンス
-command,expression2
-message,リオナ,あたしとエッチできるなんて\nもう二度とないかもしれないわよ？
-command,expression3
-message,リオナ,あたしでしか勃たなくなったあんたが、\nこの機会を逃しちゃっていいわけ？
-command,expression1
-attack,qte,18,0.1,リオナ,ほら、トロトロまんこで\nちんぽ壊れるくらい気持ちよくなっちゃお？♡.イヤなこともぜーんぶ忘れて\nおかしくなるまで射精しよ？♡,A_離れたい……っ,壊れたい……っ,R_屈したい……っ,R_敗けたい……っ,A_止めたい……っ,出したい……っ
-command,normal,expression4
-message,リオナ,……わかった、もういい
-message,リオナ,あんたがそのつもりなら\nもう助けてやろうなんて言わないから
-message,リオナ,ひとりで勝手に苦しんでなさいよ、\nこの根性なし
+command	expression1
+message	Riona	...But this is your last chance.
+command	expression2
+message	Riona	You might never get to have sex\nwith me again, you know?
+command	expression3
+message	Riona	You can't even get it up for anyone but\nme anymore. You'd really let this\nchance slip away?
+command	expression1
+attack	qte	18	0.1	Riona	Come on, let my sopping wet pussy\nfeel so good your cock breaks♡Forget all the bad stuff\nand cum till you go crazy, okay?♡	A_I wanna leave...!	I wanna break...!	R_I wanna submit...!	R_I wanna lose...!	A_I wanna stop...!	I wanna let it out...!
+command	normal	expression4
+message	Riona	...Fine, I get it. Enough.
+message	Riona	If that's really what you want,\nthen I won't say I'll help you anymore.
+message	Riona	Go suffer all by yourself, then,\nyou spineless coward.

@@ -48,11 +48,11 @@ class Scene_Menu < Scene_Base
   # コマンドウィンドウの作成
   def create_command_window
     @windows[:menucommand] = Window_MenuCommand.new(23*Const::Scale, 77*Const::Scale, 200)
-    @windows[:menucommand].add_command("セーブ", :save, method(:command_save))
-    @windows[:menucommand].add_command("オプション", :option, method(:command_option))
-    @windows[:menucommand].add_command("フェーズ確認", :phase, method(:command_phase))
-    @windows[:menucommand].add_command("システム解説", :tuto, method(:command_tuto))
-    @windows[:menucommand].add_command("終了", :exit, method(:command_exit))
+    @windows[:menucommand].add_command("Save", :save, method(:command_save))
+    @windows[:menucommand].add_command("Options", :option, method(:command_option))
+    @windows[:menucommand].add_command("Phase Check", :phase, method(:command_phase))
+    @windows[:menucommand].add_command("System Guide", :tuto, method(:command_tuto))
+    @windows[:menucommand].add_command("Exit", :exit, method(:command_exit))
     @windows[:menucommand].set_handler(:cancel, method(:return_scene))
     @windows[:menucommand].help_window = @windows[:help]
     @windows[:menucommand].active
@@ -87,10 +87,10 @@ class Scene_Menu < Scene_Base
   # オプションウィンドウの作成
   def create_option_window
     @windows[:option] = Window_Option.new(400,80)
-    @windows[:option].add_command("着衣設定", :graphic, method(:command_graphic))
-    @windows[:option].add_command("システム設定", :setting, method(:command_setting))
-    @windows[:option].add_command("キー設定", :config, method(:command_config))
-    @windows[:option].add_command("難易度設定", :mode, method(:command_mode))
+    @windows[:option].add_command("Clothing", :graphic, method(:command_graphic))
+    @windows[:option].add_command("System", :setting, method(:command_setting))
+    @windows[:option].add_command("Keys", :config, method(:command_config))
+    @windows[:option].add_command("Difficulty", :mode, method(:command_mode))
     @windows[:option].set_handler(:cancel, method(:option_cancel))
     @windows[:option].help_window = @windows[:help]
     @windows[:option].visible = false
@@ -98,10 +98,10 @@ class Scene_Menu < Scene_Base
   # チュートリアルウィンドウの作成
   def create_tutorial_window
     @windows[:tuto] = Window_Tutorial.new(400,91,635)
-    @windows[:tuto].add_command("敗け癖システム - HOD SYSTEM", :habit, method(:tuto_ok))
-    @windows[:tuto].add_command("ボタン連打で耐えろ！ - MASHING BATTLE", :mash, method(:tuto_ok))
-    @windows[:tuto].add_command("正しい選択をして誘惑に耐えろ！ - SELECT BATTLE", :qte, method(:tuto_ok))
-    @windows[:tuto].add_command("タイミングよく止めろ！ - TARGET BATTLE", :qte, method(:tuto_ok))
+    @windows[:tuto].add_command("Losing Habit System - HOD SYSTEM", :habit, method(:tuto_ok))
+    @windows[:tuto].add_command("Mash the buttons and endure! - MASHING BATTLE", :mash, method(:tuto_ok))
+    @windows[:tuto].add_command("Choose right, resist temptation! - SELECT BATTLE", :qte, method(:tuto_ok))
+    @windows[:tuto].add_command("Stop at the right time! - TARGET BATTLE", :qte, method(:tuto_ok))
     @windows[:tuto].set_handler(:cancel, method(:tuto_cancel))
     @windows[:tuto].visible = false
     @display_tuto = false
@@ -143,9 +143,9 @@ class Scene_Menu < Scene_Base
   #エグジット
   def create_exit_window
     @windows[:exit] = Window_Exit.new(400,260,635,300)
-    @windows[:exit].add_command("タイトルへ戻る", :title, method(:command_title))
-    @windows[:exit].add_command("シャットダウン", :shutdown, method(:command_shutdown))
-    @windows[:exit].add_command("メニューへ戻る", :cancel, method(:exit_cancel))
+    @windows[:exit].add_command("Return to Title", :title, method(:command_title))
+    @windows[:exit].add_command("Shutdown", :shutdown, method(:command_shutdown))
+    @windows[:exit].add_command("Return to Menu", :cancel, method(:exit_cancel))
     @windows[:exit].set_handler(:cancel, method(:exit_cancel))
     @windows[:exit].visible = false
   end

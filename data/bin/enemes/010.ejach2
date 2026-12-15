@@ -1,37 +1,37 @@
-command,flash
-message,少年,やめ、てっ……、あぁっ……！
-command,expression2
-message,リオナ,ほらほら、島に帰って\nお姉ちゃんたちに会うんでしょ？\w\nちゃんとガマンして耐えなさいよ♡
-command,expression3
-message,リオナ,こんな極太ちんぽ突っ込まれて\nマゾ穴ヒクつかせてるあんたが\nどのツラ下げて言ってんのか知んないけどｗ
-command,expression2
-message,リオナ,あんたはもうあたしの言いなり……♡\w\nあたしの身体でしか興奮できない\nミジメなマゾ奴隷なんだから……♡
-command,expression3
-message,リオナ,あんな島のことなんかさっさと忘れて、\nその情けないマゾちんぽから\n精液漏らして服従誓いなさいよ♡
-command,expression3
-message,リオナ,ほらイけっ、ほらほらっ♡
-command,flash
-message,少年,やらっ……らめぇぇ……っ♡
-finish,damege
-finish,strike
-message,リオナ,……あはっ、ホントに出した♡\w\nあたしの奴隷になれんの\nそんなにうれしかったんだ？
-command,expression2
-message,リオナ,どこまで堕ちれば気が済むわけ？ｗ\w\nキンタマいっぱいだったからって\nさすがにマゾすぎてウケるんだけど♡
-command,expression1
-message,リオナ,……ほら、これがイイんでしょ？
-message,リオナ,女の子にケツ穴掘られて\n無理やりイかされんのが大好きですって、\nあんたの身体が証明してんのよ♡
-command,expression2
-message,リオナ,……だから命令してあげる♡
-message,リオナ,あんたの精液、あたしがぜーんぶ\n搾り出してムダにしてあげるから……♡
-command,expression3
-message,リオナ,この役立たずのダメちんぽで\n服従の印をあたしの前に捧げなさいよ♡\nあははははっ♡
-message,少年,あっ……あぁっ……♡
-command,normal
-finish,end
-command,expression1,position1
-message,リオナ,……くすっ、こんなに出して♡\w\nあたしの言葉でどんだけ感じてんのよ？ｗ
-command,expression2
-message,リオナ,ま、命令どおりに\n射精できたことだけは褒めてあげる♡
-message,リオナ,これからは奴隷として\nあたしのために\nしっかり働きなさいよね？
-command,expression1
-message,リオナ,ちゃんとできたら\nご褒美くらいはくれてやるわよ？\nくすくす……っ♡
+command	flash
+message	Boy	S-Stop...! Aah...!
+command	expression2
+message	Riona	Come on, come on. You're going back\nto the island to see your big sisters,\nright?\w Hold it in properly and endure it♡
+command	expression3
+message	Riona	With a cock this thick shoved in you,\nyou're twitching that maso hole, and\nyou show your face saying that? Heh.
+command	expression2
+message	Riona	You're already mine to order around...♡\w\nYou can only get turned on by my body,\nyou pathetic maso slave...♡
+command	expression3
+message	Riona	Hurry up and forget that island, and\nmake that pathetic maso cock leak\nsemen and swear your obedience♡
+command	expression3
+message	Riona	Come on, cum! Come on, come on♡
+command	flash
+message	Boy	N-No... I c-can't...♡
+finish	damege
+finish	strike
+message	Riona	...Ahaha, you really shot it♡\w\nYou were that happy\nabout becoming my slave?
+command	expression2
+message	Riona	How far must you fall to be satisfied?\nHeh\w Even if your balls were full, that's\nway too maso―hilarious♡
+command	expression1
+message	Riona	...See? This is what you like, right?
+message	Riona	Your body proves how much you love\ngetting your asshole plowed by a girl\nand being forced to cum♡
+command	expression2
+message	Riona	...So I'll give you an order♡
+message	Riona	Your semen―I'll milk out every last\ndrop and waste it all...♡
+command	expression3
+message	Riona	Offer me proof of your submission with\nthat useless, good-for-nothing cock♡\nAhahahaha♡
+message	Boy	Ah... Aah...♡
+command	normal
+finish	end
+command	expression1	position1
+message	Riona	...Heh, you shot this much♡\w How turned\non did my words get you? Heh
+command	expression2
+message	Riona	Well, I'll at least praise you\nfor cumming just like you were told♡
+message	Riona	From now on, as a slave,\nyou'd better work hard\nfor me, got it?
+command	expression1
+message	Riona	If you do it right,\nI'll at least give you a reward.\nHehehe...♡

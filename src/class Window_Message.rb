@@ -149,7 +149,7 @@ class Window_Message < Window_Origin
       @sprite_name.image.clear
     elsif @name != name
       @sprite_name.image.clear
-      @sprite_name.image.draw_text(alignment_left_x, spacing_y, name + "：")
+      @sprite_name.image.draw_text(alignment_left_x, spacing_y, name + ":")
     end
     @sprite_name.visible = true
     @name = name

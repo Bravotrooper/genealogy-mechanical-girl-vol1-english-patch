@@ -32,12 +32,12 @@ class Scene_Title < Scene_Base
   # コマンドウィンドウを作成
   def create_command_window
     @windows[:command] = Window_Title.new(Const::AppWidth - 282, 305, 400)
-    @windows[:command].add_command("CONTINUE.続きから", :load_game, method(:command_load_game)) if DataManager.save_file_exists?
-    @windows[:command].add_command("START.始めから", :new_game, method(:command_new_game))
-    @windows[:command].add_command("GALLERY.回想", :gallery, method(:command_gallery))
-    @windows[:command].add_command("OPTION.設定", :option, method(:command_option))
-    @windows[:command].add_command("EXIT.終了", :exit, method(:command_return_desktop))
-    @windows[:command].add_command("DEBUG.デバッグ", :exit, method(:command_debug)) if $debug_mode
+    @windows[:command].add_command("CONTINUE. Continue from Save", :load_game, method(:command_load_game)) if DataManager.save_file_exists?
+    @windows[:command].add_command("START. Start from Beginning", :new_game, method(:command_new_game))
+    @windows[:command].add_command("GALLERY. Recollection", :gallery, method(:command_gallery))
+    @windows[:command].add_command("OPTION. Settings", :option, method(:command_option))
+    @windows[:command].add_command("EXIT. Exit", :exit, method(:command_return_desktop))
+    @windows[:command].add_command("DEBUG. Debug", :exit, method(:command_debug)) if $debug_mode
     @windows[:command].deactive
     @windows[:command].refresh
     @windows[:command].setup_start

@@ -1,35 +1,35 @@
-command,flash,attack
-message,少年,ダメ……もう……っ！
-command,expression1
-message,リオナ,くすっ……もうダメなんだ？\w\nホントどーしよーもないくらい\nマゾ堕ちしてんじゃん♡
-command,expression3
-message,リオナ,ほーら、ちんぽ握ってしーこしーこ♡
-command,expression1
-message,リオナ,あんたなんかこんなんで十分でしょ？\w\n悔しくてたまんないはずなのに\n逆らえずにビクビクしてんだもんね♡
-command,expression3
-message,リオナ,……あたしに恥ずかしいとこ見られて\n出したいんでしょ？
-command,expression1
-message,リオナ,だったら必死に腰突き出して\nマゾ汁ぶちまけなさいよ、ざーこ♡
-command,flash
-message,少年,やめっ……出ちゃうぅ……っ！
-command,expression2
-finish,damege
-finish,strike
-command,flash
-message,リオナ,……あはっ、ホントに出した♡\w\nもう完全に言いなりじゃんｗ
-command,expression3
-message,リオナ,……ほら、もっと出せ♡\w\nキンタマ空っぽになるまで\nぜーんぶ射精してあたしの前に捧げんの♡
-command,expression1
-message,リオナ,どーせあんたの精子に\n価値なんかないんだから、\nゴミみたいにコキ捨てても問題ないでしょ？
-command,expression2
-message,リオナ,わかったら必死にシゴいて\n最後までゴミ汁搾り出しなさいよ♡\w\nこの使えない精液タンク♡
-command,normal
-finish,end
-command,expression3
-message,リオナ,……ぜんぶ出た？\w\nこんなに出して……ホント早いクセに\n量だけはいっちょ前なんだから♡
-command,expression1
-message,リオナ,……まぁでも、あたしの言いつけどおりに\n出せたことだけは褒めてあげる♡
-command,expression2
-message,リオナ,あんたが汚したんだから\n床の掃除はしときなさいよね？
-command,expression1
-message,リオナ,……もちろん、這いつくばって\n舐めとりながらね？♡
+command	flash	attack
+message	Boy	No... I can't...!
+command	expression1
+message	Riona	Heh... Already at your limit?\w\nYou really have fallen so hopelessly\ninto masochism, huh♡
+command	expression3
+message	Riona	There you go, grab that cock and\nstroke-stroke♡
+command	expression1
+message	Riona	This is plenty for a guy like you,\nright?\w So frustrated, yet you can't\nresist, just twitch♡
+command	expression3
+message	Riona	...You wanna cum while I'm watching\nall your embarrassing bits, don't you?
+command	expression1
+message	Riona	Then stick your hips out for all you're\nworth and splatter your maso juice\neverywhere, you pathetic little loser♡
+command	flash
+message	Boy	Stop... it's coming out...!
+command	expression2
+finish	damege
+finish	strike
+command	flash
+message	Riona	...Ahaha, you really came♡\w\nYou're totally doing as you're told, heh
+command	expression3
+message	Riona	...There, give me more♡\w\nShoot it all until your balls are empty\nand offer every drop to me♡
+command	expression1
+message	Riona	Your sperm's worthless anyway,\nso it's no problem to jerk it out\nand toss it away like trash, right?
+command	expression2
+message	Riona	If you get it, jerk it for all you're\nworth and squeeze out your trash\njuice♡\w You useless semen tank♡
+command	normal
+finish	end
+command	expression3
+message	Riona	...Is that all of it?\w You came this\nmuch... Quick as ever, but your\nvolume's all grown-up♡
+command	expression1
+message	Riona	...Well, anyway, I'll praise you for one\nthing: you managed to cum just like I\ntold you to♡
+command	expression2
+message	Riona	You're the one who made the mess,\nso you'd better clean the floor, got it?
+command	expression1
+message	Riona	...Of course, that means crawling on\nthe floor and licking it up, right?♡

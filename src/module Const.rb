@@ -10,7 +10,7 @@ module Const
   AppWidth = 1280
   AppHeight = 720
   Scale = AppWidth / 960.0
-  AppCaption = "リオナの搾精実験室 製品版"
+  AppCaption = "Riona's Sperm Extraction Laboratory Product Version"
   AppFps = 60 # アプリケーションの動作クロック
   AppFrameSkip = true
   AppBgcolor = C_BLACK

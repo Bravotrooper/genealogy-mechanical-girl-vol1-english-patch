@@ -1,15 +1,15 @@
-command,expression3
-command,flash
-message,少年,あっ、ダメっ、出ちゃうっ……！
-message,リオナ,えっ……？
-finish,strike
-message,リオナ,うーわ、マジ？\nこいつもう射精したんだけど
-message,リオナ,たしかにさっさと出せとは言ったけど\nさすがにコレは引くっていうか……
-message,リオナ,こんなのが研究材料で大丈夫なわけ？\n貧弱すぎて心配なんだけど
-message,リオナ,はぁ……こんなんでいいなら\n調査班の根暗で十分じゃない、\nまったく……
-command,expression2,normal
-finish,end
-message,リオナ,……はい、くそザコ射精お疲れさまー
-message,リオナ,まぁ楽なのは助かるから\n次もこんくらいさっさと射精してよね
-command,expression1
-message,リオナ,あたしにブチのめされたいなら\nべつだけど
+command	expression3
+command	flash
+message	Boy	Ah― no, I'm gonna cum...!
+message	Riona	Huh...?
+finish	strike
+message	Riona	Whoa, seriously?\nThis guy's already shot his load.
+message	Riona	Sure, I did tell you to hurry up and\ncome, but this is honestly kind of a\nturn-off...
+message	Riona	Is this really okay as research\nmaterial? He's so pathetic I'm actually\nworried.
+message	Riona	Haa... If this is good enough,\nthe gloomy guy from the survey team\nwould've been plenty, honestly...
+command	expression2	normal
+finish	end
+message	Riona	...Yes, good work on that shitty\nweakling climax～
+message	Riona	Well, I do appreciate how easy this\nwas, so next time just cum quick like\nthis too, got it?
+command	expression1
+message	Riona	If you want me to beat you to a pulp,\nthat's another story.

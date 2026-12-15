@@ -36,7 +36,7 @@ class Spriteset_mash < Spriteset_BattleSystem
   end
   # 戦闘システムのキャプション
   def system_cap
-    return "矢印キー連打！"
+    return "Mash Arrows!"
   end
   # 連打ゲージの幅を取得
   def mash_gauge_width

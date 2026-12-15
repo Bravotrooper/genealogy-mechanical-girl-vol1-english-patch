@@ -107,11 +107,11 @@ class Window_MenuCommand < Window_Command
   # ヘルプテキスト更新
   def update_help
     case index
-    when 0; @help_window.set_item("現在の進行状況を保存します。")
-    when 1; @help_window.set_item("着衣状態の設定や難易度調整など、各種設定を行います。")
-    when 2; @help_window.set_item("現在のシナリオ進行状況を確認できます。")
-    when 3; @help_window.set_item("各戦闘システムの説明画像を表示します。")
-    when 4; @help_window.set_item("ゲームを終了します。")
+    when 0; @help_window.set_item("Saves your current progress.")
+    when 1; @help_window.set_item("Adjust clothing status, difficulty, and other settings.")
+    when 2; @help_window.set_item("Check your current scenario progress.")
+    when 3; @help_window.set_item("View explanatory images for each battle system.")
+    when 4; @help_window.set_item("Quit the game.")
     end
   end
   # 可視状態の変更

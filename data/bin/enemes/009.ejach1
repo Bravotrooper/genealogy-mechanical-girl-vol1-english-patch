@@ -1,32 +1,32 @@
-command,flash,attack
-sound,l_fap2
-message,少年,んっ……ふぅぅっ……っ！
-command,expression1
-message,リオナ,あはっ……♡\nちょっとは抗えてると思ったのに\nやっぱおちんぽシゴいちゃうんだ？ｗ
-command,expression2
-message,リオナ,おまんこ美味しすぎて耐えられなかった？\w\nそれともえっちなニオイで\nメロメロにされちゃったとか……ｗ
-command,expression3
-message,リオナ,……ま、どっちにしたって\nあんたが夢中なのは\n最初からわかりきってたことだけどｗ
-command,expression1
-message,リオナ,目の前におまんこ差し出されたって、\nあんたはミジメにそれを舐めながら\nひとりでシコって射精しちゃうの♡
-command,expression3
-message,リオナ,それがあたしへの服従の印だって\n頭でわかってても\nなーんにも逆らえないままね……♡
-command,flash
-message,少年,んんっ……んぅぅぅ……っ！
-finish,damege
-finish,strike
-command,expression1
-message,リオナ,……あはっ、出しちゃった♡\w\nもう完全にメロメロじゃん、\nこのダメちんぽｗ
-command,expression3
-message,リオナ,ひざまずいてクンニさせられながらの\n精液お漏らしは気持ちイイ？\w\nホント……変態マゾすぎて笑えるんだけどｗ
-command,expression2
-message,リオナ,……ほら、そんなに好きなら\n奥まで舌突っ込んで感じなさいよ♡\w\nそのほうがもっと濃いのが出るんでしょ？
-message,リオナ,これはご主人様への服従の証なんだから、\nちゃんと一滴残らず搾り出して\n身も心も捧げなさいよね♡
-message,少年,っ……、っ……！
-command,normal,expression3
-finish,end
-message,リオナ,……くすっ、ぜんぶ出た？\w\nミジメな奴隷宣言お疲れさま♡
-command,expression1
-message,リオナ,まぁ約束は約束だから、\n今後あたしのために働けば\n悪いようにはしないわよ？
-command,expression2
-message,リオナ,……ま、わざわざ言葉にしなくても\nあんたはもう\nあたしの命令には逆らえないんだろうけど♡
+command	flash	attack
+sound	l_fap2
+message	Boy	Nngh... haaah... ngh!
+command	expression1
+message	Riona	Ahaha...♡ I thought you were holding\nout a bit, so you're jerking your cock\nafter all? lol
+command	expression2
+message	Riona	Was my pussy so good you couldn't hold\nback?\w Or did the naughty smell melt\nyour brain completely...? lol
+command	expression3
+message	Riona	...Well, either way,\nit was obvious from the very start\nthat you were totally hooked, lol
+command	expression1
+message	Riona	Even with my pussy right in your face,\nyou'd lick it pathetically while jerking\noff and cumming all by yourself♡
+command	expression3
+message	Riona	Your head knows it's the mark of your\nobedience to me, yet you still can't\nresist in the slightest...♡
+command	flash
+message	Boy	Nnngh... ngguuuh...!
+finish	damege
+finish	strike
+command	expression1
+message	Riona	...Ahaha, you shot it♡\w You're\ncompletely head over heels already,\nyou useless cock lol
+command	expression3
+message	Riona	Feel good, making a mess of semen\nwhile kneeling and eating my pussy?\w\nWhat a hilarious maso pervert lol
+command	expression2
+message	Riona	...If you like it that much, stick your\ntongue in deep and feel it♡\w That way\nyou'll shoot something thicker, right?
+message	Riona	This is proof of your submission to your\nMaster, so milk out every last drop and\noffer up your body and soul, got it♡
+message	Boy	Hn... hn...!
+command	normal	expression3
+finish	end
+message	Riona	...Heh, did it all come out?\w Nice work\non that pathetic slave declaration♡
+command	expression1
+message	Riona	Well, a promise is a promise, so\nif you work for me from now on,\nI won't treat you badly, okay?
+command	expression2
+message	Riona	...Well, even without saying it out\nloud, you already can't disobey my\norders anymore, I guess♡

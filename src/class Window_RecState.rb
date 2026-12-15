@@ -23,7 +23,7 @@ class Window_RecState < Window_Command
   end
   # オプション設定を参照して状態の初期設定
   def init_state
-    @mode = "CG閲覧モード"
+    @mode = "CG Viewing Mode"
     @state = {
       glasses: $system.enemy_glasses,
       socks: $system.enemy_socks,
@@ -50,15 +50,15 @@ class Window_RecState < Window_Command
     when 1, 2
       rect_y += line_height
       text = case @state[@list[index][:key]]
-      when 0 ; text + command_name(index) + "　\\C[0]アリ" + "　\\C[1]ナシ"
-      when 1 ; text + command_name(index) + "　\\C[1]アリ" + "　\\C[0]ナシ"
+      when 0 ; text + command_name(index) + " \\C[0]On" + " \\C[1]Off"
+      when 1 ; text + command_name(index) + " \\C[1]On" + " \\C[0]Off"
       end
     when 3, 4
       rect_y += line_height
       text = case @state[@list[index][:key]]
-      when 0 ; text + command_name(index) + "　\\C[0]着衣" + "　\\C[1]脱衣" + "　\\C[1]自動"
-      when 1 ; text + command_name(index) + "　\\C[1]着衣" + "　\\C[0]脱衣" + "　\\C[1]自動"
-      when 2 ; text + command_name(index) + "　\\C[1]着衣" + "　脱衣" + "　\\C[0]自動"
+      when 0 ; text + command_name(index) + " \\C[0]On" + " \\C[1]Off" + " \\C[1]Auto"
+      when 1 ; text + command_name(index) + " \\C[1]On" + " \\C[0]Off" + " \\C[1]Auto"
+      when 2 ; text + command_name(index) + " \\C[1]On" + " Off" + " \\C[0]Auto"
       end
     end
     draw_text(rect_x, rect_y, text, nil, :mplus)

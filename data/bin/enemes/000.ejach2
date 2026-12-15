@@ -1,23 +1,23 @@
-command,expression2,flash
-message,少年,あぁっ、ダメっ……出ちゃうっ
-message,リオナ,はいはい、遠慮しないで\n出しちゃいなさい？
-message,リオナ,あんたはお尻犯されて敗けちゃうような\n変態なんだから、\nそもそも逆らおうってのが間違ってんのよ
-message,リオナ,ちゃんと身の丈にあった言動を\n心がけなさい？
-command,expression1
-message,リオナ,……ザコはザコらしくね？
-message,少年,あぁっ、ダメぇぇぇ……っ！
-command,expression2
-finish,damege
-finish,strike
-message,リオナ,はーい、くそザコせーしびゅるるるるーっ
-message,リオナ,ナマイキなクチきいたところで\nあんたがクソザコなのは\n変わんないから
-message,リオナ,敗け犬ミルク無理やり搾り取られるのは\n気持ちよかった？
-message,リオナ,ちゃんと自分が変態なの自覚なさいよ、\nバーカ
-message,少年,……っ、……っ！
-command,normal
-finish,end
-message,リオナ,……はい、おしまい
-command,expression1
-message,リオナ,これに懲りたら\n次からは従順なマゾ奴隷でも目指すことね
-command,expression2
-message,リオナ,あんたがその気なら\n飼い犬くらいにはしてあげてもいいわよ？\w\n……べつにいらないけど
+command	expression2	flash
+message	Boy	Aah... no... I'm gonna cum...
+message	Riona	Yeah, yeah. Don't be shy,\njust let it out, okay?
+message	Riona	You're a pervert who loses just from\ngetting his ass fucked, so honestly,\nresisting was wrong from the start.
+message	Riona	Keep your words and actions\nin line with your place, okay?
+command	expression1
+message	Riona	......A weakling should act like a\nweakling, right?
+message	Boy	Aah... nooo...!
+command	expression2
+finish	damege
+finish	strike
+message	Riona	Okaaay, shitty weakling seeeemen,\nspuuurrrrrrt～
+message	Riona	No matter how big you talk,\nyou're still a shitty weakling―\nnothing changes that.
+message	Riona	Did it feel good having your loser-dog\nmilk forced out of you?
+message	Riona	Make sure you realize what a pervert\nyou are, dumbass.
+message	Boy	...Hah... ...Hah!
+command	normal
+finish	end
+message	Riona	There, all done♡
+command	expression1
+message	Riona	Once you've learned your lesson, aim\nto be an obedient maso slave next\ntime.
+command	expression2
+message	Riona	If you're actually up for it, I suppose\nI could at least keep you as a pet dog?\w\n...Not that I want one, though.

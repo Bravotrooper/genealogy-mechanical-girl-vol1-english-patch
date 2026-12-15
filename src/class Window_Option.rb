@@ -77,10 +77,10 @@ class Window_Option < Window_HorzCommand
   # ヘルプテキスト更新
   def update_help
     case index
-    when 0; @help_window.set_item("キャラクターのメガネやニーソなど\n着衣状態を指定して変更します。")
-    when 1; @help_window.set_item("音量やアニメーションなど\nゲームの動作設定を変更します。")
-    when 2; @help_window.set_item("操作キーの割り当てを変更します。")
-    when 3; @help_window.set_item("戦闘の難易度を変更します。")
+    when 0; @help_window.set_item("Specify and change a character's clothing,\nsuch as glasses and thigh-highs.")
+    when 1; @help_window.set_item("Change game settings,\nsuch as volume and animations.")
+    when 2; @help_window.set_item("Change the control key assignments.")
+    when 3; @help_window.set_item("Change the battle difficulty.")
     end
   end
 end

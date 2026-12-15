@@ -1,31 +1,31 @@
-command,flash
-message,少年,やめっ……あぁっ……！
-command,expression2
-message,リオナ,ほらほら、島に帰って\nお姉さんたちに\n会うんじゃなかったっけ？
-command,expression3
-message,リオナ,こんな凶悪なもん突っ込まれて\nよだれ垂らして喘ぐあんたが、\nいまさらどのツラ下げて会おうってんのよｗ
-command,expression2
-message,リオナ,あんたはもうあたしの言いなり……♡\w\nあたしでしか射精できない、\nあたし専用の奴隷なんだから……♡
-command,expression3
-message,リオナ,その情っさけない勃起ちんぽから\nマゾ汁漏らしてあたしに服従誓いなさいよ♡\w\nほらっ、ほらっ♡
-command,flash
-message,少年,やだっ、らめぇぇ……っ♡
-finish,damege
-finish,strike
-message,リオナ,……あはっ♡
-command,expression2
-message,リオナ,なに、ホントに出してんじゃん♡\w\nあたしの奴隷になれんの\nうれしすぎてお漏らししちゃったんだ♡
-command,expression3
-message,リオナ,どこまでミジメになれば気が済むのよｗ\w\n限界だったからって\nさすがにマゾすぎてウケるんだけど♡
-command,expression2
-message,リオナ,……ほら、命令よ？\w\nあんたのその服従の証、あたしが\n残さずもらってあげるから……♡
-command,expression3
-message,リオナ,この使えないダメちんぽから\nぜーんぶ搾り出してあたしに捧げなさいよ♡\nあははははっ♡
-message,少年,あっ……あぁっ……♡
-command,normal
-finish,end
-command,expression1,position1
-message,リオナ,……あーあ、\wこんなに汚して♡\w\nあたしの罵倒で感じすぎなのよ♡
-command,expression2
-message,リオナ,ま、命令どおりに\n服従できたことだけは褒めてあげる♡
-message,リオナ,これからもあたしのもとで\n言いなり奴隷としてガンバんなさいよね？\nくすくす……っ♡
+command	flash
+message	Boy	Stop... Aah...!
+command	expression2
+message	Riona	Come on, come on. Weren't you\ngoing back to the island to see\nyour big sisters?
+command	expression3
+message	Riona	With this vicious thing shoved in you,\ndrooling and moaning, how can you\nshow your face to them now? Heh.
+command	expression2
+message	Riona	You already do whatever I say...♡\w\nYou can't cum except with me.\nYou're my very own slave...♡
+command	expression3
+message	Riona	Leak maso juice from that spineless\nhard cock and swear obedience to me♡\w\nCome on, come on♡
+command	flash
+message	Boy	N-No... I can't...♡
+finish	damege
+finish	strike
+message	Riona	...Ahaha♡
+command	expression2
+message	Riona	What, you really came just now♡\w\nYou were so happy to be my slave,\nyou made a mess♡
+command	expression3
+message	Riona	How pathetic can you get? Heh.\w\nEven at your limit, you're so\nmaso it's hilarious♡
+command	expression2
+message	Riona	...Now, it's an order, okay?\w\nI'll take every last drop of that\nproof of submission of yours...♡
+command	expression3
+message	Riona	Now squeeze every last drop out of\nthat useless, no-good cock and offer it\nto me♡ Ahahahaha♡
+message	Boy	Ah... aah...♡
+command	normal
+finish	end
+command	expression1	position1
+message	Riona	...Ahh, \w you really made such a mess♡\w\nYou get way too turned on by my\ninsults♡
+command	expression2
+message	Riona	Well, I'll give you credit for at least\nobeying me exactly as ordered♡
+message	Riona	From now on, keep doing your best\nas my obedient slave under me, okay?\nHehe...♡

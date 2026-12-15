@@ -12,37 +12,37 @@ module Data_EnemyMessage
     f.close
     message = {}
     # 戦闘開始時
-    message[:start] = message_edit(data[0].split(","))
+    message[:start] = message_edit(data[0].split("\t"))
     # ORGが50%を切る
-    message[:half] = message_edit(data[1].split(","))
+    message[:half] = message_edit(data[1].split("\t"))
     # ORGが20%を切る
-    message[:twenty] = message_edit(data[2].split(","))
+    message[:twenty] = message_edit(data[2].split("\t"))
     # あきらめる
-    message[:giveup] = message_edit(data[3].split(","))
+    message[:giveup] = message_edit(data[3].split("\t"))
     # ターン１-攻撃時
-    message[:attack1] = message_edit(data[4].split(","))
+    message[:attack1] = message_edit(data[4].split("\t"))
     # ターン１-コマンド失敗
-    message[:miss1] = message_edit(data[5].split(","))
+    message[:miss1] = message_edit(data[5].split("\t"))
     # ターン２-攻撃時
-    message[:attack2] = message_edit(data[6].split(","))
+    message[:attack2] = message_edit(data[6].split("\t"))
     # ターン２-コマンド失敗
-    message[:miss2] = message_edit(data[7].split(","))
+    message[:miss2] = message_edit(data[7].split("\t"))
     # ターン３-攻撃時
-    message[:attack3] = message_edit(data[8].split(","))
+    message[:attack3] = message_edit(data[8].split("\t"))
     # ターン３-コマンド失敗
-    message[:miss3] = message_edit(data[9].split(","))
+    message[:miss3] = message_edit(data[9].split("\t"))
     # ターン４-攻撃時
-    message[:attack4] = message_edit(data[10].split(","))
+    message[:attack4] = message_edit(data[10].split("\t"))
     # ターン４-コマンド失敗
-    message[:miss4] = message_edit(data[11].split(","))
+    message[:miss4] = message_edit(data[11].split("\t"))
     # ターン５-攻撃時
-    message[:attack5] = message_edit(data[12].split(",")) unless data[12].nil?
+    message[:attack5] = message_edit(data[12].split("\t")) unless data[12].nil?
     # ターン５-コマンド失敗
-    message[:miss5] = message_edit(data[13].split(",")) unless data[12].nil?
+    message[:miss5] = message_edit(data[13].split("\t")) unless data[12].nil?
     # ターン６-攻撃時
-    message[:attack6] = message_edit(data[14].split(",")) unless data[12].nil?
+    message[:attack6] = message_edit(data[14].split("\t")) unless data[12].nil?
     # ターン６-コマンド失敗
-    message[:miss6] = message_edit(data[15].split(",")) unless data[12].nil?
+    message[:miss6] = message_edit(data[15].split("\t")) unless data[12].nil?
     return message
   end
   def self.message_edit(messagies)

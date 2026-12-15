@@ -37,11 +37,11 @@ class Scene_ExtraRoom < Scene_Base
   # 状態選択ウィンドウを作成
   def create_state_window
     @windows[:state] = Window_RecState.new(20,355*Const::Scale,237, 150)
-    @windows[:state].add_command("開始", :start, method(:state_ok))
-    @windows[:state].add_command("メガネ", :glasses, method(:state_select))
-    @windows[:state].add_command("ニーソ", :socks, method(:state_select))
-    @windows[:state].add_command("服着脱", :wear, method(:state_select))
-    @windows[:state].add_command("パンツ", :pants, method(:state_select))
+    @windows[:state].add_command(" Start", :start, method(:state_ok))
+    @windows[:state].add_command("Glasses", :glasses, method(:state_select))
+    @windows[:state].add_command("Thigh-Highs", :socks, method(:state_select))
+    @windows[:state].add_command("Clothing", :wear, method(:state_select))
+    @windows[:state].add_command("Panties", :pants, method(:state_select))
     @windows[:state].set_handler(:cancel, method(:state_cancel))
     @windows[:state].visible = false
     @windows[:state].deactive
@@ -49,7 +49,7 @@ class Scene_ExtraRoom < Scene_Base
   # 敗けグセウィンドウを作成
   def create_habit_window
     @windows[:habit] = Window_RecHabit.new(390*Const::Scale,200*Const::Scale,180)
-    @windows[:habit].add_command("戦闘開始", :battle, method(:goto_battle))
+    @windows[:habit].add_command("Start Battle", :battle, method(:goto_battle))
     @windows[:habit].set_handler(:cancel, method(:habit_cancel))
     @windows[:habit].z = 200
     @windows[:habit].visible = false
@@ -62,7 +62,7 @@ class Scene_ExtraRoom < Scene_Base
       Audio.play_ok
       case @windows[:chapter].data[:system]
       when :illust
-        @windows[:mode].add_command("CG閲覧モード", :cg, method(:mode_ok))
+        @windows[:mode].add_command("CG Viewing Mode", :cg, method(:mode_ok))
         @windows[:mode].select(0)
         @windows[:mode].refresh
         @windows[:chapter].deactive
@@ -70,7 +70,7 @@ class Scene_ExtraRoom < Scene_Base
         @windows[:mode].visible = true
         @windows[:mode].active
       when :cg
-        @windows[:mode].add_command("CG閲覧モード", :cg, method(:mode_ok))
+        @windows[:mode].add_command("CG Viewing Mode", :cg, method(:mode_ok))
         @windows[:mode].select(0)
         @windows[:mode].refresh
         @windows[:chapter].deactive
@@ -78,8 +78,8 @@ class Scene_ExtraRoom < Scene_Base
         @windows[:mode].visible = true
         @windows[:mode].active
       when :rec
-        @windows[:mode].add_command("CG閲覧モード", :cg, method(:mode_ok))
-        @windows[:mode].add_command("敗北回想モード", :recollect, method(:mode_ok))
+        @windows[:mode].add_command("CG Viewing Mode", :cg, method(:mode_ok))
+        @windows[:mode].add_command("Defeat Replay", :recollect, method(:mode_ok))
         @windows[:mode].select(0)
         @windows[:mode].refresh
         @windows[:chapter].deactive
@@ -87,9 +87,9 @@ class Scene_ExtraRoom < Scene_Base
         @windows[:mode].visible = true
         @windows[:mode].active
       when :battle
-        @windows[:mode].add_command("CG閲覧モード", :cg, method(:mode_ok))
-        @windows[:mode].add_command("敗北回想モード", :recollect, method(:mode_ok))
-        @windows[:mode].add_command("戦闘モード", :battle, method(:mode_ok))
+        @windows[:mode].add_command("CG Viewing Mode", :cg, method(:mode_ok))
+        @windows[:mode].add_command("Defeat Replay", :recollect, method(:mode_ok))
+        @windows[:mode].add_command("Battle Mode", :battle, method(:mode_ok))
         @windows[:mode].select(0)
         @windows[:mode].refresh
         @windows[:chapter].deactive

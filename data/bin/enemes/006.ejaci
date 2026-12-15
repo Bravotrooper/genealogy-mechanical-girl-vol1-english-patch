@@ -1,27 +1,27 @@
-command,flash
-message,少年,……っぁ、そんなぁぁ……っ
-message,リオナ,ぷっ……やっぱ相当溜まってんじゃん♡\w\nどんだけ期待してたわけ？\nこの変態っ♡
-command,expression3
-message,リオナ,どーせガマンしたってムダなんだから\nこのまま搾ってイかせてあげるね♡
-command,expression1
-message,リオナ,大好きなおっぱいに捕まって\nミジメに敗けちゃえ♡\nざぁーこ♡
-command,flash
-message,少年,あぁっ、ダメぇぇ……っ
-finish,damege
-finish,strike
-command,expression3
-message,リオナ,……あーあ、出しちゃった♡\w\nびゅるびゅるーって……\nどんだけ溜め込んでんのよあんた♡
-command,expression1
-message,リオナ,あたしにかまってもらえんの\nそんなにうれしかったんだ？\w\n……にしても早すぎでしょ、くすくすっ♡
-command,expression3
-message,リオナ,ほら、もっと出して？\w\nいま出し切っとかないと次いつ\n搾ってもらえるかわかんないんだから♡
-command,expression1
-message,リオナ,あんたが必死に溜めたせーえき、\nあたしの谷間で\nぜーんぶムダ撃ちしちゃお♡
-command,normal,expression3
-finish,end
-message,リオナ,……くすっ、おしまい♡\w\n気持ちよかった？\n早漏くん♡
-message,リオナ,次も素直に敗けてくれたら\nまたこーやって\n思う存分かわいがってあげる♡
-command,expression1
-message,リオナ,だからいっぱい溜めて、いっぱい敗けて、\nちゃーんとあたしの言うことしか聞けない\nおっぱい奴隷に堕ちちゃおーね？♡
-command,expression3
-message,リオナ,……それがあんたにとって\nいちばん幸せな選択なんだから♡
+command	flash
+message	Boy	...Aah, no waaay...
+message	Riona	Pfft... See? You were holding in a ton♡\w\nHow much were you looking forward to\nit? You pervert♡
+command	expression3
+message	Riona	Holding back's pointless anyway, so\nI'll milk you and make you cum like\nthis♡
+command	expression1
+message	Riona	Get caught by the boobs you love,\nand lose pathetically♡\nLoooser♡
+command	flash
+message	Boy	Aah, nooo...
+finish	damege
+finish	strike
+command	expression3
+message	Riona	...Ahh, man, you let it out♡\w\nSplurt, splurt...\nHow much were you holding in, huh?♡
+command	expression1
+message	Riona	Were you that happy\nto get my attention?\w\n...Still, way too fast, heh heh♡
+command	expression3
+message	Riona	Come on, let out more, okay?\w\nIf you don't drain it all now,\nwho knows when you'll be milked next♡
+command	expression1
+message	Riona	All that seed you desperately saved,\nyou'll waste every last drop\nright in my cleavage♡
+command	normal	expression3
+finish	end
+message	Riona	...Heh, all done♡\w\nDid it feel good?\nQuick-shot-kun♡
+message	Riona	If you lose nice and obedient next time\ntoo, I'll spoil you rotten just like this♡
+command	expression1
+message	Riona	So save up lots, lose lots,\nand fall into being a boob slave\nwho only ever obeys me, okay?♡
+command	expression3
+message	Riona	...After all, that's\nthe happiest choice for you♡

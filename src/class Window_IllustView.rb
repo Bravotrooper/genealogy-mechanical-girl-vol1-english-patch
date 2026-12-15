@@ -53,14 +53,14 @@ class Window_IllustView < Window_Command
   # ヘルプウィンドウの更新
   def update_help
     case index
-    when 0; @help_window.set_text("　待機\n表情1")
-    when 1; @help_window.set_text("　待機\n表情2")
-    when 2; @help_window.set_text("　待機\n表情3")
-    when 3; @help_window.set_text("　待機\n表情4")
-    when 4; @help_window.set_text("　攻撃\n表情1")
-    when 5; @help_window.set_text("　攻撃\n表情2")
-    when 6; @help_window.set_text("　攻撃\n表情3")
-    when 7; @help_window.set_text("　攻撃\n表情4")
+    when 0; @help_window.set_text("　Standby\nExpr. 1")
+    when 1; @help_window.set_text("　Standby\nExpr. 2")
+    when 2; @help_window.set_text("　Standby\nExpr. 3")
+    when 3; @help_window.set_text("　Standby\nExpr. 4")
+    when 4; @help_window.set_text("　Attack\nExpr. 1")
+    when 5; @help_window.set_text("　Attack\nExpr. 2")
+    when 6; @help_window.set_text("　Attack\nExpr. 3")
+    when 7; @help_window.set_text("　Attack\nExpr. 4")
     end
   end
   # スプライトの取得
