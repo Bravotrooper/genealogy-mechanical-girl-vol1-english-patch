@@ -9,7 +9,7 @@ message	Riona	Let's make you shoot so much white\nstuff you can't think, and cle
 command	flash
 message	Boy	Aah, no...!
 command	flash	expression2
-message	Riona	――Lick♡
+message	Riona	――Slluurp♡
 finish	damege
 finish	strike
 message	Riona	...Ahaha, it's coming out, it's coming\nout♡\w Congrats, you're officially a loser\ndog♡

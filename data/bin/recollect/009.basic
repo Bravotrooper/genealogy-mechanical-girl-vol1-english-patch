@@ -40,23 +40,23 @@ message	Boy	Ah... ngh, aah...!
 command	white	expression1	attack	fade_in
 sound	l_faprush2
 message	nil	Unable to withstand Riona's seduction,\nas though pulled in by it, he stuck out\nhis tongue and did as she said...
-message	nil	Sweet love juices spill with each lick,\w\nand as he traces the vertical seam, a\nlewd tingling runs down his tongue...
+message	nil	Sweet love juices spill with each lick,\w\nand as he traces the vertical seam,\na lewd tingling runs down his tongue...
 message	nil	Though he knows he must run,\w\nhis body craves her, and he keeps\nservicing her, giving in to desire...
 command	expression1
 message	Riona	Fufu, good boy...♡\w Make sure you stick\nyour tongue deep in my slit and lick it\nnice and proper, okay?
 command	expression3
-message	Riona	Slowly, thoroughly, every nook and\ncranny― lick it all nice and clean, not\na spot missed. Got it?
+message	Riona	Slowly, thoroughly, every nook and\ncranny― lick it all clean, not a spot\nmissed, okay?
 command	expression2
 message	Riona	If you can keep going like that,\nI'll let you jerk yourself off,\nokay?♡
 command	white	fade_in
 message	Boy	Nn... ngh, nnh...
 sound	l_fap2
-message	nil	Doing just as Riona told him, his own\nleft hand pulled down his pants and\nstroked the thing about to burst.
+message	nil	Doing just as Riona told him,\nhis own left hand pulled down his pants\nand stroked the thing about to burst.
 message	nil	Still sucking her secret place, he\nscooped up her love juices with his\ntongue and began pleasuring himself...
-message	nil	Though his pathetic state couldn't hide\nhis self-disgust, he couldn't hold back\nthe rising urge to cum...
+message	nil	He couldn't hide his disappointment\nin himself at his pathetic state, yet\nthe urge to cum couldn't be stopped...
 message	Riona	Heh... you're licking away so\ndesperately♡\w You're that happy to be\nmade to lick pussy? lol
 command	expression3
-message	Riona	Even though you know you're gonna be\nmade a slave, my pussy is too lewd, so\nyou can't disobey...♡
+message	Riona	Even though you know you'll become a\nslave, my pussy is too lewd, so you\ncan't disobey...♡
 message	Riona	Even though you know you're being\nused, jerking off feels way too good,\nand you can't stop♡
 command	expression2
 message	Riona	...Really, you pathetic maso dog♡\w\nNo matter how much you dress it up,\nyou're just a maso who wants to cum♡
@@ -79,13 +79,13 @@ message	Riona	...That's all for today's training♡
 message	Riona	What a shame～,\nyou couldn't cum...♡
 message	Boy	N-no...! That's...!
 message	nil	...His true feelings slipped out at\nRiona's words before he could stop\nthem.
-message	nil	Even if he clamped his mouth shut and\nswallowed his breath, it was already\nfar too late...
+message	nil	Even if he shut his mouth and held his\nbreath, it was already far too late...
 command	expression2
-message	Riona	Hmm...?\w\nWhat?\w What's this 'that'? Heh.
+message	Riona	Hmm...?\w\nWhat?\w You mean 'That's...'? Heh.
 message	Riona	That's practically\nthe same as saying\n'I want to submit to you'♡
 message	Boy	Th-that's not it...!
-message	nil	He could see Riona's eyes looking down\nat him, glinting meanly over his\nshoulder.
-message	nil	Just meeting those eyes made his body\nshrink back, and by instinct he\nunderstood that he could not defy her.
+message	nil	He could see Riona's eyes looking down\nat him, glinting meanly over her\nshoulder.
+message	nil	Just meeting those eyes made his body\nshrink, and by instinct he understood\nthat he could not defy her.
 command	expression3
 message	Riona	......Just kidding.\nDon't make such a pitiful face♡
 command	expression1
@@ -111,7 +111,7 @@ message	nil	He could only stare at his penis,\non the verge of bursting, and\nfi
 command	expression3
 message	Riona	See? You can't hold back anymore♡\w\nYour cock's been twitching right at\nmy entrance this whole time♡
 command	expression2
-message	Riona	Hey... think about it for a sec?\w\nJust because you become my slave,\nit won't stay that way forever♡
+message	Riona	Hey... think about it for a sec?\w Just\nbecause you become my slave doesn't\nmean it'll stay that way forever♡
 command	expression1
 message	Riona	You just help out with the plan,\nand when it's all over, you go back\nto those sweet big sisters♡
 command	expression2
@@ -124,9 +124,9 @@ command	white	expression2	attack	fade_in
 message	Boy	Aaaaaaah...!
 message	Riona	...Ahn♡
 sound	l_sex4_2L
-message	nil	Unable to resist Riona's repeated\ntemptation, he hit his limit and drove\nhis penis into her hot vagina.
+message	nil	Unable to resist Riona's repeated\ntemptation, he hit his limit and\ndrove his penis into her hot vagina.
 message	nil	He parted her tight flesh walls with his\nglans, sending the clinging love juices\nsplashing noisily...
-message	nil	Again and again the pleasure of\nslamming his hips bewitched his mind,\nand he couldn't stop...
+message	nil	Again and again the pleasure of\nslamming his hips bewitched his\nmind, and he couldn't stop...
 message	Riona	Heh... Ahaha♡\w\nYou put it in,\w finally,\ninside my vagina... Fufufu♡
 command	expression3
 message	Riona	Humping away like your life depends on\nit...♡\w Did you really want to fuck me\nthat badly? Heh.
@@ -137,32 +137,32 @@ message	Riona	Finally got your dream pussy, huh♡\w\nMake sure you savor every 
 message	Boy	Ngh... Ngh...
 message	nil	She spread her slit with her hand to\ntempt him, wafting a lewd scent and\nstirring up his arousal...
 message	nil	Her every word and gesture\nstimulated his penis,\nseeming to close in and tease him...
-message	nil	His penis wrapped in her hot flesh,\njust holding back his seed took all he\nhad.
+message	nil	His penis wrapped in her hot flesh,\njust holding back his semen\ntook all he had.
 command	expression2
 message	Riona	Hey... does my pussy feel good?\w\nHow's it feel to hump away\nwhile you're made a slave? Heh.
 command	expression1
-message	Riona	You fell for a trap so obvious...\nReally, masochists are way too easy♡
+message	Riona	You fell for a trap so obvious...\nReally, masos are way too easy♡
 command	expression3
 message	Riona	...If you're frustrated,\nwhy don't you try pulling\nthat dick out right now?
 command	expression1
 message	Riona	If you don't want to be a slave,\ntry resisting the pleasure, even a bit?\nAhahaha♡
 message	nil	Riona let out a triumphant cry, showing\nno sign of pleasure, and turned a\ncontemptuous smile toward him.
-message	nil	No matter how much he tried to resist\nin his mind, his body, as if possessed,\nwas captive to her squeezing...
-message	nil	Though he knew he shouldn't, he was\nhelpless before this pleasure and could\nonly thrust his hips...
+message	nil	No matter how he tried to resist in his\nmind, his body, as if possessed, was\ncaptive to her squeezing...
+message	nil	Though he knew he shouldn't,\nhe was helpless before this pleasure\nand could only thrust his hips...
 message	nil	Little by little, Riona's insides began\nto press in, sucking at him, and he\ndrew near the limit of ejaculation...
 command	expression2
 message	Riona	Heh... So you can't resist after all?\w\nWell, I mean, I knew that from the\nstart anyway. Heh.
 command	expression1
 message	Riona	That you can't defy me―\nI predicted every last bit beforehand♡
 command	expression2
-message	Riona	Licking me because you can't hold\nback, thrusting your hips in pathetic\ndefeat...
+message	Riona	Licking me because you can't hold\nback, and losing pathetically, thrusting\nyour hips...
 message	Riona	Every last bit of it is right in\nthe palm of my hand♡
 command	expression3
 message	Riona	...Right? \w So even after hearing all\nthat, you still can't defy me, can you?
 command	expression1
 message	Riona	My pussy feels so good that\neven if your body doesn't want it,\nit obeys my orders♡
 command	expression3
-message	Riona	...So I'll just make you fall for me♡
+message	Riona	...So I'll make you fall just like this♡
 command	expression1
 message	Riona	Shoot all that white stuff right here...\w\nand prove inside my pussy\nthat you submit to me, body and soul♡
 command	white	fade_in
@@ -176,23 +176,23 @@ message	nil	――Splurt♡
 message	Riona	...Ahaha♡
 sound	l_sperm2
 command	fps_stand
-message	nil	Unable to defy Riona's orders, a huge\namount of semen begins to spurt out―\nas if to prove his submission...
+message	nil	Unable to defy Riona's orders, he\nstarts spurting a huge amount of\nsemen― as if proof of his submission...
 message	nil	He grabs her hips and presses his\nagainst her, knees trembling violently,\ndrooling as he drowns in pleasure...
-message	nil	Having lost even the last shred of\nreason, he pours his hot semen into\nthe girl's pussy.
-message	nil	His convulsing body fills with sweet\npleasure, and he finds himself\naccepting the joy of submitting to her.
+message	nil	Having lost even the last shred of\nreason, he pours his hot semen into\nthe girl's vagina.
+message	nil	His convulsing body fills with\nsweet pleasure, and he finds himself\naccepting the joy of submitting to her.
 message	nil	In the face of this pleasure,\nnothing else matters anymore...
 message	nil	So much so that he can't help but\nthink so...
 sound	stop
 command	expression2
-message	Riona	Aww, you let it out♡\w Good boy for doing\nyour loser-dog declaration right♡
+message	Riona	Aww, you let it out♡\w Good job making\nyour loser-dog declaration♡
 command	expression3
-message	Riona	Making this much maso juice spill\nout...♡\w Did the submission sex feel\ngood? loser-dog boy♡
+message	Riona	Making this much maso juice spill\nout...♡\w Did the submission sex feel\ngood? Loser-dog boy♡
 command	expression1
 message	Riona	...Well, slave contract's done♡\w From\nnow on, as a maso slave, do your best\nat your pathetic obedient life, okay?
 command	expression3
 message	Riona	Just kidding―\wNo need to say it out\nloud, your body already obeys on its\nown anyway...♡
 command	fade_out
 message	nil	...
-message	nil	Through pink-tinted vision, he thought\nhe saw Riona smile in satisfaction at\nthe penis slipping free.
+message	nil	Through pink-tinted vision, he thought\nhe saw Riona smile in satisfaction\nat the penis slipping free.
 message	nil	If he could see that face again,\nthen perhaps being cast down\nas a slave wouldn't be so bad...
 message	nil	So much so that he could almost\nbelieve it. Before he knew it, his\nheart was already her captive...

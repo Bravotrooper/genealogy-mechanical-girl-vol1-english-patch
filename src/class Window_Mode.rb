@@ -5,7 +5,7 @@
 
 class Window_Mode < Window_Selectable
   # 定数
-  Currently = "Setting" # 設定されている難易度を示すための文字列
+  Currently = "Currently Set" # 設定されている難易度を示すための文字列
   # 行の高さ
   def line_height
     return 24

@@ -6,7 +6,7 @@ message	Boy	Ugh...
 command	flash	expression2
 sound	Burdened1
 message	nil	...
-message	Riona	Heh... Good boy♡\w How's it feel to\nworship the pussy of your dreams?
+message	Riona	Heh... Good boy♡\w How's it feel to\nworship your dream pussy?
 message	Riona	It's not like I mind if you jerk off,\ny'know?\w The moment you cum, though,\nyou're officially my slave...♡
 turn
 command	expression1
@@ -14,7 +14,7 @@ message	Riona	Then first,\nlick "here" and serve me♡
 command	expression2
 attack	qte	14	0.06	Riona	You wanna lick my pussy, don't you?Lick it properly and serve me♡	A_Don't lick it	R_Serve her	Want to lick it	Want to serve her	A_Don't want to lick it	R_Can't take it anymore
 command	normal	expression1
-message	Riona	Heh...? You can still resist?\w But your\ntongue's sticking out on its own?\nKusukusu...♡
+message	Riona	Heh...? You can still resist?\w But your\ntongue's sticking out on its own? Heh\nheh...♡
 turn
 command	expression2
 message	Riona	...Come on, get your face closer\nto my ass and sniff it♡
@@ -39,7 +39,7 @@ message	Boy	Aah...!
 turn
 command	expression2
 message	Riona	Heh...\w You're already rock hard♡\w\nJust hearing you can go all the way,\ndid your body react?
-message	Riona	Pathetically twitching and trembling―\neven just the tip touching you\nmakes it painfully obvious, lol
+message	Riona	Pathetically twitching and trembling―\neven just the tip touching me\nmakes it painfully obvious, lol
 command	expression3
 attack	qte	16	0.09	Riona	Come on, you wanna pump your cock\nwith my pussy, don't you?♡Make sure you push it all the way in♡\nThough it might not reach, lol	I wanna pump it...!	A_I wanna resist...!	R_I wanna cum...!	R_I can't stop...!	Feels good...!	A_I wanna hold back...!
 command	normal	expression4
@@ -50,9 +50,9 @@ message	Riona	...But this is your last chance.
 command	expression2
 message	Riona	You might never get to have sex\nwith me again, you know?
 command	expression3
-message	Riona	You can't even get it up for anyone but\nme anymore. You'd really let this\nchance slip away?
+message	Riona	You can't get it up for anyone but me\nanymore. You'd really let this chance\nslip away?
 command	expression1
-attack	qte	18	0.1	Riona	Come on, let my sopping wet pussy\nfeel so good your cock breaks♡Forget all the bad stuff\nand cum till you go crazy, okay?♡	A_I wanna leave...!	I wanna break...!	R_I wanna submit...!	R_I wanna lose...!	A_I wanna stop...!	I wanna let it out...!
+attack	qte	18	0.1	Riona	Come on, let my sopping wet pussy\nmake you feel so good your cock\nbreaks♡Forget all the bad stuff\nand cum till you go crazy, okay?♡	A_I wanna leave...!	I wanna break...!	R_I wanna submit...!	R_I wanna lose...!	A_I wanna stop...!	I wanna let it out...!
 command	normal	expression4
 message	Riona	...Fine, I get it. Enough.
 message	Riona	If that's really what you want,\nthen I won't say I'll help you anymore.

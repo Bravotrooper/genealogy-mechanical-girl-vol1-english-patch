@@ -56,9 +56,9 @@ class Window_RecState < Window_Command
     when 3, 4
       rect_y += line_height
       text = case @state[@list[index][:key]]
-      when 0 ; text + command_name(index) + " \\C[0]On" + " \\C[1]Off" + " \\C[1]Auto"
-      when 1 ; text + command_name(index) + " \\C[1]On" + " \\C[0]Off" + " \\C[1]Auto"
-      when 2 ; text + command_name(index) + " \\C[1]On" + " Off" + " \\C[0]Auto"
+      when 0 ; text + command_name(index) + " \\C[0]Clad" + " \\C[1]Bare" + " \\C[1]Auto"
+      when 1 ; text + command_name(index) + " \\C[1]Clad" + " \\C[0]Bare" + " \\C[1]Auto"
+      when 2 ; text + command_name(index) + " \\C[1]Clad" + " Bare" + " \\C[0]Auto"
       end
     end
     draw_text(rect_x, rect_y, text, nil, :mplus)

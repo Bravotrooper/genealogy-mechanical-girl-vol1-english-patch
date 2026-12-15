@@ -20,7 +20,7 @@ command	expression3
 message	Riona	...Come on, take a deeper breath?♡\w\nWhile you're getting all melty over my\npanties Shoot out all your semen♡
 command	normal	expression1
 finish	end
-message	Riona	...You finished, I wonder?
+message	Riona	...Are you finished, I wonder?
 command	expression2
 message	Riona	Good for you, you finally got it out♡\w\nDid it feel good, cumming\nafter holding back so much?
 command	expression3

@@ -6,7 +6,7 @@ turn
 command	tutorial
 message	Riona	Heh... Then let the interrogation begin♡
 command	expression2
-attack	qte	12	0.05	Riona	You actually wanna get squashed\nunder my ass, don't you?♡You like being bullied by girls, don't\nyou? ...You maso♡	A_Stop...	R_Yeah...	Please...	...Yes.	A_...No.	R_...I like it.
+attack	qte	12	0.05	Riona	You wanna get squashed under my ass,\ndon't you?♡You like being bullied by girls, don't\nyou? ...You maso♡	A_Stop...	R_Yeah...	Please...	...Yes.	A_...No.	R_...I like it.
 command	normal	expression4
 message	Riona	Ohh, so that's the kind of front you\nput up.
 command	expression2
@@ -28,7 +28,7 @@ command	expression2
 message	Riona	......There, sniff it, pervert♡\w\nLet a girl's scent make\nyour cock go stupid♡
 turn
 command	flash	shake	expression1
-message	Riona	......Next time, I'll stay sitting on\nyou♡\w I'll take silence as a yes♪
+message	Riona	......I'll stay sitting on you like this♡\w\nI'll take silence as a yes♪
 command	expression2
 message	Riona	If you wanna jerk off,\nyou can do it yourself, y'know?\nHeh heh...♡
 command	expression1

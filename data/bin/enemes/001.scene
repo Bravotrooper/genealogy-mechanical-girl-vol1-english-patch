@@ -14,7 +14,7 @@ command	flash	normal
 turn
 message	Riona	......Heh, you're totally staring♡\w\nAre my boobs so hot you\ncan't take your eyes off them?
 command	normal	expression2
-attack	qte	12	0.12	Riona	Go on, look some more? You're dying to\ntouch them, aren't you?♡Can you see my cleavage? You can bury\nyour face and sniff, y'know?♡	R_I wanna grope them...	I wanna touch them...	A_I don't want that...	I wanna bury my face	A_I want to run away...	R_I want to sniff...
+attack	qte	12	0.12	Riona	Go on, look some more? You're dying to\ntouch them, aren't you?♡Can you see my cleavage? You can bury\nyour face and sniff, y'know?♡	R_I wanna grope them...	I wanna touch them...	A_I don't want that...	Wanna bury my face...	A_I want to run away...	R_I want to sniff...
 command	normal	expression4
 message	Riona	Ohh... so you can actually hold back?
 command	expression1

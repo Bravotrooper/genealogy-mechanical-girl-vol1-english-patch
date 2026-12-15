@@ -2,7 +2,7 @@ command	flash	attack
 sound	l_sex2
 message	Boy	Ah... yaah... hn...
 command	expression2
-message	Riona	Heh... hips thrusting so desperately♡\w\nWanna spill your pathetic maso juice in\nme that badly?
+message	Riona	Heh... hips thrusting so desperately♡\w\nYou wanna spill your pathetic\nmaso juice inside me that badly?
 command	expression3
 message	Riona	You know what happens if you shoot,\nbut your maso cock's already melted\nand you can't stop rubbing away...♡
 message	Riona	My insides feel so good that,\njust for this moment,\nyou feel like nothing else matters♡
@@ -19,13 +19,13 @@ message	Boy	No... aaah...
 finish	damege
 finish	strike
 command	expression1
-message	Riona	Ahaha, maso seed's coming♡\w\nWow, it's gushing in my pussy,\nspreading me wide open... lol
+message	Riona	Ahaha, maso swimmers are coming♡\w\nWow, it's gushing in my pussy,\nspreading me wide open... lol
 command	expression3
-message	Riona	Drooling, grinding your hips on me...♡\w\nEven your brain's wrapped up in me―you\nfeel totally dominated, don't you?♡
+message	Riona	Drooling, grinding your hips on me...♡\w\nEven your brain's wrapped up in me―\nyou feel totally dominated, don't you?♡
 command	expression2
-message	Riona	Knowing you'll soon be a slave, how's\nit feel to thrust so pathetically while\nforced to cum?
+message	Riona	Knowing you'll soon be a slave,\nthrusting so pathetically\nand forced to cum―how's that feel?
 command	expression2
-message	Riona	Even though you know you shouldn't,\nhow's it feel to have your cock sucked\nand be unable to disobey? Tell me♡
+message	Riona	Even though you know you shouldn't,\nhaving your cock sucked, unable to\ndisobey― how's it feel? Tell me♡
 command	expression1
 message	Riona	......Come on, feel it deeper,\nand shoot your hot load inside me♡
 command	expression3
@@ -34,7 +34,7 @@ message	Boy	...Hngh, ...hngh
 command	normal	expression2
 finish	end
 command	expression2
-message	Riona	......There, all done♡\w\nDid it feel good, having your maso seed\nmilked out by my pussy?
+message	Riona	......There, all done♡\w Did it feel good,\nhaving your maso swimmers milked out\nby my pussy?
 command	expression3
 message	Riona	You came this much...♡\w If I got\npregnant, you'd take responsibility?\nHeh heh...♡
 command	expression2

@@ -13,16 +13,16 @@ message	Riona	Heh... Good boy♡\w\nYou've gotten pretty good\nat doing what you
 command	expression2
 message	Riona	So you obeyed because your pee-pee\nwanted to feel good?\w\nYou really are a hopeless pervert♡
 command	expression3
-message	Riona	Getting insulted like this\nfeels so good you can't help it, right?\w\nYou masochist♡
+message	Riona	Getting insulted like this\nfeels so good you can't help it, right?\w\nYou maso♡
 message	Boy	Uuh...
 message	nil	Each time her words insulted him,\na shuddering sensation\ncoursed up along his spine...
 message	nil	Face hot and breathing shallow,\w even\nsqueezing tight, he couldn't stop the\nurge thrashing in him...
 command	expression2
-message	Riona	Ahaha, your pee-pee's already\ntwitching♡\w You're desperately squeezing\nit to hold it down― That's hilarious♡
+message	Riona	Ahaha, your cock's already twitching♡\w\nYou're desperately squeezing it to hold\nit down― That's hilarious♡
 command	expression3
 message	Riona	...Come on, I'll watch you, so hurry\nup and show me how you jerk it, got\nit?
 command	expression1
-message	Riona	I'll look down and laugh\nwhile you wag your tail and\nfawn so pathetically♡
+message	Riona	I'll look down and laugh while you\nwag your tail and fawn so pathetically♡
 command	white	haze	attack	fade_in
 sound	l_fap2
 message	Boy	Aah... No... nn...
@@ -48,7 +48,7 @@ command	expression1
 message	Riona	...Well, no matter how much you\nimagine it, you'll never actually get to\nstick it in― not in a million years, lol
 message	Boy	Nn...
 message	nil	Riona lewdly bared her genitals,\ncircling a finger as if to beckon, and\nteasing the little bud in slow circles
-message	nil	Unable to bear that obscene gesture,\nhe held his breath and struggled to\nsteady it, but...
+message	nil	Unable to bear that obscene gesture,\nhe held his breath and struggled\nto steady it, but...
 message	nil	Her wet slit caught his gaze and would\nnot let go; his reason melted, and he\njerked even harder
 command	expression3
 message	Riona	Hah... Your face is already\ncompletely gone♡\w\nYou're drooling. Gross, lol
@@ -63,9 +63,9 @@ sound	stop
 message	Boy	Aah... Nooo...!
 command	white	ejaculation	fps_low	on_sperm	fade_in
 sound	l_sperm2
-message	nil	Bwuu...!
+message	nil	――Bwuu...!
 message	Boy	...Nngh!
-message	nil	Unable to disobey Riona's command,\nhot semen begins to spurt\nfrom his penis...
+message	nil	Unable to disobey Riona's command, hot\nsemen began to spurt from his penis...
 message	nil	While his body convulsed with pleasure,\nhe desperately thrust his hips\ntoward her――
 message	nil	The way he trembled, trying to reach\nthat slit even a little, was hopelessly\npathetic and humiliating...
 sound	stop
@@ -73,15 +73,15 @@ command	fps_stand	expression2
 message	Riona	...Ahaha, you really came♡\w Cumming\nfrom something like that, you're so\npathetically easy it's hilarious♡
 command	expression3
 message	Riona	Hey, what does it feel like... to be\nmade to cum without even being\ntouched...?
-message	Riona	A girl right before you, yet you\ncouldn't stick it in or lick her―made\nto cum instead. Frustrating...?♡
+message	Riona	A girl right before you, yet you\ncouldn't stick it in or lick her― made\nto cum instead. Frustrating...?♡
 message	nil	Ignoring the white fluid raining down,\nRiona seized the chance, showered him\nwith insults and egged him on...
-message	nil	He must have been frustrated...\w In his\nheart he must have kept repeating how\nterrible it was...
+message	nil	He must have been frustrated...\w\nIn his heart he must have kept\nrepeating how terrible it was...
 message	nil	Each time her words pierced him, an\nunbearable pleasure raced through his\nbody, driving him mad
 command	white	normal	expression1	fade_in
 message	Riona	......Yes, good job on all those wasted\nshots♡\w Were you happy getting to cum\nall over me? You pervert♡
 command	expression2
-message	Riona	Really, if nothing else, your volume's\nall grown-up lol\w Where does that tiny\nthing keep all that stored up in?♡
-message	nil	Riona wiped the semen from her body\nand, as if discarding trash, brushed it\nonto the floor...
+message	Riona	Your volume, at least, is all grown-up,\nlol\w Where does that tiny thing keep all\nthat stored up in?♡
+message	nil	Riona wiped the semen from her body\nand, as if discarding trash,\nbrushed it onto the floor...
 message	nil	A sight obscene and humiliating\nthrough and through...
 message	nil	The pleasure of ejaculation left him\nlimp; still on his knees, he could do\nnothing but stare blankly at the sight.
 command	expression1
@@ -130,7 +130,7 @@ message	Riona	......I mean, obviously, right?\w\nIf you can't even hold back,\ny
 message	Riona	Rather, be grateful you're not just\nbeing thrown away, hm?\w You semen\ntank below even a maso dog♡
 message	Boy	......!
 message	nil	An unbelievable declaration from the\ngirl, delivered at the worst possible\nmoment......
-message	nil	Words that seemed to rob even his\ndignity―he must have tried desperately\nto resist in his mind, and yet...
+message	nil	Words that seemed to rob even his\ndignity― he must have tried desperately\nto resist in his mind, and yet...
 message	nil	No matter how he gritted his teeth\nto hold it back, his body was already\nready to accept that fate on its own.
 command	expression1
 message	Riona	......Heh♡\w Even after all that, you still\ncan't stop?
@@ -142,7 +142,7 @@ message	Riona	Even after being told you're no better\nthan a dog if you cum, you
 command	expression3
 message	Riona	You can't think of anything but\ncumming now...\w Being treated like\ngarbage by me feels so good, right?
 command	expression1
-message	Riona	...Then I'll make you fall completely♡\w\nI'll carve 'I'm Lady Riona's slave' into\nyour body right here...♡
+message	Riona	...Then I'll make you fall completely♡\w\nI'll carve 'I'm Lady Riona's slave'\ninto your body right here...♡
 command	expression2
 message	Riona	Spill your loser-dog seed right here and\nnow, and let's sign a pathetic slave\ncontract♡
 command	expression1	fade_in
@@ -163,7 +163,7 @@ command	expression1	fps_stand
 message	Riona	......Ahh, you went and came♡\w\nGood job on the slave contract♡
 message	Riona	How's it feel, falling while you\nejaculate?\w ...Just kidding―right now,\nit's probably just a reward for you, lol
 message	Riona	......Well, that settles it―you're\nofficially a slave♡
-message	Riona	If you want rewards from now on, obey\nme and serve me properly, got it?\w My\npathetic maso slave-kun♡
+message	Riona	If you want rewards from now on,\nobey me and serve me properly, got it?\w\nMy pathetic maso slave-kun♡
 command	fade_out
 message	nil	...
 message	nil	......As his consciousness faded, he\nthought he saw Riona, eyes narrowed,\nsmiling at the edge of his vision

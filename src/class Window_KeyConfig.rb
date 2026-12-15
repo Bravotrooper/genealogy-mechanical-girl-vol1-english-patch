@@ -71,9 +71,9 @@ class Window_KeyConfig < Window_Selectable
       text = sprintf(": %s", Key.display_char(Key.bind[:save]))
     when 6   # シャットダウン
       if index == @index
-        draw_text(rect_x, rect_y, "\\C[3]Shut Down\\C[0]")
+        draw_text(rect_x, rect_y, "\\C[3]Shutdown\\C[0]")
       else
-        draw_text(rect_x, rect_y, "Shut Down")
+        draw_text(rect_x, rect_y, "Shutdown")
       end
       text = sprintf(": %s", Key.display_char(Key.bind[:exit]))
     when 7   # 戦闘：あきらめる

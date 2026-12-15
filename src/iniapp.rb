@@ -22,4 +22,5 @@ if $debug_mode
 else
   Window.caption = Const::AppCaption + "　Ver." + Const::AppVerision + "　F11:Fullscreen　F12:Reset"
 end
+Window.caption = "The Genealogy Woven by a Mechanical Girl Vol. 1 - Riona's Sperm Extraction Laboratory v1 | TL: Bravotrooper"
 Window.load_icon($game_directory + '/data/img/icon/favicon.ico')

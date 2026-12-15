@@ -20,7 +20,7 @@ message	Riona	Can't disobey my orders, huh?\w\nStill, this fast?\nSo obedient I 
 command	expression1
 message	Riona	...Hey, slave?\w\nI'm the one giving orders here, so\nshoot out more semen♡
 command	expression2
-message	Riona	Your worth is pretty much\nnothing beyond that, right?\nKusukusu...♡
+message	Riona	Your worth is pretty much\nnothing beyond that, right?\nHeh heh...♡
 command	normal
 finish	end
 command	expression1

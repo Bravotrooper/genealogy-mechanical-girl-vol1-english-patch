@@ -20,7 +20,7 @@ message	Riona	Hehh... getting all stubborn for\nnothing, huh? Heh.\w Does that e
 turn
 command	expression1
 message	Riona	...Then next I'll seduce you from\na slightly different angle♡
-attack	qte	18	0.08	Riona	Lookie here―Riona-chan's pussy has\ngone all melty♡You wanna lick my pussy?\nOr stick it in?♡	R_(Jerk it)	A_(Endure)	(Jerk it anyway)	Put it in	R_Lick it	A_Don't want it
+attack	qte	18	0.08	Riona	Lookie here―Riona-chan's pussy has\ngone all melty♡You wanna lick my pussy?\nOr stick it in?♡	R_(Jerk it)	A_(Endure)	(Jerk it anyway)	I want to put it in	R_I want to lick it	A_Don't want it
 command	normal	expression4
 message	Riona	Hmm... you still can't do as you're\ntold?\w Are you trying to piss me off on\npurpose just so I'll bully you?
 command	expression1
@@ -34,7 +34,7 @@ message	Riona	...Here,\w if you've forgotten how,\nI'll give you a demonstration
 command	expression3
 attack	qte	20	0.10	Riona	Let's rub that maso dick and feel\ngood...? Jerk, jerk♡Match the motion properly, got it?\nCome on, one-two, one-two♡	A_I won't...	R_I want to be...	I want to do it...	One, two...	R_Ugh, uuh...	A_No... I won't...
 command	normal	expression4
-message	Riona	Haa...?\w Why can't you just be\nobedient?\w And you're shaking with your\ndick in my hand...
+message	Riona	Haa...?\w Why can't you just be\nobedient?\w And you're shaking, gripping\nyour dick...
 message	Riona	Ahh, ahh...\w If you'd done it right this\ntime, I was gonna spoil you with a\n"special method"...
 turn
 command	normal	expression1

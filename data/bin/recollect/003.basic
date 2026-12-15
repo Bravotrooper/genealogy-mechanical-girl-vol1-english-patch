@@ -1,12 +1,12 @@
 message	Boy	Ugh... ...
 command	expression3
-message	Riona	Heh... You okay?\w Your eyes haven't\nfocused on anything for a while now♡
+message	Riona	Heh... You okay?\w Your eyes haven't\nfocused at all for a while♡
 command	expression1
 message	Riona	Did that medicine hit you that hard?\w\n...See? I really am a genius♪
 command	expression2
 message	Riona	...Come on, spread your legs properly.
 command	expression3
-message	Riona	So I can take it in more easily...\w\nLike this♡
+message	Riona	So I can take it in more easily...\wLike\nthis♡
 command	white	fade_in
 sound	gyu1_S
 message	nil	A forceful tug―
@@ -42,7 +42,7 @@ command	white	position1	expression1	attack	fade_in	haze
 sound	koki_wet1
 message	nil	――Lick♡
 message	Boy	Aah...!
-message	nil	Riona's lewdly wet tongue\nstarts licking round and round,\nas if tracing the ridge of his penis.
+message	nil	Riona's lewdly wet tongue\nstarted licking round and round,\nas if tracing the ridge of his penis.
 message	nil	Her tongue was warm, and, making\nlewd wet sounds, it kept tormenting\nhis trembling penis...
 message	nil	His spread legs trembled violently, and\nhe could tell that his breathing was\ngrowing shallower by the moment...
 command	expression1
@@ -93,8 +93,8 @@ command	white	fade_in	expression2
 sound	kiss3
 message	Riona	Schlurp, smooch, smooch, schluuurp...!
 message	Boy	Ah... aaah!
-message	nil	She pressed her lips to his glans,\napplied pressure inside her mouth, and\nbegan slurping out his semen.
-message	nil	The pleasure of having his semen\nsucked straight from his urethra was\nintense―his legs almost gave out.
+message	nil	She pressed her lips to his glans,\napplied pressure inside her mouth,\nand began slurping out his semen.
+message	nil	The pleasure of having his semen\nsucked straight from his urethra was\nintense― his legs almost gave out.
 command	white	fade_in
 command	expression2
 sound	fera1
@@ -106,14 +106,14 @@ message	Riona	...Come on, let it out♡\w\nShquirt it all out, not a drop left�
 command	white	fade_in
 sound	suck
 message	Boy	Aaaaaaah...!
-message	nil	It felt as if his seed were torn from\ndeep in his body―he writhed and let out\na soundless scream.
+message	nil	It felt as if his semen were torn from\ndeep in his body― he writhed and let\nout a soundless scream.
 message	nil	His vision warped; pathetically he\nthrust his hips out, shaking, with no\nroom left to resist.
 command	white	position1	expression1	normal	fade_in	effect_stop
 sound	kiss3
-message	Riona	Mmm...chupah♡\w There, thanks for the\nmeal♡\w Did it feel good, having your\nsemen shucked out?
+message	Riona	Mmm...chupah♡\w There, thanks for the\nmeal♡\w Did it feel good, having your\nsemen sucked out?
 command	expression3
 message	Riona	Your thick, shtinky load―\nI drank every lasht drop of it,\nso you'd better be grateful, yeah?♡
-message	nil	Riona looked up from under her lashes,\nlicked the semen off her cheek, and\ngiggled meanly.
+message	nil	Riona looked up from under her lashes,\nlicked the semen off her cheek,\nand giggled meanly.
 message	nil	His penis, milked dry,\nslumped limply between her breasts,\nas if it had lost all its vigor...
 message	nil	Drawing a tear-like thread, it twitched\nas though waving a white flag.
 command	expression1
@@ -121,7 +121,7 @@ message	Riona	...So,\w what's thish?\w\nYou don't sheriously think\none round's 
 command	expression3
 message	Riona	As if, lol.\w\nIf it jush felt good and ended there,\nthere'd be no point in going thish far.
 command	expression2
-message	Riona	Until your body's learned pleashure all\nthe way through, I've gotta carve it\ninto you good and proper♡
+message	Riona	Until your body's learned pleashure\nall the way through, I've gotta\ncarve it into you good and proper♡
 message	Boy	N-no... way...
 command	white	position2	attack	fade_in	haze
 sound	fera2
@@ -129,11 +129,11 @@ message	nil	――Sllrrp♡
 message	Boy	Aaaaah―!
 sound	l_faprush2
 message	nil	His penis still trembling in the\nafterglow, Riona takes it into her\nmouth and pleasures it fiercely.
-message	nil	As if she won't let it go limp, she\nsucks and teases his glans, forcing\nthe weak penis erect...
+message	nil	As if she won't let it go limp,\nshe sucks and teases his glans,\nforcing the weak penis erect...
 message	nil	Pleasure so intense it felt almost like\npain made him lift his hips without\nmeaning to and left both legs rigid...
 message	Boy	Ah... Aah...!
 command	expression2
-message	Riona	Fufu... what a voice♡\w Does it feel sho\ngood you're arching back like that?
+message	Riona	Fufu... what a voice♡\w Does it feel sho\ngood you're arching back?
 command	expression4
 message	Riona	Hey, look me in the face, okay?\w\nDon't look away.\nWatch your cock get slurped real good♡
 command	expression3
@@ -142,13 +142,13 @@ command	expression2
 message	Riona	There's no reason left for you to\nreshisht... ...right?♡
 message	Boy	......ngh, ...uhh...
 message	nil	No matter how desperately he gritted\nhis teeth, his body's convulsions could\nno longer be stopped by his own will...
-message	nil	Again and again his mind nearly slipped\naway, each time pulled back to cruel\nreality by Riona's voice.
+message	nil	Again and again his mind nearly slipped\naway, each time pulled back\nto cruel reality by Riona's voice.
 message	nil	What filled his head was\nher voice, her heat, her touch...
 message	nil	He wanted nothing more than to run,\nyet he couldn't defy her words...
 command	expression4
 message	Riona	Slurp... shlup♡\w\nHey, how doesh it feel right now?
 message	Riona	You held out sho hard all this time,\nonly to be made to cum and milked\nby shuch a cowardly trick...♡
-message	Riona	Shome guy you don't even like forces\npleasure into you and makes you\nobey... how doesh that feel?♡
+message	Riona	Shomeone you don't even like forces\npleasure into you and makes you\nobey... how doesh that feel?♡
 command	white	fps_high	fade_in
 sound	l_faprush1
 message	Riona	Shlup, shlup, shlurrrp!♡
@@ -161,9 +161,9 @@ message	Riona	Fufu... at your limit already, ain't\nyou?\w You came that much, a
 command	expression3
 message	Riona	My mouth felt sho good that you\ngot a whole batch of seed bubbling up\nin a big hurry?♡
 command	expression2
-message	Riona	......Sure♡\w Cum again for me♡\nAll that precious seed you made ―\nI'll drink down every last drop♡
+message	Riona	......Sure♡\w Cum again for me♡\nAll that precious seed you made ―\nI'll drink down every lasht drop♡
 command	expression3
-message	Riona	Shoot it all in my mouth till you can't\nthink, and blast your white shtuff out\ngushing♡
+message	Riona	Shoot it all in my mouth\ntill you can't think, and blast\nyour white shtuff out gushing♡
 command	white	fade_in
 sound	stop
 message	Boy	No... d-don't...!

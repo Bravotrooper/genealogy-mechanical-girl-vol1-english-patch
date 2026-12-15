@@ -8,7 +8,7 @@ command	expression3
 message	Riona	I haven't even\ntouched you yet... hehe
 message	Riona	If that's really true,\nyou're a completely hopeless pervert♡
 command	expression2
-message	Riona	Hey, say something already, hehe\w\n...You masochist♡
+message	Riona	Hey, say something already, hehe\w\n...You maso♡
 command	flash
 message	Boy	Aah... no way... ah...
 finish	damege

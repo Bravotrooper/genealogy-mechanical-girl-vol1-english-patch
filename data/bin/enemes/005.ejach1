@@ -9,11 +9,11 @@ message	Boy	Nnnghhhh...!
 finish	damege
 finish	strike
 command	flash	expression2
-message	Riona	...Ahaha, there it is♡\w\nYou did a big-boy squirt right on\ncommand―what a good boy♡ lol
+message	Riona	...Ahaha, there it is♡\w\nYou did a big-boy squirt right on\ncommand―what a good boy lol
 command	expression1
-message	Riona	You couldn't hold it under my foot?\w You\nhopeless maso♡\w So pathetic it's\nfunny―I'm dying lol.
+message	Riona	You couldn't hold it under my foot?\w\nYou hopeless maso♡\w\nSo pathetic it's funny―I'm dying lol.
 command	expression3
-message	Riona	...Okay, that's way too much, isn't\nit? lol\w How long were you holding that\nin, huh?♡
+message	Riona	...Okay, the amount is way too much,\nisn't it? lol\w How long were you holding\nthat in, huh?♡
 message	Riona	You were that excited to get bullied\nby me?\w\nHehe... you pervert♡
 command	normal
 finish	end

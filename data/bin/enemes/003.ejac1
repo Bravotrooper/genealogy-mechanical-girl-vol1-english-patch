@@ -1,19 +1,19 @@
 command	expression1	flash
 message	Boy	No... I can't...!
-message	Riona	Heh... Awweady gonna cum?♡\w\nYou fought so hawd to howd back,\nbut you can't hewp youwself, huh?♡
+message	Riona	Heh... Already gonna cum?♡\w\nYou fought so hard to hold back,\nbut you can't help yourself, huh?♡
 command	expression2
-message	Riona	...Go ahead, wet it out just wike\nthat?♡
+message	Riona	...Go ahead, let it out just like that?♡
 command	expression1
-message	Riona	You did weww to wast this wong♪\w You\ncan't howd back because of the drug I\nmade you dwink♡
+message	Riona	You did well to last this long♪\w\nYou can't hold back because of\nthe drug I made you drink♡
 command	expression2
-message	Riona	You've had it so hawd this whole time,\nhaven't you?
-message	Riona	Now just fowget aww the bad stuff,\nand shoot out aww that semen\nyou've saved up so nice and good♡
+message	Riona	You've had it so hard this whole time,\nhaven't you?
+message	Riona	Now just forget all the bad stuff,\nand shoot out all that semen\nyou've saved up so nice and good♡
 command	flash
 message	Boy	Aah, nooo...!
 finish	damege
 finish	strike
 command	expression3
-message	Riona	Ahaha, you finawwy let it out♡\w\nSee? You can do it when you twy\nYou maso cock♡
+message	Riona	Ahaha, you finally let it out♡\w\nSee? You can do it when you try\nYou maso cock♡
 command	expression2
 message	Riona	Did you go spurt-spurt\nbecause I spoiled you?\w\nHonestly, how simple can you be♡
 command	expression1
@@ -22,7 +22,7 @@ command	expression2
 message	Riona	Quit trembling.\nTry and say something, huh?\nYou loser dog, heh heh♡
 command	normal	expression1
 finish	end
-message	Riona	...Okaaay, good job♡\w Did it feel good,\ngetting it forced out by the drug?\w\nShitty little weak-dick-kun♡ lol
+message	Riona	...Okaaay, good job♡\w Did it feel good\nbeing forced out by the drug?\w Shitty\nlittle weak-dick-kun♡ lol
 command	expression2
 message	Riona	Okay, let's go for round two♪\w\nNo need for a break or anything, right?
 command	expression4

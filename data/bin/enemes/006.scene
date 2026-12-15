@@ -12,7 +12,7 @@ command	expression1
 message	Riona	Well, you've gotta have a ton saved up♡\w\nCan't hold it in, so you end up\njerking off by yourself, huh? lol
 turn
 command	expression3
-message	Riona	Okay, first,\nI'll crush your cock and torment it\nfor you, okay?
+message	Riona	Okay, first,\nI'll crush your cock\nand torment it, okay?
 sound	l_fap2
 command	attack
 attack	hold	16	0.07
@@ -26,7 +26,7 @@ message	nil	――Lick...♡
 message	Boy	Hii...!
 message	Riona	......Ahaha♡\nMy cleavage's gotten\nall slippery now, huh? lol
 command	expression1
-message	Riona	If I did the same thing as before,\nwhat on earth would happen to you?\nKusukusu...♡
+message	Riona	If I did the same thing as before,\nwhat on earth would happen to you?\nHeh heh...♡
 turn
 message	Riona	...Next, I'll be even rougher with you♡
 command	expression2
@@ -34,14 +34,14 @@ sound	l_faprush2
 command	attack
 attack	hold	17	0.1
 command	normal	expression4
-message	Riona	Tch... this doesn't work either?\w\nSeriously, what's with him...\w If you're\nthat pent up, just let it out.
+message	Riona	Tch... this doesn't work either?\w\nSeriously, what's with him...\w\nIf you're that pent up, just let it out.
 command	expression1
 message	Riona	...Well,\w I wonder how long\nthat bravado will last♡
 message	Riona	If you're a good boy,\nI won't torment you♡
 turn
 command	expression3
 message	Riona	...Next, I'll squeeze it between my\nboobs and stroke you off, okay?
-message	Riona	If you think you can take it,\nlet's see you try♡\nKusukusu...♡
+message	Riona	If you think you can take it,\nlet's see you try♡\nHeh heh...♡
 sound	l_sex4_2L
 command	position2	attack
 attack	hold	20	0.13

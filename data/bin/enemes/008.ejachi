@@ -2,7 +2,7 @@ command	flash
 sound	kiss3
 message	Boy	Ah... no...♡
 command	expression3
-message	Riona	Aww, you were all cocky, and now\nyou're already leaking white?♡
+message	Riona	Aww, you were all cocky, and now\nthe white stuff's already coming out?♡
 command	expression2
 message	Riona	I even prepared a machine like this,\nand I was gonna make a mess of you...
 message	Riona	You're so weak it's honestly funny...\nheh
@@ -15,7 +15,7 @@ message	Boy	Aah... aahh...♡
 finish	damege
 finish	strike
 command	expression3
-message	Riona	...Ahah, you're really gonna cum?\w Just\n'cause you get to do me, isn't that\nreaction a bit much?♡
+message	Riona	...Ahaha, you're really gonna cum?\w\nJust 'cause you get to do me,\nisn't that reaction a bit much?♡
 command	expression2
 message	Riona	Getting taken by force turns you on\nthat much?\w Even though you know\nyou'll be broken♡
 command	expression1

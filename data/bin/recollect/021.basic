@@ -13,7 +13,7 @@ message	Riona	Today, as a reward for being honest,\nI'll make a special exceptio
 command	expression2
 message	Riona	...Just kidding.\w Even without being\ntold, you're already so turned on you\nlook like you can't stop♡
 command	expression1
-message	Riona	Come on, stick your tongue out\nand lick it already, got it?\w\nYou masochist♡
+message	Riona	Come on, stick your tongue out\nand lick it already, got it?\w\nYou maso♡
 command	expression2	white	fade_in	haze
 sound	kiss3
 message	nil	――Wet slurp...♡
@@ -29,7 +29,7 @@ command	expression4	white	attack	fade_in
 sound	gyu1_M
 message	Boy	...Nngh...!
 message	nil	Riona gave a malicious smile\nas she pressed her sole to his face,\nthen twisted and ground it in.
-message	nil	Wrapped in soft sensation, lukewarm\nsweat and body heat, even his reason\nseemed to melt away.
+message	nil	Wrapped in a soft sensation, lukewarm\nsweat and body heat, he felt even his\nreason begin to melt away.
 command	expression1
 message	Riona	Come on, move that tongue more?\w\nGet it nice and clean between my toes♡
 command	expression2
@@ -43,7 +43,7 @@ message	Riona	Do as you're told.\nGet on with it, stupid dick♡
 command	white	fade_in
 message	Boy	Ugh... uuugh...
 sound	l_fap2
-message	nil	Riona's sweet scent owned his mind,\nand with no room to resist, as ordered,\nhe began to stroke his penis...
+message	nil	Riona's sweet scent owned his mind,\nleaving no room to resist; as ordered,\nhe began to stroke his penis...
 message	nil	He licked and sucked her toes, and\nthough he knew how pathetic he\nlooked, he couldn't stop anymore...
 command	expression4
 message	Riona	Ahaha, you're so obedient♡\w\nSeriously, I'm laughing over here.
@@ -58,12 +58,12 @@ sound	gyu1_M
 message	nil	―Squish...♡
 message	Boy	...Ngh
 message	nil	Seeing his penis react to her words,\nRiona pressed down even harder\nand rained merciless abuse on him.
-message	nil	However cruel the treatment, the\npressure on his nose and sweet scent\nof sweat smothered his will to resist.
+message	nil	However cruel the treatment was, the\npressure on his nose and sweet sweat\nscent smothered his will to resist.
 command	expression1
 message	Riona	Come on, stroke it more♡\nPathetic dick♡
 message	Riona	I'll watch you pump out every drop\nof that filthy semen, spurting away―\nnice and proper♡
 command	expression1
-message	Riona	While you give thanks to my sole,\ngo ahead and wet yourself, loser dog♡\w\nLoooser♡
+message	Riona	While you give thanks to my sole,\ngo ahead and make a loser-dog mess♡\w\nLoooser♡
 command	white	fade_in
 message	Boy	Ngh, nnh...!
 command	white	expression4	fade_in
@@ -83,8 +83,8 @@ message	Riona	Take responsibility and clean it up\nproperly with your tongue, ok
 command	white	fade_in
 message	Boy	Nn...gh, uh...
 message	nil	With a satisfied grin, Riona kept\nsmirking as she ground her foot into\nhis face, smearing the semen over him.
-message	nil	Covered in his own saliva and semen,\nthe humiliation should have made him\nfrustrated enough to cry, yet...
-message	nil	The sweet scent and the pleasure of\nejaculation, he found he no longer\ncared about anything at all.
+message	nil	Covered in his own saliva and semen,\nhe should have been frustrated enough\nto cry at the humiliation, and yet...
+message	nil	With the sweet scent and the pleasure\nof ejaculation, he found he no longer\ncared about anything at all.
 command	stand	expression4	white	normal	fade_in
 message	Riona	There, all done♡
 message	Riona	How was it...?\w\nDid it feel good, jerking off\nwhile I made fun of you?♡

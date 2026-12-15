@@ -78,7 +78,7 @@ module BattleManager
       when 1,2 ; @battler[:player].damage_hp(20, :normal)
       when 3 ; @battler[:player].damage_hp(40, :normal)
       end
-      @message_window.add_message("The losing habit has set in,\nand his body has become sensitive...")
+      @message_window.add_message("The Losing Habit has set in,\nand his body has become sensitive...")
     end
     @phase = :init
   end

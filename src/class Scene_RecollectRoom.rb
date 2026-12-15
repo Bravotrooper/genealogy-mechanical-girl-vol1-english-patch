@@ -31,7 +31,7 @@ class Scene_RecollectRoom < Scene_Base
   def create_mode_window
     @windows[:mode] = Window_RecMode.new(20,375*Const::Scale,237)
     @windows[:mode].add_command("CG Viewing Mode", :cg, method(:mode_ok))
-    @windows[:mode].add_command("Defeat Replay", :recollect, method(:mode_ok))
+    @windows[:mode].add_command("Defeat Recollection", :recollect, method(:mode_ok))
     @windows[:mode].add_command("Battle Mode", :battle, method(:mode_ok))
     @windows[:mode].set_handler(:cancel, method(:mode_cancel))
     @windows[:mode].visible = false
@@ -41,7 +41,7 @@ class Scene_RecollectRoom < Scene_Base
   # 状態選択ウィンドウを作成
   def create_state_window
     @windows[:state] = Window_RecState.new(20,355*Const::Scale,237, 150)
-    @windows[:state].add_command(" Start", :start, method(:state_ok))
+    @windows[:state].add_command("Start", :start, method(:state_ok))
     @windows[:state].add_command("Glasses", :glasses, method(:state_select))
     @windows[:state].add_command("Thigh-highs", :socks, method(:state_select))
     @windows[:state].add_command("Clothing", :wear, method(:state_select))

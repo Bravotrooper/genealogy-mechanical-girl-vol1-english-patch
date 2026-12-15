@@ -3,11 +3,11 @@ message	Boy	Nnguh, uuugh...!
 command	expression1
 message	Riona	There you go, smoosh, smoosh♡\w\nBeing crushed under a girl's butt\nfeels pretty good, doesn't it♡
 command	expression2
-message	Riona	After holding out this whole time, you\nlose to temptation and beg? Honestly,\nit's so pathetic I could laugh♡
+message	Riona	After holding out this whole time,\nyou lose to temptation and beg?\nIt's honestly so pathetic I could laugh♡
 command	expression1
 message	Riona	...Well, you held out this long,\nand it's not like I\nwanna hurt you or anything.
 command	expression2
-message	Riona	Sure, if you wanna jerk off,\ngo right ahead, okay?\nYou masochist♡
+message	Riona	Sure, if you wanna jerk off,\ngo right ahead, okay?\nYou maso♡
 command	flash
 message	Boy	Nnguuuuu...!
 finish	damege
@@ -21,7 +21,7 @@ message	Riona	So you like 'getting fucked while\nsaying no' or something like th
 command	normal
 finish	end
 command	expression1
-message	Riona	Yes, good job on your defeat climax♡\w\nWas losing to a girl's butt\nfeel-goodie for you?♡
+message	Riona	Yes, good job on your defeat climax♡\w\nDid losing to a girl's butt\nfeel good, widdle baby?♡
 command	expression2
 message	Riona	But I'm not letting you off the hook\nyet♡\w You did resist me at first, after\nall...
 command	expression1

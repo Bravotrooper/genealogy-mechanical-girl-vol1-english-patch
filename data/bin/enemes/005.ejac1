@@ -3,7 +3,7 @@ message	Boy	Ngh...nnghhh...!
 command	expression3
 message	Riona	Heh...at your limit already?\w Just step\na little harder and you do this? You're\nso pathetic it's hilarious♡
 command	expression2
-message	Riona	...Here, here.\w Like this― you like it\nwhen I grind the underside, don't you?
+message	Riona	...Here, here.\w Like this― you like me\ngrinding your underside, right?
 command	expression3
 message	Riona	If I'm wrong, then try saying\nsomething? Grind, grind...♡
 command	flash
@@ -11,7 +11,7 @@ message	Boy	Nnnghhhh...!
 finish	damege
 finish	strike
 command	expression2
-message	Riona	...Ahaha, it came, it came♡\w\nMaso seed making a mess―good job♡
+message	Riona	...Ahaha, it came, it came♡\w Maso\nswimmers making a mess―good job♡
 command	expression3
 message	Riona	I never told you to answer with\nejaculation, did I? lol\w Spurting it out\nlike that―what an idiot♡
 command	expression2

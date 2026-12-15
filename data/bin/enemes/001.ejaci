@@ -14,7 +14,7 @@ command	expression1
 message	Riona	Heh... you serious?\w\nI didn't even touch you,\nand you came? Hehe
 message	Riona	You got that worked up\nover my body♡\w\n...Gross♡
 command	expression3
-message	Riona	Well, it's easier on me,\nso I don't mind♡
+message	Riona	Well, it's easier on me, so I don't\nmind♡
 message	Riona	If you're gonna cum anyway, then cum\ntill you're totally empty, got it? Heh\nheh...♡
 command	normal
 finish	end

@@ -3,11 +3,11 @@ message	Boy	Uuh... No way...
 command	expression1
 message	Riona	Ahh... You were holding back\nokay for a bit, but then\nmy pussy got you worked up?♡
 command	expression3
-message	Riona	Staring so hard while you rub...\w\nThose bloodshot eyes of yours\nare just hilarious♡
+message	Riona	Staring so hard while you rub...\w Those\nbloodshot eyes of yours are just\nhilarious♡
 command	expression1
 message	Riona	Look... if I spread it open\nwith my fingers like this,\nyou can't take it, can you?
 command	expression2
-message	Riona	Go on, try holding back\nif you can?\n...You pervert♡
+message	Riona	Go on, try holding back if you can?\n...You pervert♡
 command	flash
 message	Boy	Aah, no...!
 finish	damege
@@ -19,12 +19,12 @@ message	Riona	You don't even get to lick or put it in,\nbut just seeing my pussy
 command	expression3
 message	Riona	You've totally fallen already, huh♡\w\nMade to cum without being touched at\nall... Must be frustrating, huh? lol
 command	expression2
-message	Riona	Come on, if I'm wrong, say something?\w\n...Though I bet it feels too good for\nyou to even think, lol
+message	Riona	Come on, if I'm wrong, say something?\w\n...Though I bet it feels too good\nfor you to even think, lol
 command	normal	expression1
 finish	end
 message	Riona	There... good work on your loser-dog\nclimax♡\w How's it feel to be forced to\nquit being human?
 command	expression3
-message	Riona	What do you mean...? I told you first,\nright?\w I told you: 'Cum here and you're\nnot human.'
+message	Riona	What do you mean...? I told you first,\nright?\w I told you: 'Cum here, no human\ntreatment.'
 command	expression2
 message	Riona	As of today... you're my slave♡
 command	expression1

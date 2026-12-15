@@ -7,7 +7,7 @@ message	Boy	...!
 command	expression3
 message	Riona	Ahaha, looks like the device works\ntoo♡\w Just touching my pussy gets this\nreaction... lol
 command	expression2
-message	Riona	...Well, try to hold out as long as you\ncan, okay?
+message	Riona	...Well, try to hold out as long as you\ncan?
 command	expression1
 message	Riona	Slowly but surely...\nI'm gonna torment you to death\ninside my pussy♡
 turn
@@ -19,17 +19,17 @@ attack	mash	14	0.11
 command	normal	expression1
 message	Riona	Fuhn... So you can hold out?\w Well,\nyou've gotta take at least this much,\nor there's no challenge.
 command	expression2
-message	Riona	But I wonder if you can hold out just\nas well next time...?
+message	Riona	But I wonder if you can hold out\njust as well next time...?
 turn
 command	expression1
-message	Riona	I'll let you savor every bit of it, all\nthe way deep inside...♡
+message	Riona	I'll let you savor every bit of it,\nall the way deep inside...♡
 sound	l_sex3
 command	attack
 attack	hold	16	0.12
 command	normal	expression4
 message	Riona	Heh... So you can endure this too?\w\nI knew it already, but\nit still really gets on my nerves.
 command	expression2
-message	Riona	...Well, it's only a matter of time\nbefore you stop feeling so good.
+message	Riona	...Well, it's only a matter of time\nbefore that smugness fades.
 command	expression3
 message	Riona	I'm serious today...♡
 sound	Burdened1
@@ -55,7 +55,7 @@ turn
 command	expression1
 message	Riona	...Fine, whatever.\w\nThen I'll play with you a little longer.
 command	expression2
-message	Riona	I'm gonna pick up the pace, so brace\nyourself, okay?
+message	Riona	I'm gonna pick up the pace, brace\nyourself, okay?
 command	position1	fps_high	attack
 sound	l_sex4_1L
 attack	hold	14	0.11
@@ -76,7 +76,7 @@ message	Riona	I was keeping it just short\nof turning you into a\nvegetable, y'k
 command	expression3
 message	Riona	...I don't care about\nthat anymore♡
 command	expression2
-message	Riona	If I can pin you down, then that's...\nenough, right?♡
+message	Riona	If I can pin you down, then\nthat's... enough, right?♡
 sound	l_sex4_2L
 command	fps_high
 attack	mash	18	0.15
@@ -102,9 +102,9 @@ message	Boy	Eek...!
 command	expression2
 message	Riona	Look, my pussy\nis all soaking wet,\nbegging for your cock...♡
 command	expression3
-message	Riona	You could shove your cock in here\ndaily, fucked nonstop with no drying\nout―you can choose that future...♡
+message	Riona	You could shove your cock in here\ndaily, fucked nonstop with no drying\nout― you can choose that future...♡
 command	expression1
-message	Riona	Think it over carefully, then give me\nyour answer.
+message	Riona	Think it over carefully and give me\nyour answer.
 command	expression2
 attack	qte	100	0.12	Riona	............So, what is it you want?　	A_Big Sisters Back Home	R_Dominance & Submission	Blissful Pleasure	　	　	　
 command		normal	expression4
